@@ -122,8 +122,10 @@ body:not(.in-site) #site-home { display: none; }
 .icon-btn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
 
 /* ── Status chips ────────────────────────────────────────────── */
+/* Top offsets track the live top-bar height (--topbar-h, set by ui.js) so
+   chips / loadbar / popovers stay clear of the bar in its 1-row and 2-row forms. */
 #status-chips {
-  position: absolute; top: 64px; left: 14px; z-index: 15;
+  position: absolute; top: calc(var(--topbar-h, 52px) + 12px); left: 14px; z-index: 15;
   display: flex; flex-direction: column; gap: 6px; align-items: flex-start;
 }
 .chip {
@@ -136,7 +138,7 @@ body:not(.in-site) #site-home { display: none; }
 .chip-mono { font-family: var(--font-mono); color: var(--muted); }
 
 #loadbar {
-  position: absolute; top: 64px; left: 50%; transform: translateX(-50%);
+  position: absolute; top: calc(var(--topbar-h, 52px) + 12px); left: 50%; transform: translateX(-50%);
   z-index: 30; width: min(420px, 70vw); height: 22px;
   background: var(--panel-glass); border: 1px solid var(--border);
   border-radius: 999px; overflow: hidden; backdrop-filter: blur(6px);
@@ -180,7 +182,7 @@ body:not(.in-site) #site-home { display: none; }
   padding: 14px 16px; max-width: min(360px, calc(100vw - 24px));
 }
 .popover h2 { font-size: 13px; margin: 0 0 10px; font-weight: 650; }
-#layers-pop { top: 64px; right: 14px; }
+#layers-pop { top: calc(var(--topbar-h, 52px) + 12px); right: 14px; }
 #help-pop { top: 50%; left: 50%; transform: translate(-50%, -50%); width: min(430px, calc(100vw - 24px)); }
 
 .layer-row {
@@ -332,25 +334,36 @@ table.cost tr.hl td { background: rgba(20, 125, 111, 0.07); font-weight: 650; }
   #subtitle { display: none; }
   .icon-btn { padding: 6px 8px; }
 }
+/* The single-row top bar needs ~1165px of controls (measured). Below ~1180px it
+   overflowed off-screen (tablets 768x1024, phones 844x390: Layers/Blueprints/
+   Costs/FPS/Help unreachable), so switch to the two-row layout at 1180px:
+   row 1 = option / mode / lighting, row 2 = horizontally scrollable actions. */
+@media (max-width: 1180px) {
+  #topbar {
+    flex-wrap: wrap; gap: 6px; row-gap: 6px;
+    padding: 6px 10px; padding-top: calc(6px + env(safe-area-inset-top));
+  }
+  #titleblock, .spacer { display: none; }
+  #lighting-toggle { margin-left: auto; }
+  #topbar-actions { order: 10; width: 100%; overflow-x: auto; scrollbar-width: none; }
+  #topbar-actions::-webkit-scrollbar { display: none; }
+}
 @media (max-width: 1024px) {
-  #topbar { gap: 8px; padding: 6px 10px; }
-  #titleblock { display: none; }
   .icon-btn { padding: 6px 8px; }
   #presetbar { bottom: 8px; padding: 6px; }
   .preset-btn { padding: 6px 9px; font-size: 11.5px; }
+  /* embedded in the site: keep the bottom-right corner clear for #site-home */
+  body.in-site #presetbar {
+    left: 10px; right: 118px; transform: none; max-width: none; justify-content: flex-start;
+    bottom: calc(8px + env(safe-area-inset-bottom));
+  }
 }
 @media (max-width: 640px) {
   .opt-btn span { display: none; }
   .opt-btn { padding: 6px 9px; }
   .pill-toggle .pill-label { display: none; }
-  /* two-row topbar: switches + lighting pill on row 1, actions scroll on row 2 */
-  #topbar { flex-wrap: wrap; gap: 6px; row-gap: 6px; padding: 6px 8px; padding-top: calc(6px + env(safe-area-inset-top)); }
-  .spacer { display: none; }
-  #lighting-toggle { margin-left: auto; }
-  #topbar-actions { order: 10; width: 100%; overflow-x: auto; scrollbar-width: none; }
-  #status-chips { top: 104px; }
-  #loadbar { top: 104px; }
-  #layers-pop { top: 104px; right: 8px; }
+  #topbar { padding: 6px 8px; padding-top: calc(6px + env(safe-area-inset-top)); }
+  #layers-pop { right: 8px; }
   #help-pop { width: calc(100vw - 16px); max-height: 72vh; overflow-y: auto; }
   .drawer { width: 100vw; }
   #presetbar {
@@ -358,13 +371,28 @@ table.cost tr.hl td { background: rgba(20, 125, 111, 0.07); font-weight: 650; }
     bottom: calc(8px + env(safe-area-inset-bottom));
     justify-content: flex-start;
   }
+  body.in-site #presetbar { right: 112px; }
   #fp-exit { right: 10px; bottom: calc(64px + env(safe-area-inset-bottom)); }
-  #toast { bottom: calc(150px + env(safe-area-inset-bottom)); }
+  /* clear the docked walk pad (top edge ~bottom+84+112) and the exit pill */
+  #toast { bottom: calc(212px + env(safe-area-inset-bottom)); }
+}
+/* short landscape viewports: cap the blueprint sheet so the plan + schedule stay usable */
+@media (max-height: 540px) {
+  .bp-zoom { height: 220px; }
+  #help-pop { max-height: 86vh; overflow-y: auto; }
 }
 /* coarse pointers (phones/tablets): thumb-sized targets everywhere */
 @media (pointer: coarse) {
-  .opt-btn, .mode-btn, .icon-btn, .preset-btn, .seg button, .drawer-close { min-height: 38px; }
+  .opt-btn, .mode-btn, .icon-btn, .preset-btn, .seg button, .drawer-close,
+  .bp-zoombar button, .bp-floorbar button, #fp-exit { min-height: 38px; }
+  .drawer-close, .bp-zoombar button, .bp-floorbar button { min-width: 38px; }
   .icon-btn, .preset-btn { padding: 8px 12px; }
+  /* invisible tap padding around the 44x24 lighting switch (visual track unchanged) */
+  .pill::before { content: ""; position: absolute; inset: -7px -4px; }
+  .layer-row { padding: 10px 2px; }
+  .layer-row input { width: 18px; height: 18px; }
+  #fp-exit { padding: 12px 20px; }
+  body.in-site #site-home { display: inline-flex; align-items: center; min-height: 38px; padding: 10px 13px; }
 }
 
 /* -- On-screen touch stick (FP mode, coarse pointers; created by controls.js) -- */

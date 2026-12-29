@@ -219,6 +219,17 @@ async function setOption(key, { instant = false } = {}) {
 
 function flyToPreset(id, instant = false) {
   const preset = resolvePreset(state.option, id, state.glbAnchors[state.option]);
+  // Portrait phones have a much narrower horizontal field of view, so distant
+  // exterior presets cropped the site; step the camera back along the same view
+  // axis (interior presets and desktop/landscape captures are untouched).
+  const aspect = camera.aspect || 1.6;
+  if (aspect < 1) {
+    const dist = preset.position.distanceTo(preset.target);
+    if (dist > 18) {
+      const k = Math.min(2.1, Math.max(1, 0.9 / aspect));
+      preset.position.sub(preset.target).multiplyScalar(k).add(preset.target);
+    }
+  }
   UI.setPresetActive(id);
   controls.exitFPInstant();
   if (instant) {
@@ -499,6 +510,12 @@ function loop() {
     waterNormalTex.offset.x += dt * 0.016;
     waterNormalTex.offset.y += dt * 0.011;
   }
+  // Depth precision: orbit/aerial views span 100-300 m, where a 0.1 m near
+  // plane gives ~2 cm depth resolution and the 2 cm roof-gravel layer z-fights
+  // with the concrete roof cap (pale patches flickering in flybys). Walk mode
+  // keeps 0.1 m so close walls/doors are not clipped.
+  const wantNear = controls.mode === 'fp' ? 0.1 : 0.5;
+  if (camera.near !== wantNear) { camera.near = wantNear; camera.updateProjectionMatrix(); }
   renderer.render(scene, camera);
   adaptResolution(performance.now());
   frames += 1;
