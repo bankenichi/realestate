@@ -1,8 +1,8 @@
 {
   "project": "Costa Rica 40-Unit Development Showcase",
   "generated": "2026-12-28",
-  "source": "specs/cost_estimate_cr_comparison.md (Class 5 planning estimate) + specs/boq_opt_A.csv + specs/boq_opt_B.csv; R16 re-baseline 28-Dec-2026: USER RULING 40 units; B column on measured hero-B dimensions (40 x 128.7 m2 net, 81.3% measured gross efficiency, 67.8 m2 garages/unit); R18 re-baseline 28-Dec-2026: A column on measured hero-A R18 lock (40 x 100.3 m2 net, 113.40 m2 plate/unit, 88.4% measured gross efficiency); R60 recompute 28-Dec-2026: A paving re-measured 4,060 m2 + lane sidewalks, B clearing to locked plot 19,717.6 m2 + paving 7,596.2 m2; TOTAL governance = exact BOQ row sums",
-  "disclaimer": "Order-of-magnitude planning estimate (Class 5 / feasibility grade), NOT a tender quote. Excludes land, IVA (13%), financing, marketing and loose furniture (gym equipment allowance included).",
+  "source": "specs/cost_estimate_cr_comparison.md (Class 5 planning estimate) + specs/boq_opt_A.csv + specs/boq_opt_B.csv; R16 re-baseline: USER RULING 40 units; B column on measured hero-B dimensions (40 x 128.7 m2 net, 81.3% measured gross efficiency); R18 re-baseline: A column on measured hero-A lock (40 x 100.3 m2 net, 113.40 m2 plate/unit, 88.4% measured gross efficiency); R60 recompute: A paving re-measured 4,060 m2 + lane sidewalks, B clearing to locked plot 19,717.6 m2 + paving 7,596.2 m2; 28-Dec-2026 cost correction: A elevators 75/85/100M x2, structured parking 8.6/11.2/15.0M x80 (2,500-2,820 m2 podium footprint, 2,660 m2 midpoint), B garages 7.5/8.25/9.0M x40 (classified 33 m2/unit in gross area), B explicit 40 water + 40 electrical connections + internal MV, permits 10-30M, statutory section 08 base scaled to 370.0M and folded into totals, 13% IVA (non-creditable) added as section 09; TOTAL governance = exact BOQ row sums (sections 01-09)",
+  "disclaimer": "Order-of-magnitude planning estimate (Class 5 / feasibility grade), NOT a tender quote. Includes 13% IVA (non-creditable; traspaso exit) and statutory section 08 allowances. Excludes land, financing, marketing, loose furniture and exit costs (1.5% traspaso + ~1.0-1.25% registry/legal).",
   "fx": { "crc_per_usd": 445, "note": "Planning rate per cost estimate §0.3 (BCCR reference band mid-Dec 2026)" },
   "options": {
     "A": {
@@ -11,44 +11,44 @@
       "units": 40,
       "unit_net_m2": 100.3,
       "gross_residential_m2": 4536,
-      "built_area_m2": 7366,
-      "usd_per_m2_gross_base": 1024,
+      "built_area_m2": 7786,
+      "usd_per_m2_gross_base": 1264,
       "parking_spaces": 88,
-      "parking_note": "80 resident + 8 visitor/ADA, structured podium base case",
-      "totals_crc_millions": { "low": 2424.7, "base": 3357.1, "high": 4684.6 },
-      "totals_usd_millions": { "low": 5.45, "base": 7.54, "high": 10.53 },
-      "parking_crc_millions": { "low": 615.0, "base": 785.0, "high": 1060.0 },
-      "parking_usd_millions": { "low": 1.38, "base": 1.76, "high": 2.38 },
-      "parking_per_space_crc_millions": { "low": 6.99, "base": 8.92, "high": 12.05 }
+      "parking_note": "80 resident + 8 visitor/ADA, structured podium base case (2,500–2,820 m² footprint)",
+      "totals_crc_millions": { "low": 3205.0, "base": 4380.0, "high": 6066.66 },
+      "totals_usd_millions": { "low": 7.2, "base": 9.84, "high": 13.63 },
+      "parking_crc_millions": { "low": 703.0, "base": 921.0, "high": 1260.0 },
+      "parking_usd_millions": { "low": 1.58, "base": 2.07, "high": 2.83 },
+      "parking_per_space_crc_millions": { "low": 7.99, "base": 10.47, "high": 14.32 }
     },
     "B": {
       "name": "Option B — Condo Townhouses",
-      "typology": "40 townhomes × 128.7 m² net (measured hero-B SSOT), 2 storeys, attached 2-car garage 67.8 m²/unit",
+      "typology": "40 townhomes × 128.7 m² net (measured hero-B SSOT), 2 storeys, attached 2-car garage 67.8 m²/unit (classified 33 m²/unit in gross area)",
       "units": 40,
       "unit_net_m2": 128.7,
       "gross_residential_m2": 6332,
-      "built_area_m2": 9634,
-      "usd_per_m2_gross_base": 836,
+      "built_area_m2": 8242,
+      "usd_per_m2_gross_base": 1253,
       "parking_spaces": 88,
       "parking_note": "80 attached (2/unit built-in) + 8 visitor/ADA surface",
-      "totals_crc_millions": { "low": 2530.6, "base": 3585.2, "high": 4987.6 },
-      "totals_usd_millions": { "low": 5.69, "base": 8.06, "high": 11.21 },
-      "parking_crc_millions": { "low": 160.0, "base": 220.0, "high": 300.0 },
-      "parking_usd_millions": { "low": 0.36, "base": 0.49, "high": 0.67 },
-      "parking_per_space_crc_millions": { "low": 1.82, "base": 2.5, "high": 3.41 }
+      "totals_crc_millions": { "low": 3344.55, "base": 4596.23, "high": 6263.99 },
+      "totals_usd_millions": { "low": 7.52, "base": 10.33, "high": 14.08 },
+      "parking_crc_millions": { "low": 308.0, "base": 342.0, "high": 376.0 },
+      "parking_usd_millions": { "low": 0.69, "base": 0.77, "high": 0.84 },
+      "parking_per_space_crc_millions": { "low": 3.5, "base": 3.89, "high": 4.27 }
     }
   },
   "comparison": {
-    "base_gap_crc_millions": -228.1,
-    "base_gap_usd_millions": -0.51,
-    "base_gap_pct": -6,
-    "base_gap_direction": "A is LESS expensive than B at Base (-6%; B units 28% larger net); B wins per net m2 (-17%) and per parking space",
-    "parking_delta_crc_millions": { "low": 455.0, "base": 565.0, "high": 760.0 },
-    "parking_delta_usd_millions": { "low": 1.02, "base": 1.27, "high": 1.71 },
-    "parking_delta_note": "A costs ≈ ₡565.0M (≈ $1.27M) more than B for the same 88-space count (Base)",
-    "parking_source_note": "Per-case parking from the category-subtotals tables (BOQ-consistent: A-05 base 785.0, B-03 base 220.0). Cost-doc §B-8 prose quoting 825/260 carries a +40 visitor allowance not present in the BOQ rows; tables govern.",
-    "read": "At 40 units each (A on the R18 measured lock), A costs -6% Base of B because A's units are 28% smaller net; B wins per delivered net m² ($1,565 vs $1,880) and per parking space (₡2.50M vs ₡8.92M Base); A's total remains dominated by the parking decision."
+    "base_gap_crc_millions": -216.24,
+    "base_gap_usd_millions": -0.49,
+    "base_gap_pct": -4.7,
+    "base_gap_direction": "A is LESS expensive than B at Base (−4.7%; B units 28% larger net); B wins per net m² (−18%), marginally per gross built m² ($1,253 vs $1,264) and per parking space",
+    "parking_delta_crc_millions": { "low": 395.0, "base": 579.0, "high": 884.0 },
+    "parking_delta_usd_millions": { "low": 0.89, "base": 1.3, "high": 1.99 },
+    "parking_delta_note": "A costs ≈ ₡579.0M (≈ $1.30M) more than B for the same 88-space count (Base)",
+    "parking_source_note": "Per-case parking from the category-subtotals tables (BOQ-consistent: A-05 base 921.0, B-03 base 342.0). Statutory §08 and IVA 13% sit in sections 08-09 and are excluded from parking figures.",
+    "read": "At 40 units each (A on the R18 measured lock), A costs −4.7% Base vs B because A's units are 28% smaller net; B wins per delivered net m² ($2,006 vs $2,453, −18%), marginally per gross built m² ($1,253 vs $1,264) and per parking space (₡3.89M vs ₡10.47M Base); A's total remains dominated by the parking decision."
   },
   "key_assumptions_count": 10,
-  "key_assumptions_note": "Consolidated [ASSUMPTION - VERIFY LOCALLY] list in cost estimate §13: site area/topography (B plot locked 196.0 x 100.6 m R60), CRC unit rates, permit fees, utility connections, elevator/amenity pricing, parking per-stall rates, net-to-gross efficiencies, road lengths, IVA credit eligibility, FX volatility."
+  "key_assumptions_note": "Consolidated [ASSUMPTION - VERIFY LOCALLY] list in cost estimate §13: site area/topography (B plot locked 196.0 x 100.6 m R60), CRC unit rates, permit fees, utility connections, elevator/amenity pricing, parking per-stall rates, net-to-gross efficiencies, road lengths, IVA credit eligibility + exit costs, FX volatility."
 }
