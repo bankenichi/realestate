@@ -122,9 +122,11 @@ export async function renderBlueprints(optionKey) {
   const h = document.createElement('h3');
   h.style.cssText = 'font-size:13px;margin:2px 0 8px;';
   // R60: A's builder schedule carries unit "hero_a" (a filename, not a label).
+  // Honest-area round: every space the buyer gets is listed, grouped as
+  // Interior (net) / Enclosed garage / Exterior, with the headline row = total private area.
   const titles = {
-    A: 'Hero Unit A — penthouse apartment (net 100.3 m² + terrace 39.0 m²)',
-    B: 'Hero Unit B — 2-storey townhome (3 bed, 2 bath, 2-car garage)',
+    A: 'Hero Unit A — penthouse apartment (total private 139.3 m²: 100.3 interior + 39.0 terrace)',
+    B: 'Hero Unit B — 2-storey townhome (total private 252.8 m²: 128.7 interior + 67.8 garage + 56.2 exterior)',
   };
   h.textContent = data.unit && !/^hero_[ab]$/.test(data.unit) ? data.unit : titles[optionKey];
   frag.appendChild(h);
@@ -132,31 +134,58 @@ export async function renderBlueprints(optionKey) {
   const table = document.createElement('table');
   table.className = 'sched';
   table.innerHTML = `
-    <thead><tr><th>Room</th><th>Level</th><th class="num">Dims (m)</th><th class="num">Area (m²)</th></tr></thead>
+    <thead><tr><th>Room</th><th>Level</th><th>Class</th><th class="num">Dims (m)</th><th class="num">Area (m²)</th></tr></thead>
     <tbody></tbody>`;
   const tbody = table.querySelector('tbody');
-  let total = 0;
-  for (const r of data.rooms) {
-    if (r.parking) continue; // garage is parking, not living area
+  const sums = { interior: 0, garage: 0, exterior: 0 };
+  const addRow = (name, level, cls, clsLabel, dims, area, rowClass) => {
     const tr = document.createElement('tr');
-    if (r.terrace) tr.className = 'terrace';
-    // R60: two schedule dialects - B carries dims_m/level/area_m2, A's builder
-    // JSON carries w/d + area_reported_m2. Normalise so both tables load.
-    const dims = r.dims_m
-      ?? ((r.w != null && r.d != null) ? `${r.w.toFixed(2)} x ${r.d.toFixed(2)}` : '—');
-    const area = Number(r.area_m2 ?? r.area_reported_m2 ?? r.area_exact_m2 ?? 0);
-    if (!r.terrace && !r.parking) total += area;
+    if (rowClass) tr.className = rowClass;
     tr.innerHTML = `
-      <td>${escapeHtml(r.name)}</td>
-      <td>${escapeHtml(String(r.level ?? 'Main'))}</td>
+      <td>${escapeHtml(name)}</td>
+      <td>${escapeHtml(String(level ?? 'Main'))}</td>
+      <td class="cls">${escapeHtml(clsLabel)}</td>
       <td class="num">${escapeHtml(String(dims))}</td>
       <td class="num">${area.toFixed(2)}</td>`;
     tbody.appendChild(tr);
+  };
+  for (const r of data.rooms) {
+    // R60: two schedule dialects - B carries dims_m/level/area_m2 (+ category from the
+    // honest-area round), A's builder JSON carries w/d + area_reported_m2 (interior only).
+    const dims = r.dims_m
+      ?? ((r.w != null && r.d != null) ? `${r.w.toFixed(2)} x ${r.d.toFixed(2)}` : '—');
+    const area = Number(r.area_m2 ?? r.area_reported_m2 ?? r.area_exact_m2 ?? 0);
+    const cat = r.category === 'garage' || r.parking ? 'garage' : (r.category === 'exterior' || r.terrace ? 'exterior' : 'interior');
+    sums[cat] += area;
+    const label = cat === 'garage' ? 'Enclosed garage' : cat === 'exterior' ? 'Exterior' : 'Interior (net)';
+    const rowClass = cat === 'garage' ? 'garage' : cat === 'exterior' ? 'terrace' : '';
+    addRow(r.name, r.level, cat, label, dims, area, rowClass);
   }
-  const totalRow = document.createElement('tr');
-  totalRow.className = 'total';
-  totalRow.innerHTML = `<td>Interior net (excl. terrace)</td><td></td><td></td><td class="num">${total.toFixed(2)}</td>`;
-  tbody.appendChild(totalRow);
+  // A's exterior terrace comes from the schedule's `terrace` object (not in `rooms`).
+  const terr = data.terrace;
+  if (terr) {
+    const tArea = Number(terr.area_reported_m2 ?? terr.area_exact_m2 ?? 0); // reported 39.0 (exact 39.04 noted in schedule)
+    sums.exterior += tArea;
+    const td = terr.dims_clear_m;
+    const tDims = td ? `${td.w.toFixed(2)} x ${td.d.toFixed(2)}` : '—';
+    addRow(terr.name || 'Terrace', terr.level || 'Exterior', 'exterior', 'Exterior', tDims, tArea, 'terrace');
+  }
+  // Interior net uses the schedule's rounded net (A: 100.30; sum of rounded rooms is 100.10
+  // per rounding rule §7.3). Garage / exterior sums are exact two-decimal figures.
+  const interiorNet = Number(data.net_exact_m2 ?? data.interior_net_exact_m2 ?? sums.interior);
+  const garageSum = sums.garage;
+  const exteriorSum = sums.exterior;
+  const totalPrivate = interiorNet + garageSum + exteriorSum;
+  const totalRow = (label, value, cls) => {
+    const tr = document.createElement('tr');
+    tr.className = cls;
+    tr.innerHTML = `<td colspan="4">${escapeHtml(label)}</td><td class="num">${value.toFixed(2)}</td>`;
+    tbody.appendChild(tr);
+  };
+  totalRow('Interior net', interiorNet, 'sub');
+  if (garageSum > 0) totalRow('Enclosed garage', garageSum, 'sub');
+  if (exteriorSum > 0) totalRow('Exterior', exteriorSum, 'sub');
+  totalRow('Total private area', totalPrivate, 'total');
   frag.appendChild(table);
 
   body.innerHTML = '';

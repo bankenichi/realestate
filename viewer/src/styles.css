@@ -265,6 +265,9 @@ table.sched th {
 table.sched td { padding: 5px 6px; border-bottom: 1px solid var(--border); }
 table.sched td.num, table.sched th.num { text-align: right; font-family: var(--font-mono); font-size: 11.5px; }
 table.sched tr.terrace td { color: var(--muted); }
+table.sched tr.garage td { color: var(--text); }
+table.sched td.cls { font-size: 10.5px; color: var(--muted); white-space: nowrap; }
+table.sched tr.sub td { font-weight: 600; border-top: 1px solid var(--border); }
 table.sched tr.total td { font-weight: 650; border-top: 1.5px solid var(--text); }
 .sched-note { font-size: 11px; color: var(--muted); margin: 8px 0 0; line-height: 1.5; }
 .bp-plan { margin: 0; }

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 1150" font-family="Arial, Helvetica, sans-serif">
 <rect width="1120" height="1150" fill="#ffffff"/>
 <text x="126" y="52" font-size="30" font-weight="bold" fill="#111">HERO UNIT A - GROUND FLOOR PLAN</text>
-<text x="126" y="76" font-size="16" fill="#555">NET 100.3 m2 interior / TERRACE 39.0 m2 / SHELL + OPENINGS + FIXED BUILT-INS ONLY</text>
+<text x="126" y="76" font-size="16" fill="#555">TOTAL PRIVATE 139.3 m2 = 100.3 interior net + 39.0 terrace / N+E PARTY WALLS INSIDE BLOCK (no openings)</text>
 <g stroke="#111" stroke-width="2"><line x1="1040" y1="150" x2="1040" y2="96"/><polygon points="1040,88 1032,108 1048,108" fill="#111" stroke="none"/></g>
 <text x="1040" y="172" font-size="18" text-anchor="middle" font-weight="bold">N</text>
 <rect x="112.0" y="202.0000000000001" width="881.9999999999999" height="630.0" fill="none" stroke="#111" stroke-width="4"/>
@@ -41,5 +41,5 @@
 <text x="552.9999999999999" y="1083.0" font-size="18" text-anchor="middle" font-weight="bold">12.2 m</text>
 <g stroke="#111" stroke-width="1.5"><line x1="70.0" y1="216.00000000000006" x2="70.0" y2="818.0"/><line x1="63.0" y1="216.00000000000006" x2="77.0" y2="216.00000000000006"/><line x1="63.0" y1="818.0" x2="77.0" y2="818.0"/></g>
 <text x="62.0" y="517.0" font-size="18" text-anchor="middle" font-weight="bold" transform="rotate(-90 62.0 517.0)">8.6 m</text>
-<text x="126" y="1130" font-size="13" fill="#777">Walls on 0.05 m grid / Master Bedroom 3.7 x 5.6 m = primary living space / Loose furniture: decorator scope</text>
+<text x="126" y="1130" font-size="13" fill="#777">Walls on 0.05 m grid / North + East walls abut the block 1 mass (no openings) / South = terrace, West = entry door</text>
 </svg>

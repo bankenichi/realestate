@@ -40,8 +40,8 @@
     <h1>Blueprints you can zoom into.</h1>
     <p class="lead">Every sheet below is vector SVG generated from the same locked geometry that drives the 3D models. Click a drawing to open the zoomable viewer, pan round the dimension chains, and check the room schedule underneath &mdash; each table reconciles to its schedule JSON.</p>
     <div class="chip-row">
-      <span class="chip dark">Option A &middot; hero apartment 100.3 m&sup2; net</span>
-      <span class="chip dark">Option B &middot; hero townhome 128.7 m&sup2; net</span>
+      <span class="chip dark">Option A &middot; hero apartment 139.3 m&sup2; total private</span>
+      <span class="chip dark">Option B &middot; hero townhome 252.8 m&sup2; total private</span>
       <span class="chip dark">12 SVG sheets</span>
       <span class="chip dark">Scale-true dimension chains</span>
     </div>
@@ -68,7 +68,7 @@
     <div class="bp-panel-head">
       <div>
         <h2>Option A &mdash; Apartments</h2>
-        <p>Forty apartments of 100.3 m&sup2; net in 4&ndash;5 storey blocks over a structured parking podium. The hero apartment sits on the penthouse level with a 39.0 m&sup2; terrace facing the pool.</p>
+        <p>Forty apartments of 100.3 m&sup2; interior net plus a 39.0 m&sup2; exterior terrace &mdash; 139.3 m&sup2; total private &mdash; in 4&ndash;5 storey blocks over a structured parking podium. The hero apartment sits on the penthouse level with its terrace facing the pool on the south face; north and east walls abut the block building mass (no openings), while the west wall is the entry gable.</p>
       </div>
       <div class="bp-panel-head-actions" style="display:flex;gap:10px;flex-wrap:wrap">
         <a class="btn btn-primary btn-sm" href="viewer/index.html?option=A&amp;preset=HeroInterior">View in 3D <span class="arr" aria-hidden="true">&rarr;</span></a>
@@ -91,7 +91,7 @@
 
       <figure class="bp-card" style="margin:0;--d:80ms" data-reveal>
         <div class="bp-card-frame tall" tabindex="0" role="button" aria-label="Zoom: Hero A floor plan"
-             data-lb-src="assets/blueprints/opt_A/hero_a_plan.svg" data-lb-title="Hero A — floor plan" data-lb-sub="12.2 m wide · 100.3 m² net · 39.0 m² terrace">
+             data-lb-src="assets/blueprints/opt_A/hero_a_plan.svg" data-lb-title="Hero A — floor plan" data-lb-sub="139.3 m² total private · 100.3 interior net + 39.0 terrace · south-face terrace">
           <img src="assets/blueprints/opt_A/hero_a_plan.svg" alt="Option A hero apartment floor plan" loading="lazy">
           <span class="bp-zoom-tag">Zoom</span>
         </div>
@@ -103,19 +103,19 @@
 
       <figure class="bp-card" style="margin:0" data-reveal>
         <div class="bp-card-frame tall" tabindex="0" role="button" aria-label="Zoom: Hero A elevations"
-             data-lb-src="assets/blueprints/opt_A/hero_a_elevations.svg" data-lb-title="Hero A — elevations" data-lb-sub="Four elevations of the penthouse apartment">
+             data-lb-src="assets/blueprints/opt_A/hero_a_elevations.svg" data-lb-title="Hero A — elevations" data-lb-sub="South terrace facade and west entry gable; north and east walls abut the block — no openings">
           <img src="assets/blueprints/opt_A/hero_a_elevations.svg" alt="Option A hero apartment elevations" loading="lazy">
           <span class="bp-zoom-tag">Zoom</span>
         </div>
         <figcaption class="bp-card-foot">
-          <div><h3>Hero A &mdash; elevations</h3><span>Four faces, openings &amp; heights</span></div>
+          <div><h3>Hero A &mdash; elevations</h3><span>Four faces &middot; openings only on the south and west faces</span></div>
           <a href="assets/blueprints/opt_A/hero_a_elevations.svg" target="_blank" rel="noopener">SVG &#8599;</a>
         </figcaption>
       </figure>
 
       <figure class="bp-card wide" style="margin:0;--d:80ms" data-reveal>
         <div class="bp-card-frame" tabindex="0" role="button" aria-label="Zoom: Option A typical floor plate"
-             data-lb-src="assets/blueprints/opt_A/a_floor_f1.svg" data-lb-title="Option A — typical floor plate" data-lb-sub="Issued for floors F1–F5 · 1,482 × 654 drawing units">
+             data-lb-src="assets/blueprints/opt_A/a_floor_f1.svg" data-lb-title="Option A — typical floor plate" data-lb-sub="Issued for floors F1–F5 · 113.4 m² gross plate · 100.3 m² interior net per home">
           <img src="assets/blueprints/opt_A/a_floor_f1.svg" alt="Option A typical floor plate drawing" loading="lazy">
           <span class="bp-zoom-tag">Zoom</span>
         </div>
@@ -129,41 +129,46 @@
     <!--SCHEDULE_A:START-->
     <div class="schedule-block" id="schedules-a">
       <h2>Hero A &mdash; room schedule</h2>
-      <p>Ten rooms inside the 100.3 m&sup2; net apartment. Dimensions are clear usable space (rule D20) &mdash; partitions and exterior walls sit outside the room rectangles. Source: <code>blueprints/opt_A/hero_a_room_schedule.json</code>.</p>
+      <p>Ten interior rooms (100.3 m&sup2; interior net) plus the 39.0 m&sup2; exterior terrace on the south face = <b>139.3 m&sup2; total private area</b>. Dimensions are clear usable space (rule D20) &mdash; partitions and exterior walls sit outside the room rectangles. North and east walls abut the block 1 building mass (party walls, no openings); the south wall is the terrace facade (S1, S2 sliding doors; W6, W7 windows) and the west wall is the entry gable (D1 entry, W8 window). Source: <code>blueprints/opt_A/hero_a_room_schedule.json</code>.</p>
           <div class="stat-chips">
-            <div class="stat-chip"><span class="k">Net &middot; reported</span><b>100.3 <small>m&sup2;</small></b></div>
+            <div class="stat-chip"><span class="k">Total private &middot; reported</span><b>139.3 <small>m&sup2;</small></b></div>
+            <div class="stat-chip"><span class="k">Interior net</span><b>100.3 <small>m&sup2;</small></b></div>
+            <div class="stat-chip"><span class="k">Exterior terrace</span><b>39.0 <small>m&sup2;</small></b></div>
+            <div class="stat-chip"><span class="k">Envelope + terrace</span><b>144.0 <small>m&sup2;</small></b></div>
             <div class="stat-chip"><span class="k">Sum of rounded rooms</span><b>100.1 <small>m&sup2;</small></b></div>
-            <div class="stat-chip"><span class="k">Terrace</span><b>39.0 <small>m&sup2;</small></b></div>
-            <div class="stat-chip"><span class="k">Gross &middot; reported</span><b>144.0 <small>m&sup2;</small></b></div>
             <div class="stat-chip"><span class="k">Footprint &middot; ext</span><b>12.6 &times; 9.0 <small>m</small></b></div>
             <div class="stat-chip"><span class="k">Corridor clear</span><b>1.3 <small>m</small></b></div>
             <div class="stat-chip"><span class="k">Walls</span><b>4 ext &middot; 8 part.</b></div>
-            <div class="stat-chip"><span class="k">Openings</span><b>10 doors &middot; 5 win &middot; 2 slide</b></div>
+            <div class="stat-chip"><span class="k">Openings</span><b>10 doors &middot; 3 win &middot; 2 slide</b></div>
           </div>
       <div class="table-wrap">
         <table class="data-table">
           <thead><tr><th>Room</th><th class="num">Position x, y (m)</th><th class="num">Size w &times; d (m)</th><th class="num">Area (m&sup2;)</th><th>Finish</th></tr></thead>
           <tbody>
-            <tr><td><b>Living / Dining</b></td><td class="num">0, 0</td><td class="num">4.1 &times; 4.2</td><td class="num"><b>17.2</b></td><td>Interior Oak Floor</td></tr>
-            <tr><td><b>Kitchen</b></td><td class="num">4.2, 0</td><td class="num">2.4 &times; 4.2</td><td class="num"><b>10.1</b></td><td>Terrazzo Deck</td></tr>
-            <tr><td><b>Laundry</b></td><td class="num">6.7, 0</td><td class="num">1.7 &times; 4.2</td><td class="num"><b>7.1</b></td><td>Terrazzo Deck</td></tr>
-            <tr><td><b>Bedroom 2</b></td><td class="num">0, 5.7</td><td class="num">3.25 &times; 2.9</td><td class="num"><b>9.4</b></td><td>Interior Oak Floor</td></tr>
-            <tr><td><b>Bedroom 3 / Study</b></td><td class="num">3.35, 5.7</td><td class="num">3.25 &times; 2.9</td><td class="num"><b>9.4</b></td><td>Interior Oak Floor</td></tr>
-            <tr><td><b>Bath 2</b></td><td class="num">6.7, 5.7</td><td class="num">1.7 &times; 2.9</td><td class="num"><b>4.9</b></td><td>Terrazzo Deck</td></tr>
-            <tr><td><b>Corridor</b></td><td class="num">0, 4.3</td><td class="num">8.4 &times; 1.3</td><td class="num"><b>10.9</b></td><td>Interior Oak Floor</td></tr>
-            <tr><td><b>Master Bedroom</b></td><td class="num">8.5, 0</td><td class="num">3.7 &times; 5.6</td><td class="num"><b>20.7</b></td><td>Interior Oak Floor</td></tr>
-            <tr><td><b>WIC</b></td><td class="num">8.5, 5.7</td><td class="num">1.7 &times; 2.9</td><td class="num"><b>4.9</b></td><td>Interior Oak Floor</td></tr>
-            <tr><td><b>Master Bath</b></td><td class="num">10.3, 5.7</td><td class="num">1.9 &times; 2.9</td><td class="num"><b>5.5</b></td><td>Terrazzo Deck</td></tr>
+            <tr><td><b>Living / Dining</b> <span class="lvl">Interior (net)</span></td><td class="num">0, 0</td><td class="num">4.1 &times; 4.2</td><td class="num"><b>17.2</b></td><td>Interior Oak Floor</td></tr>
+            <tr><td><b>Kitchen</b> <span class="lvl">Interior (net)</span></td><td class="num">4.2, 0</td><td class="num">2.4 &times; 4.2</td><td class="num"><b>10.1</b></td><td>Terrazzo Deck</td></tr>
+            <tr><td><b>Laundry</b> <span class="lvl">Interior (net)</span></td><td class="num">6.7, 0</td><td class="num">1.7 &times; 4.2</td><td class="num"><b>7.1</b></td><td>Terrazzo Deck</td></tr>
+            <tr><td><b>Bedroom 2</b> <span class="lvl">Interior (net)</span></td><td class="num">0, 5.7</td><td class="num">3.25 &times; 2.9</td><td class="num"><b>9.4</b></td><td>Interior Oak Floor</td></tr>
+            <tr><td><b>Bedroom 3 / Study</b> <span class="lvl">Interior (net)</span></td><td class="num">3.35, 5.7</td><td class="num">3.25 &times; 2.9</td><td class="num"><b>9.4</b></td><td>Interior Oak Floor</td></tr>
+            <tr><td><b>Bath 2</b> <span class="lvl">Interior (net)</span></td><td class="num">6.7, 5.7</td><td class="num">1.7 &times; 2.9</td><td class="num"><b>4.9</b></td><td>Terrazzo Deck</td></tr>
+            <tr><td><b>Corridor</b> <span class="lvl">Interior (net)</span></td><td class="num">0, 4.3</td><td class="num">8.4 &times; 1.3</td><td class="num"><b>10.9</b></td><td>Interior Oak Floor</td></tr>
+            <tr><td><b>Master Bedroom</b> <span class="lvl">Interior (net)</span></td><td class="num">8.5, 0</td><td class="num">3.7 &times; 5.6</td><td class="num"><b>20.7</b></td><td>Interior Oak Floor</td></tr>
+            <tr><td><b>WIC</b> <span class="lvl">Interior (net)</span></td><td class="num">8.5, 5.7</td><td class="num">1.7 &times; 2.9</td><td class="num"><b>4.9</b></td><td>Interior Oak Floor</td></tr>
+            <tr><td><b>Master Bath</b> <span class="lvl">Interior (net)</span></td><td class="num">10.3, 5.7</td><td class="num">1.9 &times; 2.9</td><td class="num"><b>5.5</b></td><td>Terrazzo Deck</td></tr>
+            <tr><td><b>Terrace</b> <span class="lvl ext">Exterior</span></td><td>South face</td><td class="num">12.2 &times; 3.2</td><td class="num"><b>39.0</b></td><td>Exterior terrace deck</td></tr>
           </tbody>
           <tfoot>
-                    <tr class="subtotal"><td>Sum of rounded rooms</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">100.1</td><td>100.30 m&sup2; before rounding</td></tr>
-            <tr class="subtotal"><td>Rounded NET &middot; target 100.0 &plusmn; 0.5</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">100.3</td><td>Residual &minus;0.2 m&sup2; &mdash; rounding only (spec &sect;7.3)</td></tr>
+                    <tr class="subtotal"><td>Sum of rounded rooms &middot; interior</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">100.1</td><td>100.30 m&sup2; before rounding</td></tr>
+            <tr class="subtotal"><td>Interior net &middot; target 100.0 &plusmn; 0.5</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">100.3</td><td>Residual &minus;0.2 m&sup2; &mdash; rounding only (spec &sect;7.3)</td></tr>
+            <tr class="subtotal"><td>Exterior terrace &middot; south face</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">39.0</td><td>39.04 m&sup2; before rounding &middot; clear 12.2 &times; 3.2 m</td></tr>
+            <tr class="grandtotal"><td>Total private area &middot; interior + terrace</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">139.3</td><td>100.3 interior + 39.0 terrace = 139.34 m&sup2; before rounding</td></tr>
+            <tr><td>Interior envelope excl. terrace</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">105.0</td><td>Envelope + terrace = 144.0 m&sup2;; footprint 12.6 &times; 9 = 113.4 m&sup2; gross</td></tr>
           </tfoot>
         </table>
       </div>
 
       <details class="openings">
-        <summary><span>Openings schedule<small>17 openings &mdash; 10 doors &amp; cased openings, 5 windows, 2 sliding doors to the terrace</small></span></summary>
+        <summary><span>Openings schedule<small>15 openings &mdash; 10 doors &amp; cased openings, 3 windows, 2 sliding doors to the terrace</small></span></summary>
         <div class="table-wrap">
           <table class="data-table">
             <thead><tr><th>Tag</th><th>Type</th><th>Connects</th><th class="num">Width (m)</th><th class="num">Sill &rarr; head (m)</th></tr></thead>
@@ -181,8 +186,6 @@
               <tr><td style="font-family:var(--mono);font-size:12.5px">W6_KIT_S</td><td>Window</td><td>Kitchen &rarr; Exterior</td><td class="num">1.2</td><td class="num">0.9 &rarr; 2.4</td></tr>
               <tr><td style="font-family:var(--mono);font-size:12.5px">W7_LND_S</td><td>Window</td><td>Laundry &rarr; Exterior</td><td class="num">0.9</td><td class="num">0.9 &rarr; 2.4</td></tr>
               <tr><td style="font-family:var(--mono);font-size:12.5px">W8_LIV_W</td><td>Window</td><td>Living / Dining &rarr; Exterior</td><td class="num">1.6</td><td class="num">0.9 &rarr; 2.4</td></tr>
-              <tr><td style="font-family:var(--mono);font-size:12.5px">W10_MST_E</td><td>Window</td><td>Master Bedroom &rarr; Exterior</td><td class="num">1.4</td><td class="num">0.9 &rarr; 2.4</td></tr>
-              <tr><td style="font-family:var(--mono);font-size:12.5px">W11_MBATH_E</td><td>Window</td><td>Master Bath &rarr; Exterior</td><td class="num">1.2</td><td class="num">1.5 &rarr; 2.4</td></tr>
               <tr><td style="font-family:var(--mono);font-size:12.5px">S1</td><td>Sliding door</td><td>Living / Dining &rarr; Terrace</td><td class="num">2.4</td><td class="num">0 &rarr; 2.4</td></tr>
               <tr><td style="font-family:var(--mono);font-size:12.5px">S2</td><td>Sliding door</td><td>Master Bedroom &rarr; Terrace</td><td class="num">2.4</td><td class="num">0 &rarr; 2.4</td></tr>
             </tbody>
@@ -201,7 +204,7 @@
     <div class="bp-panel-head">
       <div>
         <h2>Option B &mdash; Townhomes</h2>
-        <p>Forty two-storey townhomes of 128.7 m&sup2; net on a 9.2 &times; 18.4 m plot, each with a 67.8 m&sup2; two-car garage, a 1.35 m green corridor and a 36.8 m&sup2; backyard.</p>
+        <p>Forty two-storey townhomes on a 9.2 &times; 18.4 m plot. Each home has 128.7 m&sup2; of interior net, a 67.8 m&sup2; enclosed two-car garage, a 19.4 m&sup2; green corridor and a 36.8 m&sup2; backyard &mdash; 252.8 m&sup2; total private area.</p>
       </div>
       <div class="bp-panel-head-actions" style="display:flex;gap:10px;flex-wrap:wrap">
         <a class="btn btn-terra btn-sm" href="viewer/index.html?option=B&amp;preset=HeroInterior">View in 3D <span class="arr" aria-hidden="true">&rarr;</span></a>
@@ -224,7 +227,7 @@
 
       <figure class="bp-card" style="margin:0" data-reveal>
         <div class="bp-card-frame" tabindex="0" role="button" aria-label="Zoom: Hero B ground floor plan"
-             data-lb-src="assets/blueprints/opt_B/hero_b_plan_ground.svg" data-lb-title="Hero B — ground floor plan" data-lb-sub="Garage, great room + kitchen, bath, entry hall, laundry, green corridor &amp; backyard">
+             data-lb-src="assets/blueprints/opt_B/hero_b_plan_ground.svg" data-lb-title="Hero B — ground floor plan" data-lb-sub="Enclosed garage, great room + kitchen, bath, entry hall, laundry, exterior green corridor &amp; backyard">
           <img src="assets/blueprints/opt_B/hero_b_plan_ground.svg" alt="Option B townhome ground floor plan" loading="lazy">
           <span class="bp-zoom-tag">Zoom</span>
         </div>
@@ -248,12 +251,12 @@
 
       <figure class="bp-card wide" style="margin:0;--d:80ms" data-reveal>
         <div class="bp-card-frame" tabindex="0" role="button" aria-label="Zoom: Hero B elevations"
-             data-lb-src="assets/blueprints/opt_B/hero_b_elevations.svg" data-lb-title="Hero B — elevations" data-lb-sub="Townhome elevations with garage door, windows and roof line">
+             data-lb-src="assets/blueprints/opt_B/hero_b_elevations.svg" data-lb-title="Hero B — elevations" data-lb-sub="Street, yard and corridor-facing elevations with garage door, windows and roof line">
           <img src="assets/blueprints/opt_B/hero_b_elevations.svg" alt="Option B hero townhome elevations" loading="lazy">
           <span class="bp-zoom-tag">Zoom</span>
         </div>
         <figcaption class="bp-card-foot">
-          <div><h3>Hero B &mdash; elevations</h3><span>Street and rear faces, openings &amp; heights</span></div>
+          <div><h3>Hero B &mdash; elevations</h3><span>Street, yard &amp; corridor faces, openings &amp; heights</span></div>
           <a href="assets/blueprints/opt_B/hero_b_elevations.svg" target="_blank" rel="noopener">SVG &#8599;</a>
         </figcaption>
       </figure>
@@ -262,50 +265,54 @@
     <!--SCHEDULE_B:START-->
     <div class="schedule-block" id="schedules-b">
       <h2>Hero B &mdash; room schedule</h2>
-      <p>21 entries across two floors plus the outdoor areas. NET counts the usable interior rooms only (stair included); the garage, green corridor and backyard are listed so every square metre of the plot is accounted for. Source: <code>blueprints/opt_B/hero_b_room_schedule.json</code>.</p>
+      <p>21 entries across two floors plus the exterior areas &mdash; every space the buyer gets. <b>Interior net</b> counts the usable indoor rooms only (stair included): 34.87 m&sup2; ground + 93.87 m&sup2; upper = 128.74 m&sup2;. The <b>enclosed 2-car garage</b> (67.80 m&sup2;) and the <b>exterior</b> green corridor (19.44 m&sup2;) and backyard (36.80 m&sup2;) are listed separately and included in the headline: <b>252.8 m&sup2; total private area</b> = 128.74 interior + 67.80 garage + 56.24 exterior = 252.78 m&sup2;. Source: <code>blueprints/opt_B/hero_b_room_schedule.json</code>.</p>
           <div class="stat-chips">
-            <div class="stat-chip"><span class="k">Net &middot; reported</span><b>128.7 <small>m&sup2;</small></b></div>
-            <div class="stat-chip"><span class="k">Net &middot; exact</span><b>128.74 <small>m&sup2;</small></b></div>
+            <div class="stat-chip"><span class="k">Total private &middot; reported</span><b>252.8 <small>m&sup2;</small></b></div>
+            <div class="stat-chip"><span class="k">Total private &middot; exact</span><b>252.78 <small>m&sup2;</small></b></div>
+            <div class="stat-chip"><span class="k">Interior net</span><b>128.74 <small>m&sup2;</small></b></div>
             <div class="stat-chip"><span class="k">Ground floor net</span><b>34.87 <small>m&sup2;</small></b></div>
             <div class="stat-chip"><span class="k">Upper floor net</span><b>93.87 <small>m&sup2;</small></b></div>
-            <div class="stat-chip"><span class="k">Gross built &middot; 2 plates</span><b>226.08 <small>m&sup2;</small></b></div>
-            <div class="stat-chip"><span class="k">Garage &middot; excluded</span><b>67.80 <small>m&sup2;</small></b></div>
+            <div class="stat-chip"><span class="k">Enclosed incl. garage</span><b>196.54 <small>m&sup2;</small></b></div>
+            <div class="stat-chip"><span class="k">Enclosed garage</span><b>67.80 <small>m&sup2;</small></b></div>
+            <div class="stat-chip"><span class="k">Exterior total</span><b>56.24 <small>m&sup2;</small></b></div>
             <div class="stat-chip"><span class="k">Green corridor &middot; 1.35 m</span><b>19.44 <small>m&sup2;</small></b></div>
-            <div class="stat-chip"><span class="k">Backyard &middot; excluded</span><b>36.80 <small>m&sup2;</small></b></div>
+            <div class="stat-chip"><span class="k">Backyard</span><b>36.80 <small>m&sup2;</small></b></div>
+            <div class="stat-chip"><span class="k">Gross built &middot; 2 plates</span><b>226.08 <small>m&sup2;</small></b></div>
           </div>
       <div class="table-wrap">
         <table class="data-table">
-          <thead><tr><th>Floor</th><th>Room</th><th class="num">Plan rect x1, y1 &rarr; x2, y2 (m)</th><th class="num">Size w &times; d (m)</th><th class="num">Area (m&sup2;)</th><th>Counts toward net</th><th>Finish</th></tr></thead>
+          <thead><tr><th>Floor</th><th>Room</th><th class="num">Plan rect x1, y1 &rarr; x2, y2 (m)</th><th class="num">Size w &times; d (m)</th><th class="num">Area (m&sup2;)</th><th>Category</th><th>Finish</th></tr></thead>
           <tbody>
-            <tr class="subtotal"><td colspan="7">Ground floor &mdash; garage and live rooms</td></tr>
-            <tr><td>GF</td><td><b>Garage Parking (2-car)</b></td><td class="num">0.2, 0.2 &rarr; 7.65, 9.3</td><td class="num">7.45 &times; 9.1</td><td class="num"><b>67.80</b></td><td><span class="lvl up">Excluded</span></td><td>Epoxy floor</td></tr>
-            <tr><td>GF</td><td><b>Stair (footprint)</b></td><td class="num">0.2, 9.4 &rarr; 1.4, 14.2</td><td class="num">1.2 &times; 4.8</td><td class="num"><b>5.76</b></td><td><span class="lvl">NET</span></td><td>Oak</td></tr>
-            <tr><td>GF</td><td><b>Great Room + Kitchen</b></td><td class="num">1.4, 9.4 &rarr; 5.5, 14.2</td><td class="num">4.1 &times; 4.8</td><td class="num"><b>19.68</b></td><td><span class="lvl">NET</span></td><td>Oak</td></tr>
-            <tr><td>GF</td><td><b>Bathroom GF (full 3-pc)</b></td><td class="num">5.6, 9.4 &rarr; 7.65, 11</td><td class="num">2.05 &times; 1.6</td><td class="num"><b>3.28</b></td><td><span class="lvl">NET</span></td><td>Porcelain tile</td></tr>
-            <tr><td>GF</td><td><b>Entry Hall</b></td><td class="num">5.6, 11.1 &rarr; 7.65, 12.5</td><td class="num">2.05 &times; 1.4</td><td class="num"><b>2.87</b></td><td><span class="lvl">NET</span></td><td>Oak</td></tr>
-            <tr><td>GF</td><td><b>Laundry / Clothesline</b></td><td class="num">5.6, 12.6 &rarr; 7.65, 14.2</td><td class="num">2.05 &times; 1.6</td><td class="num"><b>3.28</b></td><td><span class="lvl">NET</span></td><td>Porcelain tile</td></tr>
-            <tr class="subtotal"><td colspan="4">Ground floor net &middot; 5 rooms</td><td class="num">34.87</td><td colspan="2">sum of GF NET rows = 34.87</td></tr>
+            <tr class="subtotal"><td colspan="7">Ground floor &mdash; enclosed garage and live rooms</td></tr>
+            <tr><td>GF</td><td><b>Garage Parking (2-car)</b></td><td class="num">0.2, 0.2 &rarr; 7.65, 9.3</td><td class="num">7.45 &times; 9.1</td><td class="num"><b>67.80</b></td><td><span class="lvl garage">Enclosed garage</span></td><td>Epoxy floor</td></tr>
+            <tr><td>GF</td><td><b>Stair (footprint)</b></td><td class="num">0.2, 9.4 &rarr; 1.4, 14.2</td><td class="num">1.2 &times; 4.8</td><td class="num"><b>5.76</b></td><td><span class="lvl">Interior (net)</span></td><td>Oak</td></tr>
+            <tr><td>GF</td><td><b>Great Room + Kitchen</b></td><td class="num">1.4, 9.4 &rarr; 5.5, 14.2</td><td class="num">4.1 &times; 4.8</td><td class="num"><b>19.68</b></td><td><span class="lvl">Interior (net)</span></td><td>Oak</td></tr>
+            <tr><td>GF</td><td><b>Bathroom GF (full 3-pc)</b></td><td class="num">5.6, 9.4 &rarr; 7.65, 11</td><td class="num">2.05 &times; 1.6</td><td class="num"><b>3.28</b></td><td><span class="lvl">Interior (net)</span></td><td>Porcelain tile</td></tr>
+            <tr><td>GF</td><td><b>Entry Hall</b></td><td class="num">5.6, 11.1 &rarr; 7.65, 12.5</td><td class="num">2.05 &times; 1.4</td><td class="num"><b>2.87</b></td><td><span class="lvl">Interior (net)</span></td><td>Oak</td></tr>
+            <tr><td>GF</td><td><b>Laundry / Clothesline</b></td><td class="num">5.6, 12.6 &rarr; 7.65, 14.2</td><td class="num">2.05 &times; 1.6</td><td class="num"><b>3.28</b></td><td><span class="lvl">Interior (net)</span></td><td>Porcelain tile</td></tr>
+            <tr class="subtotal"><td colspan="4">Ground floor net &middot; 5 rooms</td><td class="num">34.87</td><td colspan="2">sum of GF interior rows = 34.87</td></tr>
             <tr class="subtotal"><td colspan="7">Upper floor &mdash; bedrooms, office, baths and halls</td></tr>
-            <tr><td>UF</td><td><b>Hall (west arm)</b></td><td class="num">0.2, 8.4 &rarr; 1.3, 9.4</td><td class="num">1.1 &times; 1</td><td class="num"><b>1.10</b></td><td><span class="lvl">NET</span></td><td>Oak</td></tr>
-            <tr><td>UF</td><td><b>Hall</b></td><td class="num">1.3, 8.4 &rarr; 7.65, 9.9</td><td class="num">6.35 &times; 1.5</td><td class="num"><b>9.53</b></td><td><span class="lvl">NET</span></td><td>Oak</td></tr>
-            <tr><td>UF</td><td><b>Master Bedroom</b></td><td class="num">3.8, 10 &rarr; 7.65, 14.2</td><td class="num">3.85 &times; 4.2</td><td class="num"><b>16.17</b></td><td><span class="lvl">NET</span></td><td>Oak</td></tr>
-            <tr><td>UF</td><td><b>Walk-in Closet</b></td><td class="num">1.3, 10 &rarr; 3.7, 11.9</td><td class="num">2.4 &times; 1.9</td><td class="num"><b>4.56</b></td><td><span class="lvl">NET</span></td><td>Oak</td></tr>
-            <tr><td>UF</td><td><b>Master Bathroom</b></td><td class="num">1.3, 12 &rarr; 3.7, 14.2</td><td class="num">2.4 &times; 2.2</td><td class="num"><b>5.28</b></td><td><span class="lvl">NET</span></td><td>Porcelain tile</td></tr>
-            <tr><td>UF</td><td><b>Hall (stem)</b></td><td class="num">3.8, 0.2 &rarr; 4.9, 8.3</td><td class="num">1.1 &times; 8.1</td><td class="num"><b>8.91</b></td><td><span class="lvl">NET</span></td><td>Oak</td></tr>
-            <tr><td>UF</td><td><b>Bedroom 3</b></td><td class="num">0.2, 0.2 &rarr; 3.7, 4.8</td><td class="num">3.5 &times; 4.6</td><td class="num"><b>16.10</b></td><td><span class="lvl">NET</span></td><td>Oak</td></tr>
-            <tr><td>UF</td><td><b>Closet 3</b></td><td class="num">0.2, 4.9 &rarr; 3.7, 6.1</td><td class="num">3.5 &times; 1.2</td><td class="num"><b>4.20</b></td><td><span class="lvl">NET</span></td><td>Oak</td></tr>
-            <tr><td>UF</td><td><b>Office / Studio</b></td><td class="num">0.2, 6.2 &rarr; 3.7, 8.3</td><td class="num">3.5 &times; 2.1</td><td class="num"><b>7.35</b></td><td><span class="lvl">NET</span></td><td>Oak</td></tr>
-            <tr><td>UF</td><td><b>Bedroom 2</b></td><td class="num">5, 4.9 &rarr; 7.65, 8.3</td><td class="num">2.65 &times; 3.4</td><td class="num"><b>9.01</b></td><td><span class="lvl">NET</span></td><td>Oak</td></tr>
-            <tr><td>UF</td><td><b>Storage</b></td><td class="num">5, 2.3 &rarr; 7.65, 4.1</td><td class="num">2.65 &times; 1.8</td><td class="num"><b>4.77</b></td><td><span class="lvl">NET</span></td><td>Oak</td></tr>
-            <tr><td>UF</td><td><b>Closet 4 (bed 2)</b></td><td class="num">5, 4.2 &rarr; 7.65, 4.8</td><td class="num">2.65 &times; 0.6</td><td class="num"><b>1.59</b></td><td><span class="lvl">NET</span></td><td>Oak</td></tr>
-            <tr><td>UF</td><td><b>Family Bathroom</b></td><td class="num">5, 0.2 &rarr; 7.65, 2.2</td><td class="num">2.65 &times; 2</td><td class="num"><b>5.30</b></td><td><span class="lvl">NET</span></td><td>Porcelain tile</td></tr>
-            <tr class="subtotal"><td colspan="4">Upper floor net &middot; 13 rooms</td><td class="num">93.87</td><td colspan="2">sum of UF NET rows = 93.87</td></tr>
-            <tr class="subtotal"><td colspan="7">Outdoor &mdash; green corridor and backyard (excluded from net)</td></tr>
-            <tr><td>Outdoor</td><td><b>Green Corridor</b></td><td class="num">7.85, 0 &rarr; 9.2, 14.4</td><td class="num">1.35 &times; 14.4</td><td class="num"><b>19.44</b></td><td><span class="lvl up">Excluded</span></td><td>Paver</td></tr>
-            <tr><td>Outdoor</td><td><b>Backyard</b></td><td class="num">0, 14.4 &rarr; 9.2, 18.4</td><td class="num">9.2 &times; 4</td><td class="num"><b>36.80</b></td><td><span class="lvl up">Excluded</span></td><td>Lawn</td></tr>
-            <tr class="subtotal"><td colspan="4">Outdoor &middot; excluded from net</td><td class="num">56.24</td><td colspan="2">corridor 19.44 + backyard 36.80</td></tr>
-            <tr class="subtotal"><td colspan="4">NET &middot; ground + upper floor</td><td class="num">128.74</td><td colspan="2">Rounded 128.7 m&sup2; &middot; target 128.7</td></tr>
-            <tr class="subtotal"><td colspan="4">Excluded &middot; garage + corridor + backyard</td><td class="num">124.04</td><td colspan="2">garage 67.80 + corridor 19.44 + backyard 36.80</td></tr>
+            <tr><td>UF</td><td><b>Hall (west arm)</b></td><td class="num">0.2, 8.4 &rarr; 1.3, 9.4</td><td class="num">1.1 &times; 1</td><td class="num"><b>1.10</b></td><td><span class="lvl">Interior (net)</span></td><td>Oak</td></tr>
+            <tr><td>UF</td><td><b>Hall</b></td><td class="num">1.3, 8.4 &rarr; 7.65, 9.9</td><td class="num">6.35 &times; 1.5</td><td class="num"><b>9.53</b></td><td><span class="lvl">Interior (net)</span></td><td>Oak</td></tr>
+            <tr><td>UF</td><td><b>Master Bedroom</b></td><td class="num">3.8, 10 &rarr; 7.65, 14.2</td><td class="num">3.85 &times; 4.2</td><td class="num"><b>16.17</b></td><td><span class="lvl">Interior (net)</span></td><td>Oak</td></tr>
+            <tr><td>UF</td><td><b>Walk-in Closet</b></td><td class="num">1.3, 10 &rarr; 3.7, 11.9</td><td class="num">2.4 &times; 1.9</td><td class="num"><b>4.56</b></td><td><span class="lvl">Interior (net)</span></td><td>Oak</td></tr>
+            <tr><td>UF</td><td><b>Master Bathroom</b></td><td class="num">1.3, 12 &rarr; 3.7, 14.2</td><td class="num">2.4 &times; 2.2</td><td class="num"><b>5.28</b></td><td><span class="lvl">Interior (net)</span></td><td>Porcelain tile</td></tr>
+            <tr><td>UF</td><td><b>Hall (stem)</b></td><td class="num">3.8, 0.2 &rarr; 4.9, 8.3</td><td class="num">1.1 &times; 8.1</td><td class="num"><b>8.91</b></td><td><span class="lvl">Interior (net)</span></td><td>Oak</td></tr>
+            <tr><td>UF</td><td><b>Bedroom 3</b></td><td class="num">0.2, 0.2 &rarr; 3.7, 4.8</td><td class="num">3.5 &times; 4.6</td><td class="num"><b>16.10</b></td><td><span class="lvl">Interior (net)</span></td><td>Oak</td></tr>
+            <tr><td>UF</td><td><b>Closet 3</b></td><td class="num">0.2, 4.9 &rarr; 3.7, 6.1</td><td class="num">3.5 &times; 1.2</td><td class="num"><b>4.20</b></td><td><span class="lvl">Interior (net)</span></td><td>Oak</td></tr>
+            <tr><td>UF</td><td><b>Office / Studio</b></td><td class="num">0.2, 6.2 &rarr; 3.7, 8.3</td><td class="num">3.5 &times; 2.1</td><td class="num"><b>7.35</b></td><td><span class="lvl">Interior (net)</span></td><td>Oak</td></tr>
+            <tr><td>UF</td><td><b>Bedroom 2</b></td><td class="num">5, 4.9 &rarr; 7.65, 8.3</td><td class="num">2.65 &times; 3.4</td><td class="num"><b>9.01</b></td><td><span class="lvl">Interior (net)</span></td><td>Oak</td></tr>
+            <tr><td>UF</td><td><b>Storage</b></td><td class="num">5, 2.3 &rarr; 7.65, 4.1</td><td class="num">2.65 &times; 1.8</td><td class="num"><b>4.77</b></td><td><span class="lvl">Interior (net)</span></td><td>Oak</td></tr>
+            <tr><td>UF</td><td><b>Closet 4 (bed 2)</b></td><td class="num">5, 4.2 &rarr; 7.65, 4.8</td><td class="num">2.65 &times; 0.6</td><td class="num"><b>1.59</b></td><td><span class="lvl">Interior (net)</span></td><td>Oak</td></tr>
+            <tr><td>UF</td><td><b>Family Bathroom</b></td><td class="num">5, 0.2 &rarr; 7.65, 2.2</td><td class="num">2.65 &times; 2</td><td class="num"><b>5.30</b></td><td><span class="lvl">Interior (net)</span></td><td>Porcelain tile</td></tr>
+            <tr class="subtotal"><td colspan="4">Upper floor net &middot; 13 rooms</td><td class="num">93.87</td><td colspan="2">sum of UF interior rows = 93.87</td></tr>
+            <tr class="subtotal"><td colspan="7">Exterior &mdash; green corridor and backyard (private outdoor space on the plot)</td></tr>
+            <tr><td>Exterior</td><td><b>Green Corridor</b></td><td class="num">7.85, 0 &rarr; 9.2, 14.4</td><td class="num">1.35 &times; 14.4</td><td class="num"><b>19.44</b></td><td><span class="lvl ext">Exterior</span></td><td>Paver</td></tr>
+            <tr><td>Exterior</td><td><b>Backyard</b></td><td class="num">0, 14.4 &rarr; 9.2, 18.4</td><td class="num">9.2 &times; 4</td><td class="num"><b>36.80</b></td><td><span class="lvl ext">Exterior</span></td><td>Lawn</td></tr>
+            <tr class="subtotal"><td colspan="4">Exterior &middot; green corridor + backyard</td><td class="num">56.24</td><td colspan="2">corridor 19.44 + backyard 36.80 = 56.24 m&sup2;</td></tr>
+            <tr class="subtotal"><td colspan="4">Interior net &middot; ground + upper floor</td><td class="num">128.74</td><td colspan="2">Rounded 128.7 m&sup2;</td></tr>
+            <tr class="subtotal"><td colspan="4">Enclosed &middot; interior net + enclosed garage</td><td class="num">196.54</td><td colspan="2">128.74 interior + 67.80 garage = 196.54 m&sup2; within walls and roof</td></tr>
+            <tr class="grandtotal"><td colspan="4">Total private area &middot; interior + garage + exterior</td><td class="num">252.78</td><td colspan="2">128.74 + 67.80 + 56.24 = 252.78 m&sup2; (reported 252.8) &mdash; everything a buyer gets</td></tr>
           </tbody>
         </table>
       </div>
@@ -416,6 +423,12 @@
     <div class="footer-bottom">
       <p class="disc">Areas follow the project rounding rule (dims 0.1 m, areas 0.1 m&sup2;, round half up); the sum of rounded rooms can differ from the rounded net total by the residual noted in each table. &copy; <span data-year>2026</span> Costa Rica 40-Unit Development Showcase.</p>
       <p>Generated from locked geometry &middot; static SVG</p>
+    </div>
+    <div class="footer-credit">
+      <a href="https://www.bankenichi.com/" target="_blank" rel="noopener">
+        <img src="assets/img/kenichi-logo.png" alt="Kenichi logo" width="30" height="30" loading="lazy">
+        <span>Created by <strong>Kenichi</strong> &middot; bankenichi.com</span>
+      </a>
     </div>
   </div>
 </footer>
