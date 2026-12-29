@@ -99,8 +99,8 @@ function applyLayers() {
 
 // ── Option switching + Phase 5 GLB drop-in ─────────────────────────────────
 const SUBTITLES = {
-  A: 'Option A · Apartments — 40 × 100.3 m² net, 4–5 storeys, shared podium parking',
-  B: 'Option B · Condo Townhomes — 40 × 128.7 m² net, 2 storeys, 2-car garages',
+  A: 'Option A · Apartments — 40 × 139.3 m² total private (100.3 interior + 39.0 terrace), 4–5 storeys, shared podium parking',
+  B: 'Option B · Condo Townhomes — 40 × 252.8 m² total private (128.7 interior + 67.8 garage + 56.2 exterior), 2 storeys, 2-car garages',
 };
 
 // Monotonic request token: every option switch bumps it, so a slow GLB load or

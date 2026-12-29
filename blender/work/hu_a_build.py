@@ -1246,7 +1246,7 @@ def _svg_plan():
     o.append('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 1150" font-family="Arial, Helvetica, sans-serif">')
     o.append('<rect width="1120" height="1150" fill="#ffffff"/>')
     o.append('<text x="%d" y="52" font-size="30" font-weight="bold" fill="#111">HERO UNIT A - GROUND FLOOR PLAN</text>' % px(0))
-    o.append('<text x="%d" y="76" font-size="16" fill="#555">NET %s m2 interior / TERRACE %s m2 / SHELL + OPENINGS + FIXED BUILT-INS ONLY</text>' % (px(0), _net_rep, _terr_rep))
+    o.append('<text x="%d" y="76" font-size="16" fill="#555">TOTAL PRIVATE %s m2 = %s interior net + %s terrace / N+E PARTY WALLS INSIDE BLOCK (no openings)</text>' % (px(0), _r1(_net_rep + _terr_rep), _net_rep, _terr_rep))
     o.append('<g stroke="#111" stroke-width="2"><line x1="1040" y1="150" x2="1040" y2="96"/><polygon points="1040,88 1032,108 1048,108" fill="#111" stroke="none"/></g>')
     o.append('<text x="1040" y="172" font-size="18" text-anchor="middle" font-weight="bold">N</text>')
     o.append('<rect x="%s" y="%s" width="%s" height="%s" fill="none" stroke="#111" stroke-width="4"/>' % (px(-TW), py(D + TW), (W + 2 * TW) * S, (D + 2 * TW) * S))

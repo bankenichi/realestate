@@ -32,8 +32,10 @@ def txt(wx, wy, s, size=8, fill="#333", anchor="middle", rot=None):
 
 add('<svg xmlns="http://www.w3.org/2000/svg" width="%s" height="%s" viewBox="0 0 %s %s">' % (SW, SH, SW, SH))
 add('<rect width="%s" height="%s" fill="#ffffff"/>' % (SW, SH))
-add('<text x="%s" y="%s" font-size="15" font-weight="bold" fill="#222">HERO A - OPTION A APARTMENT - PLAN  (net %.1f m2 + terrace 39.0 m2)</text>'
-    % (ML, MT - 28, SCH["net_reported_m2"]))
+add('<text x="%s" y="%s" font-size="15" font-weight="bold" fill="#222">HERO A - OPTION A APARTMENT - PLAN  (total private %.1f m2 = %.1f interior net + %.1f terrace)</text>'
+    % (ML, MT - 28, SCH["total_private_reported_m2"], SCH["net_reported_m2"], SCH["terrace_reported_m2"]))
+add('<text x="%s" y="%s" font-size="9" fill="#666" text-anchor="start">party walls: NORTH + EAST abut block 1 building mass (no openings)  |  SOUTH = terrace facade  |  WEST = entry gable</text>'
+    % (ML, MT - 13))
 
 # ---------------- context: terrace, landing ----------------
 rect(-0.3, -3.4, 12.5, -0.2, "#eef4e6", "#8aa87a", 0.8)
@@ -86,9 +88,10 @@ for nm, ax, hg, op in DOOR:
         band = {"D1_ENTRY": (-0.2, 0.0), "D9_MSTCOR": (8.4, 8.5)}[nm]
     OP.append(dict(tag=nm.split("_")[0], kind="cased" if hg is None else "door",
                    ax=ax, a0=a0, a1=a1, t0=band[0], t1=band[1], hg=hg, op=op, z0=0.0, z1=2.10))
-for i in range(1, 12):
-    if i == 9:
-        continue   # W9 retired (R18): west corridor span carries entry D1
+# Windows: W1-W5 (north) and W10-W11 (east) removed - those walls abut the block 1
+# building mass and are party walls. Only W6/W7 (south terrace facade) and W8 (west
+# entry gable) remain as exterior windows. W9 retired (R18): west span carries D1.
+for i in (6, 7, 8):
     nm = [k for k in GEO if k.startswith("HUA_W%d_" % i)][0].split("_FRM_")[0]
     fb = GEO[nm + "_FRM_B"]
     ft = GEO.get(nm + "_FRM_T")
@@ -112,8 +115,7 @@ for nm, tag in (("HUA_S1_LIV", "S1"), ("HUA_S2_MST", "S2")):
 SIDE = {"D1_ENTRY": "W", "D3_LIVCOR": None, "D4_KITCOR": None,
         "D5_LNDCOR": None, "D6_BED2COR": None, "D7_BED3COR": None, "D8_BATH2COR": None,
         "D9_MSTCOR": None, "D10_MSTWIC": None, "D11_MSTMB": None}
-WINSIDE = {1: "N", 2: "N", 3: "N", 4: "N", 5: "N", 6: "S", 7: "S",
-           8: "W", 10: "E", 11: "E"}
+WINSIDE = {6: "S", 7: "S", 8: "W"}
 
 for o in OP:
     if o["ax"] == "x":

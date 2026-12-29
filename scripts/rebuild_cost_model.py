@@ -88,9 +88,9 @@ def recompute_B(rows):
     set_rates(by["B-03.01"], B_GARAGE_RATES)
     by["B-03.01"]["notes"] = (
         "Rates CRC 7.5/8.25/9.0M per unit (CRC 3.75/4.125/4.50M per space) for the measured 67.8 m2 "
-        "garage (cost doc B-8) per 28-Dec-2026 cost correction (was 3.8/5.2/7.1M); garage classified at 33 m2/unit "
-        "(40 x 33 = 1,320 m2) in the gross built-area denominator; no citable CR public price found "
-        "[ASSUMPTION - VERIFY LOCALLY]")
+        "garage (cost doc B-8) per 28-Dec-2026 cost correction (was 3.8/5.2/7.1M); garage counted physically at "
+        "67.8 m2/unit (40 x 67.8 = 2,712 m2) in the gross built-area denominator (B built 9,634 m2); no citable CR "
+        "public price found [ASSUMPTION - VERIFY LOCALLY]")
     by["B-06.01"]["notes"] = (
         "CFIA minimum fee schedule, Decreto 18636-MOPT (La Gaceta 225 del 25/11/1988): "
         "https://cfia.or.cr/site/wp-content/uploads/2024/pdf/descargas/reglamentos/ejercicio/arancel-de-servicios-profesionales-de-consultoria-para-edificaciones.pdf ; "
@@ -193,9 +193,10 @@ def add_calc_costs(rows, opt, design_rate, direction_rates, permits_vals, conn_r
             "GOVERNANCE: TOTAL = exact sum of all BOQ rows (sections 01-09). 28-Dec-2026 cost correction: "
             "elevators CRC 75/85/100M x2; structured parking CRC 8.6/11.2/15.0M x80; section 08 base scaled to "
             "CRC 370.0M and folded into totals; IVA 13% on hard+design+direction added as section 09. "
-            "USD at FX 445: Low 7.20M / Base 9.84M / High 13.63M. Gross built area approx 7,786 m2 "
+            "USD at FX 445: Low 7.20M / Base 9.84M / High 13.63M. Gross built area 7,786 m2 "
             "(residential 4,536 + gym 120 + coworking 130 + rancho 120 + podium parking 2,660 midpoint of "
-            "2,500-2,820 + visitor stalls 220). Exit costs not modeled: 1.5% traspaso + ~1.0-1.25% registry/legal.")
+            "2,500-2,820 + visitor stalls 220). Honest areas: 139.3 m2 total private per home = 100.3 interior net "
+            "+ 39.0 exterior terrace (40 homes: 5,572 m2). Exit costs not modeled: 1.5% traspaso + ~1.0-1.25% registry/legal.")
     else:
         total["description"] = ("TOTAL Option B development cost - incl. IVA 13% (non-creditable; traspaso exit) and "
                                 "statutory section 08; excl. land, financing, marketing, loose furniture (gym equipment included)")
@@ -203,9 +204,10 @@ def add_calc_costs(rows, opt, design_rate, direction_rates, permits_vals, conn_r
             "GOVERNANCE: TOTAL = exact sum of all BOQ rows (sections 01-09). 28-Dec-2026 cost correction: garage "
             "CRC 7.5/8.25/9.0M x40; permits 10/15/30M; added B-06.04-06 (40 water + 40 electrical connections + internal "
             "MV); section 08 base scaled to CRC 370.0M and folded into totals; IVA 13% on hard+design+direction added "
-            "as section 09. USD at FX 445: Low 7.52M / Base 10.33M / High 14.08M. Gross built area approx 8,242 m2 "
-            "(residential 6,332 + garages 1,320 @ 33 m2/unit + gym 120 + coworking 130 + rancho 120 + visitor stalls 220). "
-            "Exit costs not modeled: 1.5% traspaso + ~1.0-1.25% registry/legal.")
+            "as section 09. USD at FX 445: Low 7.52M / Base 10.33M / High 14.08M. Gross built area 9,634 m2 "
+            "(residential 6,332 + garages 2,712 @ 67.8 m2/unit + gym 120 + coworking 130 + rancho 120 + visitor stalls 220). "
+            "Honest areas: 252.8 m2 total private per home = 128.74 interior net + 67.80 enclosed garage + 56.24 exterior "
+            "(40 homes: 10,111.2 m2). Exit costs not modeled: 1.5% traspaso + ~1.0-1.25% registry/legal.")
     for case in CASES:
         total[f"unit_rate_crc_{case}"] = str(int(round(sums[case])))
     out.append(total)

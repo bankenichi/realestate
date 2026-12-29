@@ -22,17 +22,18 @@ out.clear()
 add('<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="@@H@@" viewBox="0 0 1100 @@H@@">')
 add('<rect width="1100" height="@@H@@" fill="#ffffff"/>')
 txt(PLX - 60, 40, "HERO A - OPENING SHEET: frontal elevations per wall run; z-chain = segment heights between ticks (FFL 0.00)", 13, "#111", "start")
-txt(PLX - 60, 56, "exterior walls top 2.82 = roof slab upstand; interior clear ceiling 2.70; door heads 2.10; window/slider heads 2.40", 8, "#333", "start")
+txt(PLX - 60, 56, "exterior walls top 2.82; interior clear 2.70; door heads 2.10; window/slider heads 2.40; N + E walls face inside block 1 mass -> no openings", 8, "#333", "start")
 
 # wall run: (label, axis, a0, a1, ztop, openings[(tag, k0, k1, z0, z1, kind)])
+# Hero A sits on the penthouse SW bay of block 1: its NORTH and EAST faces abut the
+# block building mass (party walls inside the block), so only S (terrace facade) and
+# W (entry gable) are exterior faces and carry openings.
 WALLS = [
-    ("EXT N", "x", -0.2, 12.4, 2.82, [("W1", 2.15, 3.55, 0.90, 2.40, "win"),   # R18: D1 moved to west face
-                                      ("W2", 4.95, 6.15, 0.90, 2.40, "win"), ("W3", 7.20, 8.10, 1.50, 2.40, "win"),
-                                      ("W4", 8.85, 9.95, 0.90, 2.40, "win"), ("W5", 10.55, 11.75, 1.50, 2.40, "win")]),
+    ("EXT N", "x", -0.2, 12.4, 2.82, []),   # party wall: faces inside block 1 building mass -> no openings
     ("EXT S", "x", -0.2, 12.4, 2.82, [("S1", 1.00, 3.40, 0.0, 2.40, "slide"), ("W6", 5.05, 6.25, 0.90, 2.40, "win"),
                                       ("W7", 7.05, 7.95, 0.90, 2.40, "win"), ("S2", 9.20, 11.60, 0.0, 2.40, "slide")]),
     ("EXT W", "y", -0.2, 8.8, 2.82, [("W8", 1.20, 2.80, 0.90, 2.40, "win"), ("D1", 4.40, 5.30, 0.0, 2.10, "door")]),  # R18: W9 retired, entry D1 here
-    ("EXT E", "y", -0.2, 8.8, 2.82, [("W10", 1.20, 2.60, 0.90, 2.40, "win"), ("W11", 6.60, 7.80, 1.50, 2.40, "win")]),
+    ("EXT E", "y", -0.2, 8.8, 2.82, []),    # party wall: faces inside block 1 building mass -> no openings
     ("BAND_S", "x", 0.0, 8.4, 2.70, [("D3", 1.00, 3.40, 0.0, 2.10, "cased"), ("D4", 5.05, 6.25, 0.0, 2.10, "cased"),
                                      ("D5", 7.25, 8.05, 0.0, 2.10, "door")]),
     ("BAND_N", "x", 0.0, 12.2, 2.70, [("D6", 2.45, 3.25, 0.0, 2.10, "door"),   # R18: D2 retired with foyer
@@ -71,7 +72,8 @@ for lab, ax, a0, a1, zt, ops in WALLS:
     else:
         ox = (1100 - L * S) / 2.0   # centre each panel in the column (ragged-right stack was dead margin)
         oy0 = oy
-    txt(ox, oy0 - 14, lab, 9, "#111", "start")
+    lab_txt = lab + (" (party wall - inside block)" if lab in ("EXT N", "EXT E") else "")
+    txt(ox, oy0 - 14, lab_txt, 9, "#111", "start")
     txt(ox, oy0 - 4, "%.2f run, top %.2f" % (L, zt), 6.5, "#666", "start")
     # wall face + openings
     add('<rect x="%s" y="%s" width="%s" height="%s" fill="#f6f4ef" stroke="#3a3a3a" stroke-width="1"/>'
@@ -95,7 +97,8 @@ for lab, ax, a0, a1, zt, ops in WALLS:
         txt(cx, (y0 + y1) / 2 + 2, tag, 6, "#c62828")
     line(ox, oy0 + H, ox + L * S, oy0 + H, "#3a3a3a", 1.5)   # FFL
     if not ops:
-        txt(ox + L * S / 2, oy0 + H / 2 + 3, "no openings on this run", 8, "#666")
+        msg = "faces inside block building - no openings (party wall)" if lab in ("EXT N", "EXT E") else "no openings on this run"
+        txt(ox + L * S / 2, oy0 + H / 2 + 3, msg, 9, "#555")
     # z chain (heights)
     zc = sorted(set([0.0, zt] + [min(max(o[3], 0), zt) for o in ops] + [min(max(o[4], 0), zt) for o in ops]))
     line(ox - 30, oy0 + H, ox - 30, oy0)

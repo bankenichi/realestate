@@ -153,7 +153,7 @@ def plan(bx, by, block, floor, mir=False, svc=False):
             x0 = u * (MW + XCORR)
             cy = MD / 2 if side == "S" else (MD + CORR + BLK_D) / 2
             txt(x0 + MW / 2, cy, "%s%d%02d" % (block, floor, n), 15, INK, "middle", "bold")
-            txt(x0 + MW / 2, cy - 1.1, "12.60 x 9.00 · 113.4 m² gross · 100.0 net", 9, MUT)
+            txt(x0 + MW / 2, cy - 1.1, "12.60 x 9.00 · 113.4 m² gross · 100.3 net", 9, MUT)
             n += 1
     # gable windows at both ends, per band
     for yb in ((0.0, MD), (MD + CORR, BLK_D)):
@@ -203,7 +203,7 @@ for floor in range(1, 6):
     yn = H - 46
     o.append('<text x="%d" y="%d" font-size="12" fill="%s">Area chain per floor/block: 4 x 113.40 m² modules = 453.60 + service arm 12.60 x 1.80 = 22.68 + hall arm 12.60 x 1.80 = 22.68 + cross hall 1.80 x 19.80 = 35.64 − overlap 3.24 + core 6.00 x 19.80 = 118.80 → 653.40 m² = footprint 33.00 x 19.80 (exact fit, zero slack).</text>'
              % (PAD_L, yn, INK))
-    o.append('<text x="%d" y="%d" font-size="12" fill="%s">Net 4 x 100.0 = 400.1 m² per floor/block (eff 88.2%%). Units W%d01-%d04 / E%d01-%d04 on this floor; 4 units x 5 floors x 2 blocks = 40 site.</text>'
+    o.append('<text x="%d" y="%d" font-size="12" fill="%s">Net 4 x 100.3 = 401.2 m² per floor/block (eff 88.4%%). Units W%d01-%d04 / E%d01-%d04 on this floor; 4 units x 5 floors x 2 blocks = 40 site.</text>'
              % (PAD_L, yn + 20, MUT, floor, floor, floor, floor))
     o.append('</svg>')
     p = os.path.join(OUT, "a_floor_f%d.svg" % floor)

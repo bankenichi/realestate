@@ -11,14 +11,21 @@
   "gross_m2": 226.08,
   "garage_m2": 67.8,
   "corridor_m2": 19.44,
-  "backyard_m2": 36.8
+  "backyard_m2": 36.8,
+  "exterior_m2": 56.24,
+  "enclosed_m2": 196.54,
+  "total_private_m2": 252.78,
+  "total_private_reported_m2": 252.8
  },
  "definitions": {
-  "net": "sum of room USABLE rects (stair counted); slab-void overlap UF-only (none); garage/corridor/backyard excluded",
+  "net": "sum of interior room USABLE rects (stair counted; 34.87 GF + 93.87 UF = 128.74 m2); garage, green corridor and backyard are NOT part of interior net - they are listed separately in total private",
   "gross": "built plate 7.85 x 14.40 = 113.04 m2 x 2 floors = 226.08 m2; garage inside GF plate",
   "plot": "9.20 x 18.40 = 169.28 m2; building 113.04 (66.8% cover); corridor 19.44 + backyard 36.80 = 56.24 outdoor",
   "corridor": "X[7.85,9.20] Y[0,14.40] paver = 19.44 m2 (building-wall run only)",
-  "backyard": "X[0,9.20] Y[14.40,18.40] grass = 36.80 m2 (full plot width)"
+  "backyard": "X[0,9.20] Y[14.40,18.40] grass = 36.80 m2 (full plot width)",
+  "enclosed": "interior net 128.74 m2 + enclosed garage 67.80 m2 = 196.54 m2 enclosed (within walls + roof)",
+  "exterior": "green corridor 19.44 m2 + backyard 36.80 m2 = 56.24 m2 private outdoor space on the plot (paver + grass)",
+  "total_private": "TOTAL PRIVATE AREA (headline) = interior net 128.74 + enclosed garage 67.80 + exterior 56.24 = 252.78 m2 (reported 252.8). Everything a buyer gets with the unit."
  },
  "wall_thickness_m": {
   "exterior": 0.2,

@@ -10,6 +10,24 @@
   "net_within_tolerance": true,
   "terrace_reported_m2": 39.0,
   "gross_reported_m2": 144.0,
+  "interior_envelope_excl_terrace_m2": 105.0,
+  "total_private_exact_m2": 139.34,
+  "total_private_reported_m2": 139.3,
+  "area_basis_note": "Total private = interior net (10 rooms, 100.3 m2) + exterior terrace (39.0 m2 reported; clear 12.20 x 3.20 = 39.04 exact) = 139.3 m2 reported (139.34 exact). Interior envelope excluding terrace = 12.60 x 9.00 footprint minus wall thickness = 105.0 m2; envelope + terrace = 144.0 m2.",
+  "orientation_note": "North and east walls abut the block 1 building mass (party walls, no openings). South wall = terrace facade (S1, S2 slides; W6, W7 windows). West wall = entry gable (D1 entry, W8 window).",
+  "terrace": {
+    "name": "Terrace",
+    "category": "exterior",
+    "level": "Exterior",
+    "position": "South face (adjacent to living, kitchen, laundry and master bedroom)",
+    "dims_clear_m": {
+      "w": 12.2,
+      "d": 3.2
+    },
+    "area_exact_m2": 39.04,
+    "area_reported_m2": 39.0,
+    "material": "Exterior terrace deck"
+  },
   "rooms": [
     {
       "name": "Living / Dining",
@@ -325,40 +343,6 @@
       "to": null,
       "width": 1.6,
       "sill_z": 0.9,
-      "head_z": 2.4
-    },
-    {
-      "tag": "W10_MST_E",
-      "kind": "win",
-      "wall": "HUA_WALL_EXT_EAST",
-      "ax": "y",
-      "a0": 1.2,
-      "a1": 2.6,
-      "t0": 12.2,
-      "t1": 12.4,
-      "hinge": null,
-      "opens": null,
-      "frm": "Master Bedroom",
-      "to": null,
-      "width": 1.4,
-      "sill_z": 0.9,
-      "head_z": 2.4
-    },
-    {
-      "tag": "W11_MBATH_E",
-      "kind": "win",
-      "wall": "HUA_WALL_EXT_EAST",
-      "ax": "y",
-      "a0": 6.6,
-      "a1": 7.8,
-      "t0": 12.2,
-      "t1": 12.4,
-      "hinge": null,
-      "opens": null,
-      "frm": "Master Bath",
-      "to": null,
-      "width": 1.2,
-      "sill_z": 1.5,
       "head_z": 2.4
     },
     {
