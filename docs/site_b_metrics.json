@@ -1,0 +1,84 @@
+{
+  "option": "B",
+  "plot": {
+    "w_m": 196.0,
+    "d_m": 100.6,
+    "area_m2": 19717.6,
+    "ha": 1.97,
+    "note": "[ASSUMPTION - VERIFY LOCALLY] 1.89 ha, flat terrain, entry from north; expanded east 28-Dec (user: expand everything again) to true 9.2 m pitch"
+  },
+  "massing": {
+    "rows": 4,
+    "units_per_row": 10,
+    "units_total": 40,
+    "module_m": [
+      9.2,
+      14.4
+    ],
+    "body_width_m": 7.85,
+    "side_corridor_m": 1.35,
+    "row_length_m": 92.0,
+    "homes_footprint_m2": 4521.6,
+    "residential_gross_m2": 9043.2,
+    "storeys": 2,
+    "floor_to_floor_m": 3.0,
+    "height_m": 6.65,
+    "pending": "resolved 2026-12-28: hero B module 7.85x14.40, F2F 3.0, parapet 6.65"
+  },
+  "hero_b_slot": {
+    "rect_m": [
+      117.575,
+      20.0,
+      126.775,
+      34.4
+    ],
+    "band": "east",
+    "row": "R2",
+    "bay": 2,
+    "note": "fixed world slot; export script + viewer walk-map depend on it; excluded from row massing at source (v03): no U_M/PARTY/PARA/ROOF overlap"
+  },
+  "program_flag": "[RESOLVED 2026-12-28] 40 units at TRUE 9.2 m pitch (body 7.85 + 1.35 side green corridor, hero B schedule): plot expanded to 196x96.6 (user: expand everything again); 2 bands x 10 bays x 2 floors; hero B bay excluded from massing. Party walls deleted - corridor is the seam; 6 m lanes/street meet brief lock; built zone (massing+paved) ~60%.",
+  "parking": {
+    "private_stalls_per_unit": 2,
+    "garage_area_per_unit_m2_range": [
+      30,
+      36
+    ],
+    "visitor_stalls": 4,
+    "ada_stalls": 2,
+    "lane_width_m": 6.0,
+    "note": "garages open onto 6.0 m lanes via 4 m private backyard strips; aprons + entry walks modeled"
+  },
+  "land_use": {
+    "building_footprint_m2": 4521.6,
+    "pavilion_footprint_m2": 116.0,
+    "paved_m2": 7596.2,
+    "coverage_pct": 22.9,
+    "coverage_target_pct": 35.0,
+    "coverage_note": "coverage = residential massing (40 x 7.85 x 14.4) / plot; pavilion footprint reported separately",
+    "green_m2": 7483.8,
+    "green_pct": 38.0,
+    "green_target_pct": 35.0,
+    "deviation": "within target"
+  },
+  "roads": {
+    "lane_width_m": 6.0,
+    "connector_road_m": 6.0,
+    "front_street_m": 6.0,
+    "turning_radius_m": ">=6.0 design intent",
+    "loop": "front street + lanes + N-S connector road",
+    "deviation": "resolved 28-Dec: 6 m lanes / 6 m connector / 6 m street meet brief lock"
+  },
+  "amenities": {
+    "pool_m": [
+      20.0,
+      7.0
+    ],
+    "ranchos": 4,
+    "dog_park_m2": 71.0,
+    "gym_m2": 58.0,
+    "coworking_m2": 58.0,
+    "scope": "hero-grade exteriors only per feasibility brief \u00c2\u00a70b"
+  },
+  "objects_total": 2258
+}

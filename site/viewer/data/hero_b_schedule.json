@@ -1,0 +1,185 @@
+{
+  "option": "B",
+  "unit": "Hero Unit B - 2-storey townhome (3 bed, 2 bath, 2-car garage)",
+  "status": "final",
+  "source": "2026-12-28 04:31:44",
+  "levels": [
+    "Ground",
+    "Upper"
+  ],
+  "rooms": [
+    {
+      "name": "Garage Parking (2-car)",
+      "level": "Ground",
+      "dims_m": "7.45 x 9.10",
+      "area_m2": 67.8,
+      "terrace": false,
+      "parking": true
+    },
+    {
+      "name": "Stair (footprint)",
+      "level": "Ground",
+      "dims_m": "1.20 x 4.80",
+      "area_m2": 5.76,
+      "terrace": false,
+      "parking": false
+    },
+    {
+      "name": "Great Room + Kitchen",
+      "level": "Ground",
+      "dims_m": "4.10 x 4.80",
+      "area_m2": 19.68,
+      "terrace": false,
+      "parking": false
+    },
+    {
+      "name": "Bathroom GF (full 3-pc)",
+      "level": "Ground",
+      "dims_m": "2.05 x 1.60",
+      "area_m2": 3.28,
+      "terrace": false,
+      "parking": false
+    },
+    {
+      "name": "Entry Hall",
+      "level": "Ground",
+      "dims_m": "2.05 x 1.40",
+      "area_m2": 2.87,
+      "terrace": false,
+      "parking": false
+    },
+    {
+      "name": "Laundry / Clothesline",
+      "level": "Ground",
+      "dims_m": "2.05 x 1.60",
+      "area_m2": 3.28,
+      "terrace": false,
+      "parking": false
+    },
+    {
+      "name": "Hall (west arm)",
+      "level": "Upper",
+      "dims_m": "1.10 x 1.00",
+      "area_m2": 1.1,
+      "terrace": false,
+      "parking": false
+    },
+    {
+      "name": "Hall",
+      "level": "Upper",
+      "dims_m": "6.35 x 1.50",
+      "area_m2": 9.53,
+      "terrace": false,
+      "parking": false
+    },
+    {
+      "name": "Master Bedroom",
+      "level": "Upper",
+      "dims_m": "3.85 x 4.20",
+      "area_m2": 16.17,
+      "terrace": false,
+      "parking": false
+    },
+    {
+      "name": "Walk-in Closet",
+      "level": "Upper",
+      "dims_m": "2.40 x 1.90",
+      "area_m2": 4.56,
+      "terrace": false,
+      "parking": false
+    },
+    {
+      "name": "Master Bathroom",
+      "level": "Upper",
+      "dims_m": "2.40 x 2.20",
+      "area_m2": 5.28,
+      "terrace": false,
+      "parking": false
+    },
+    {
+      "name": "Hall (stem)",
+      "level": "Upper",
+      "dims_m": "1.10 x 8.10",
+      "area_m2": 8.91,
+      "terrace": false,
+      "parking": false
+    },
+    {
+      "name": "Bedroom 3",
+      "level": "Upper",
+      "dims_m": "3.50 x 4.60",
+      "area_m2": 16.1,
+      "terrace": false,
+      "parking": false
+    },
+    {
+      "name": "Closet 3",
+      "level": "Upper",
+      "dims_m": "3.50 x 1.20",
+      "area_m2": 4.2,
+      "terrace": false,
+      "parking": false
+    },
+    {
+      "name": "Office / Studio",
+      "level": "Upper",
+      "dims_m": "3.50 x 2.10",
+      "area_m2": 7.35,
+      "terrace": false,
+      "parking": false
+    },
+    {
+      "name": "Bedroom 2",
+      "level": "Upper",
+      "dims_m": "2.65 x 3.40",
+      "area_m2": 9.01,
+      "terrace": false,
+      "parking": false
+    },
+    {
+      "name": "Storage",
+      "level": "Upper",
+      "dims_m": "2.65 x 1.80",
+      "area_m2": 4.77,
+      "terrace": false,
+      "parking": false
+    },
+    {
+      "name": "Closet 4 (bed 2)",
+      "level": "Upper",
+      "dims_m": "2.65 x 0.60",
+      "area_m2": 1.59,
+      "terrace": false,
+      "parking": false
+    },
+    {
+      "name": "Family Bathroom",
+      "level": "Upper",
+      "dims_m": "2.65 x 2.00",
+      "area_m2": 5.3,
+      "terrace": false,
+      "parking": false
+    },
+    {
+      "name": "Green Corridor",
+      "level": "Ground",
+      "dims_m": "1.35 x 14.40",
+      "area_m2": 19.44,
+      "terrace": true,
+      "parking": false
+    },
+    {
+      "name": "Backyard",
+      "level": "Ground",
+      "dims_m": "9.20 x 4.00",
+      "area_m2": 36.8,
+      "terrace": true,
+      "parking": false
+    }
+  ],
+  "interior_net_area_m2": 128.7,
+  "notes": [
+    "Walls: ext 0.20 / partitions 0.10 outside usable rects; garage 67.8 m2 excl. from net.",
+    "GF net 34.87 + UF net 93.87 m2; outdoor corridor 19.44 + backyard 36.80 excl."
+  ]
+}

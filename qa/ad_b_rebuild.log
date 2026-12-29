@@ -1,0 +1,12 @@
+00:01.718  blend            | Read blend: "C:\Users\kenic\Documents\realestate\blender\master_opt_B_condo.blend"
+C:\Users\kenic\Documents\realestate\blender\orchestrator\site_b_build.py:72: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+C:\Users\kenic\Documents\realestate\blender\orchestrator\site_b_build.py:369: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  bpy.context.scene.world = world; world.use_nodes = True
+METRICS_B: {"building_footprint_m2": 3850.0, "paved_m2": 3969.4, "coverage_pct": 34.4, "coverage_target_pct": 35.0, "green_m2": 3380.6, "green_pct": 30.2, "green_target_pct": 35.0, "deviation": "[FLAG] green % below 35 target at 1.12 ha with 33% coverage + 6 m lanes; options: +0.1 ha, narrower lanes, or municipal variance [ASSUMPTION - VERIFY LOCALLY]"}
+Info: Saved "master_opt_B_condo.blend"
+SAVED: C:\Users\kenic\Documents\realestate\blender\master_opt_B_condo.blend
+SITE_B_BUILD_DONE objects=1871
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

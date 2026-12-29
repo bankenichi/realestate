@@ -1,0 +1,398 @@
+/* Costa Rica 40-Unit Showcase — UI theme per specs/art_direction_spec.json → ui_theme
+   Light theme; dark-panel variant documented in README. */
+
+:root {
+  --bg: #FAF7F1;
+  --panel: #FFFFFF;
+  --panel-glass: rgba(255, 255, 255, 0.92);
+  --text: #2A2620;
+  --muted: #7A7264;
+  --accent: #147D6F;
+  --accent-hover: #0F6156;
+  --border: #E3DCCE;
+  --radius-ctl: 8px;
+  --radius-panel: 12px;
+  --font: 'Inter', 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
+  /* WV-02: 'Segoe UI' sits before the generic fallback so U+20A1 (₡) — missing
+     in Consolas here — resolves to a face with a real glyph at every weight
+     (bold .hl rows, .cost-read), instead of a barred fallback. Digits and $
+     still come from the mono faces ahead of it. */
+  --font-mono: 'IBM Plex Mono', 'SFMono-Regular', Consolas, 'Segoe UI', 'Liberation Mono', monospace;
+  --shadow: 0 6px 24px rgba(42, 38, 32, 0.14);
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; }
+body {
+  font-family: var(--font);
+  color: var(--text);
+  background: var(--bg);
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+  overscroll-behavior: none; /* no pull-to-refresh / rubber-band on mobile */
+}
+
+#app { position: fixed; inset: 0; }
+#viewport { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+
+.chrome { transition: opacity 0.25s ease; }
+body.ui-hidden .chrome { opacity: 0; pointer-events: none; }
+/* Back-link to the showcase website: only rendered when the viewer lives at /viewer/ of the site */
+#site-home {
+  position: absolute; right: 14px; bottom: 14px; z-index: 18;
+  font-family: var(--font); font-size: 12px; font-weight: 550; line-height: 1;
+  color: var(--text); text-decoration: none;
+  background: var(--panel-glass); border: 1px solid var(--border);
+  border-radius: var(--radius-ctl); padding: 8px 12px;
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  box-shadow: 0 6px 18px -10px rgba(0, 0, 0, 0.45);
+}
+#site-home:hover { border-color: var(--accent); color: var(--accent-hover); }
+#site-home:focus-visible { outline: 2px solid rgba(20, 125, 111, 0.4); outline-offset: 1px; }
+body:not(.in-site) #site-home { display: none; }
+
+/* ── Top bar ─────────────────────────────────────────────────── */
+#topbar {
+  position: absolute; top: 0; left: 0; right: 0; z-index: 20;
+  display: flex; align-items: center; gap: 10px;
+  padding: 8px 14px;
+  background: var(--panel-glass);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(8px);
+  flex-wrap: nowrap; /* single row on desktop; <=640px restores the 2-row layout */
+}
+#titleblock { display: flex; flex-direction: column; line-height: 1.15; margin-right: 4px; min-width: 0; flex: 0 1 auto; overflow: hidden; }
+#titleblock h1 { font-size: 15px; font-weight: 650; margin: 0; letter-spacing: 0.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#subtitle { font-size: 11px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.spacer { flex: 1 1 0; min-width: 0; }
+
+#option-switch, #mode-switch { display: flex; gap: 6px; flex: 0 0 auto; }
+#lighting-toggle { flex: 0 0 auto; }
+.opt-btn, .mode-btn {
+  font-family: var(--font); font-size: 12.5px; color: var(--text);
+  background: transparent; border: 1px solid var(--border);
+  border-radius: var(--radius-ctl); padding: 6px 12px; cursor: pointer;
+  display: inline-flex; align-items: center; gap: 6px;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+.opt-btn b {
+  font-size: 13px; width: 20px; height: 20px; border-radius: 50%;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: var(--border); color: var(--text);
+}
+.opt-btn.active, .mode-btn.active {
+  background: var(--accent); border-color: var(--accent); color: #fff;
+}
+.opt-btn.active b { background: rgba(255,255,255,0.25); color: #fff; }
+.opt-btn:hover:not(.active), .mode-btn:hover:not(.active) { border-color: var(--accent); color: var(--accent-hover); }
+.opt-btn:focus-visible, .mode-btn:focus-visible, button:focus-visible, input:focus-visible {
+  outline: 2px solid rgba(20, 125, 111, 0.4); outline-offset: 1px;
+}
+
+/* Pill toggle (lighting) — 44×24 track, 18px knob, per ui_theme */
+.pill-toggle { display: flex; align-items: center; gap: 8px; }
+.pill-label { font-size: 11.5px; color: var(--muted); white-space: nowrap; }
+.pill-toggle .pill-label:first-child { color: var(--text); font-weight: 550; }
+.pill-toggle.golden .pill-label:last-child { color: var(--text); font-weight: 550; }
+.pill-toggle.golden .pill-label:first-child { color: var(--muted); font-weight: 400; }
+.pill {
+  position: relative; width: 44px; height: 24px; flex: 0 0 auto;
+  border-radius: 12px; border: 1px solid var(--border);
+  background: var(--panel); cursor: pointer; padding: 0;
+  transition: background 0.2s, border-color 0.2s;
+}
+.pill .knob {
+  position: absolute; top: 2px; left: 2px; width: 18px; height: 18px;
+  border-radius: 50%; background: #fff;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.35);
+  transition: left 0.2s ease;
+}
+.pill[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); }
+.pill[aria-pressed="true"] .knob { left: 22px; }
+
+#topbar-actions { display: flex; gap: 5px; flex: 0 0 auto; }
+.icon-btn {
+  font-family: var(--font); font-size: 12px; color: var(--text);
+  background: transparent; border: 1px solid var(--border);
+  border-radius: var(--radius-ctl); padding: 6px 10px; cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+.icon-btn:hover { border-color: var(--accent); color: var(--accent-hover); }
+.icon-btn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+/* ── Status chips ────────────────────────────────────────────── */
+#status-chips {
+  position: absolute; top: 64px; left: 14px; z-index: 15;
+  display: flex; flex-direction: column; gap: 6px; align-items: flex-start;
+}
+.chip {
+  font-size: 11px; letter-spacing: 0.04em; padding: 4px 9px;
+  border-radius: 999px; border: 1px solid var(--border);
+  background: var(--panel-glass); backdrop-filter: blur(6px);
+}
+.chip-amber { background: #D9903F; border-color: #D9903F; color: #fff; font-weight: 650; }
+.chip-teal { background: var(--accent); border-color: var(--accent); color: #fff; }
+.chip-mono { font-family: var(--font-mono); color: var(--muted); }
+
+#loadbar {
+  position: absolute; top: 64px; left: 50%; transform: translateX(-50%);
+  z-index: 30; width: min(420px, 70vw); height: 22px;
+  background: var(--panel-glass); border: 1px solid var(--border);
+  border-radius: 999px; overflow: hidden; backdrop-filter: blur(6px);
+}
+#loadbar-fill {
+  position: absolute; inset: 0; width: 0%;
+  background: linear-gradient(90deg, var(--accent), #2AA392);
+  transition: width 0.15s ease;
+}
+#loadbar-text {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  font-size: 11px; font-family: var(--font-mono); color: var(--text);
+  text-shadow: 0 0 3px var(--panel);
+}
+
+/* ── Preset bar ──────────────────────────────────────────────── */
+#presetbar {
+  position: absolute; bottom: 14px; left: 50%; transform: translateX(-50%);
+  z-index: 20; display: flex; gap: 6px; padding: 8px;
+  background: var(--panel-glass); border: 1px solid var(--border);
+  border-radius: var(--radius-panel); backdrop-filter: blur(8px);
+  box-shadow: var(--shadow); max-width: calc(100vw - 24px);
+  overflow-x: auto; scrollbar-width: thin;
+}
+#presetbar.hidden { display: none; }
+.preset-btn {
+  font-family: var(--font); font-size: 12px; color: var(--text);
+  background: transparent; border: 1px solid var(--border);
+  border-radius: var(--radius-ctl); padding: 7px 11px; cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+.preset-btn:hover { border-color: var(--accent); color: var(--accent-hover); }
+.preset-btn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+/* ── Popovers ────────────────────────────────────────────────── */
+.popover {
+  position: absolute; z-index: 40;
+  background: var(--panel); border: 1px solid var(--border);
+  border-radius: var(--radius-panel); box-shadow: var(--shadow);
+  padding: 14px 16px; max-width: min(360px, calc(100vw - 24px));
+}
+.popover h2 { font-size: 13px; margin: 0 0 10px; font-weight: 650; }
+#layers-pop { top: 64px; right: 14px; }
+#help-pop { top: 50%; left: 50%; transform: translate(-50%, -50%); width: min(430px, calc(100vw - 24px)); }
+
+.layer-row {
+  display: flex; align-items: center; gap: 9px; padding: 6px 2px;
+  font-size: 13px; cursor: pointer;
+}
+.layer-row input { accent-color: var(--accent); width: 15px; height: 15px; }
+.layer-row em { color: var(--muted); font-style: normal; font-size: 11px; }
+.hint { font-size: 11px; color: var(--muted); line-height: 1.5; }
+.hint code, code { font-family: var(--font-mono); font-size: 10.5px; background: var(--bg); border: 1px solid var(--border); border-radius: 4px; padding: 0 4px; }
+
+.keys { list-style: none; margin: 0 0 10px; padding: 0; }
+.keys li { padding: 4px 0; font-size: 12.5px; border-bottom: 1px dashed var(--border); }
+.keys li:last-child { border-bottom: 0; }
+.keys em { color: var(--muted); font-style: normal; font-size: 11px; }
+kbd {
+  font-family: var(--font-mono); font-size: 11px;
+  background: var(--bg); border: 1px solid var(--border); border-bottom-width: 2px;
+  border-radius: 5px; padding: 1px 6px;
+}
+
+/* ── Drawers ─────────────────────────────────────────────────── */
+/* Drawers start below the top bar (ui.js keeps --topbar-h in sync with its
+   real height, which wraps to two rows on phones) so the bar's buttons stay
+   clickable while a drawer is open. */
+.drawer {
+  position: absolute; top: var(--topbar-h, 52px); right: 0; bottom: 0; z-index: 50;
+  width: min(420px, 92vw);
+  display: flex; flex-direction: column;
+  background: var(--panel-glass); backdrop-filter: blur(10px);
+  border-left: 1px solid var(--border); box-shadow: var(--shadow);
+  transform: translateX(0); transition: transform 0.28s ease;
+}
+.drawer[hidden] { display: none; }
+.drawer.slide-out { transform: translateX(105%); }
+.drawer-head {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 16px 10px; border-bottom: 1px solid var(--border);
+}
+.drawer-head h2 { font-size: 14px; margin: 0; font-weight: 650; }
+#bp-option-tag {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 20px; height: 20px; border-radius: 50%;
+  background: var(--accent); color: #fff; font-size: 11px;
+}
+.drawer-close {
+  background: transparent; border: 1px solid var(--border); color: var(--muted);
+  width: 28px; height: 28px; border-radius: var(--radius-ctl);
+  font-size: 16px; line-height: 1; cursor: pointer;
+}
+.drawer-close:hover { border-color: var(--accent); color: var(--accent-hover); }
+.drawer-body { flex: 1; overflow-y: auto; padding: 12px 16px; }
+.drawer-foot { padding: 8px 16px 12px; border-top: 1px solid var(--border); }
+.drawer-controls { display: flex; gap: 10px; padding: 10px 16px 0; flex-wrap: wrap; }
+
+.seg { display: inline-flex; border: 1px solid var(--border); border-radius: var(--radius-ctl); overflow: hidden; }
+.seg button {
+  font-family: var(--font); font-size: 12px; padding: 6px 12px;
+  background: transparent; border: 0; color: var(--muted); cursor: pointer;
+}
+.seg button + button { border-left: 1px solid var(--border); }
+.seg button.active { background: var(--accent); color: #fff; }
+.seg button:hover:not(.active) { color: var(--accent-hover); }
+
+.muted { color: var(--muted); font-size: 12.5px; }
+.pending-card {
+  border: 1px dashed var(--border); border-radius: var(--radius-panel);
+  padding: 18px 16px; text-align: center; color: var(--muted); font-size: 12.5px;
+  background: rgba(250, 247, 241, 0.6);
+}
+.pending-card b { color: var(--text); display: block; margin-bottom: 6px; font-size: 13px; }
+
+/* Room schedule table — blueprint typography per art spec (metric, halo legibility) */
+table.sched { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+table.sched th {
+  text-align: left; font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.06em;
+  color: var(--muted); border-bottom: 1.5px solid var(--border); padding: 5px 6px;
+  font-weight: 600;
+}
+table.sched td { padding: 5px 6px; border-bottom: 1px solid var(--border); }
+table.sched td.num, table.sched th.num { text-align: right; font-family: var(--font-mono); font-size: 11.5px; }
+table.sched tr.terrace td { color: var(--muted); }
+table.sched tr.total td { font-weight: 650; border-top: 1.5px solid var(--text); }
+.sched-note { font-size: 11px; color: var(--muted); margin: 8px 0 0; line-height: 1.5; }
+.bp-plan { margin: 0; }
+.bp-plan img, .bp-plan svg { width: 100%; height: auto; border: 0; border-radius: 0; background: #fff; }
+/* R60: zoom/pan viewport for the plan sheet inside the drawer */
+.bp-zoom {
+  position: relative; margin: 0 0 12px; height: 420px; overflow: hidden;
+  border: 1px solid var(--border); border-radius: var(--radius-ctl);
+  background: #fff; cursor: grab; touch-action: none;
+}
+.bp-zoom.panning { cursor: grabbing; }
+.bp-zoom .bp-plan { position: absolute; inset: 0; transform-origin: 0 0; }
+.bp-zoom .bp-plan svg { width: 100%; height: 100%; }
+.bp-zoombar { position: absolute; top: 8px; right: 8px; display: flex; gap: 6px; z-index: 2; }
+.bp-zoombar button {
+  min-width: 30px; height: 30px; padding: 0 8px; cursor: pointer;
+  border: 1px solid var(--border); border-radius: var(--radius-ctl);
+  background: #fff; color: var(--text); font: 600 13px/1 var(--font-ui, system-ui);
+}
+.bp-zoombar button:hover { border-color: var(--accent); color: var(--accent-hover); }
+/* R60.1: floor switcher for multi-floor plan sheets */
+.bp-floorbar { position: absolute; bottom: 8px; left: 8px; display: flex; gap: 6px; z-index: 2; }
+.bp-floorbar button {
+  min-width: 30px; height: 30px; padding: 0 8px; cursor: pointer;
+  border: 1px solid var(--border); border-radius: var(--radius-ctl);
+  background: #fff; color: var(--text); font: 600 12px/1 var(--font-ui, system-ui);
+}
+.bp-floorbar button:hover { border-color: var(--accent); color: var(--accent-hover); }
+.bp-floorbar button.active { border-color: var(--accent); color: var(--accent-hover); background: var(--accent-soft, #eef6f5); }
+
+/* Cost table */
+table.cost { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+table.cost th, table.cost td { padding: 6px; border-bottom: 1px solid var(--border); text-align: right; }
+table.cost th:first-child, table.cost td:first-child { text-align: left; }
+table.cost th { font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+table.cost td { font-family: var(--font-mono); font-size: 11.5px; }
+table.cost td:first-child { font-family: var(--font); font-size: 12.5px; }
+table.cost tr.hl td { background: rgba(20, 125, 111, 0.07); font-weight: 650; }
+.cost-read {
+  margin-top: 12px; padding: 10px 12px; font-size: 12px; line-height: 1.55;
+  background: rgba(20, 125, 111, 0.06); border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius-ctl) var(--radius-ctl) 0;
+}
+
+/* ── Toast ───────────────────────────────────────────────────── */
+#toast {
+  position: absolute; bottom: 76px; left: 50%; transform: translateX(-50%);
+  z-index: 60; background: var(--text); color: #FAF7F1;
+  font-size: 12px; padding: 8px 14px; border-radius: var(--radius-ctl);
+  box-shadow: var(--shadow); max-width: min(520px, calc(100vw - 24px));
+}
+
+/* ── Exit-walk pill (FP mode; touch devices have no Esc) ─────── */
+#fp-exit {
+  position: absolute; right: 14px; bottom: 76px; z-index: 35;
+  font-family: var(--font); font-size: 13px; font-weight: 600;
+  color: #fff; background: var(--accent); border: 0; border-radius: 999px;
+  padding: 10px 18px; cursor: pointer; box-shadow: var(--shadow);
+}
+#fp-exit:hover { background: var(--accent-hover); }
+#fp-exit[hidden] { display: none; }
+
+/* ── Responsive: tablet & small ──────────────────────────────── */
+@media (max-width: 1440px) {
+  /* the option subtitle is long (Option B especially); drop it before the title
+     starts truncating mid-word */
+  #subtitle { display: none; }
+  .icon-btn { padding: 6px 8px; }
+}
+@media (max-width: 1024px) {
+  #topbar { gap: 8px; padding: 6px 10px; }
+  #titleblock { display: none; }
+  .icon-btn { padding: 6px 8px; }
+  #presetbar { bottom: 8px; padding: 6px; }
+  .preset-btn { padding: 6px 9px; font-size: 11.5px; }
+}
+@media (max-width: 640px) {
+  .opt-btn span { display: none; }
+  .opt-btn { padding: 6px 9px; }
+  .pill-toggle .pill-label { display: none; }
+  /* two-row topbar: switches + lighting pill on row 1, actions scroll on row 2 */
+  #topbar { flex-wrap: wrap; gap: 6px; row-gap: 6px; padding: 6px 8px; padding-top: calc(6px + env(safe-area-inset-top)); }
+  .spacer { display: none; }
+  #lighting-toggle { margin-left: auto; }
+  #topbar-actions { order: 10; width: 100%; overflow-x: auto; scrollbar-width: none; }
+  #status-chips { top: 104px; }
+  #loadbar { top: 104px; }
+  #layers-pop { top: 104px; right: 8px; }
+  #help-pop { width: calc(100vw - 16px); max-height: 72vh; overflow-y: auto; }
+  .drawer { width: 100vw; }
+  #presetbar {
+    left: 8px; right: 8px; transform: none; max-width: none;
+    bottom: calc(8px + env(safe-area-inset-bottom));
+    justify-content: flex-start;
+  }
+  #fp-exit { right: 10px; bottom: calc(64px + env(safe-area-inset-bottom)); }
+  #toast { bottom: calc(150px + env(safe-area-inset-bottom)); }
+}
+/* coarse pointers (phones/tablets): thumb-sized targets everywhere */
+@media (pointer: coarse) {
+  .opt-btn, .mode-btn, .icon-btn, .preset-btn, .seg button, .drawer-close { min-height: 38px; }
+  .icon-btn, .preset-btn { padding: 8px 12px; }
+}
+
+/* -- On-screen touch stick (FP mode, coarse pointers; created by controls.js) -- */
+#touch-stick {
+  position: fixed;
+  width: 112px;
+  height: 112px;
+  margin: 0;
+  border-radius: 50%;
+  border: 2px solid rgba(20, 125, 111, 0.55);
+  background: rgba(255, 255, 255, 0.16);
+  pointer-events: none;
+  z-index: 40;
+}
+#touch-knob {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 44px;
+  height: 44px;
+  margin: -22px 0 0 -22px;
+  border-radius: 50%;
+  background: rgba(20, 125, 111, 0.75);
+}
+/* R51: coarse pointers get a permanent docked pad in walk mode (user: "no
+   on-screen walk controls"); controls.js adds .docked and never repositions it */
+#touch-stick.docked {
+  left: 16px;
+  top: auto;
+  bottom: calc(84px + env(safe-area-inset-bottom));
+}

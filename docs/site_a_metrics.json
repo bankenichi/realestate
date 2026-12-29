@@ -1,0 +1,83 @@
+{
+  "option": "A",
+  "plot": {
+    "w_m": 150.0,
+    "d_m": 80.0,
+    "area_m2": 12000.0,
+    "ha": 1.2,
+    "note": "[ASSUMPTION - VERIFY LOCALLY] 1.2 ha, flat terrain, entry from north"
+  },
+  "massing": {
+    "blocks": 2,
+    "storeys": 5,
+    "units_per_floor_per_block": 4,
+    "units_total": 40,
+    "module_m": [
+      12.6,
+      9.0
+    ],
+    "block_footprint_m": [
+      33.0,
+      19.8
+    ],
+    "bar_type": "double-loaded: 2 bays/side + 1.8 m central corridor + 6 m end core",
+    "residential_gross_m2": 4536.0,
+    "net_to_gross_efficiency": 0.882,
+    "height_m": 15.9,
+    "pending": "resolved 2026-12-28: hero A module 12.60x9.00, FH 3.0"
+  },
+  "parking": {
+    "type": "2-level structured deck (locked base case per cost dossier)",
+    "striped_stalls": 96,
+    "required_min": 88,
+    "ada_stalls": 0,
+    "visitor_stalls": 0,
+    "stall_m": [
+      2.5,
+      5.0
+    ],
+    "aisle_m": 6.0,
+    "level_height_m": 3.0,
+    "ramp": {
+      "run_m": 18.0,
+      "rise_m": 3.0,
+      "slope": "1:6 (15%)"
+    },
+    "deck_footprint_m2": 1536.0,
+    "note": "entry/exit stubs on north edge; detailed circulation audit at QA gate"
+  },
+  "land_use": {
+    "building_footprint_m2": 3056.8,
+    "paved_m2": 4051.0,
+    "coverage_pct": 25.5,
+    "coverage_target_pct": 35.0,
+    "green_plus_paths_m2": 4892.2,
+    "green_pct": 40.8,
+    "green_target_pct": 35.0,
+    "green_roof_m2_extra": 1536.0
+  },
+  "roads": {
+    "lane_width_m": 6.0,
+    "turning_radius_m": ">=6.0 design intent (fillets not modeled in v02)",
+    "sidewalk_m": 1.5,
+    "note": "loop: north road + W/E lanes + south lane"
+  },
+  "amenities": {
+    "pool_m": [
+      25.0,
+      8.0
+    ],
+    "pool_area_m2": 200.0,
+    "pool_deck_m2": 152.0,
+    "ranchos": 4,
+    "rancho_m": [
+      3.0,
+      3.0
+    ],
+    "dog_park_m2": 120.0,
+    "gym_m2": 70.0,
+    "coworking_m2": 80.0,
+    "scope": "hero-grade exteriors only per feasibility brief \u00a70b"
+  },
+  "objects_total": 1083
+}

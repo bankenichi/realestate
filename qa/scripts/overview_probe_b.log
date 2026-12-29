@@ -1,0 +1,72 @@
+﻿00:01.797  blend            | Read blend: "C:\Users\kenic\Documents\realestate\blender\master_opt_B_condo.blend"
+blender.exe : C:\Users\kenic\Documents\realestate\qa\scripts\overview_refine_probe.py:46: DeprecationWarning: 
+'World.use_nodes' is expected to be removed in Blender 6.0
+At line:1 char:244
++ ... oding utf8; & "C:\Program Files\Blender Foundation\Blender 5.3\blende ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\kenic\... in Blender 6.0:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  nodes = w.node_tree.nodes if (w and w.use_nodes) else []
+PROBE_AD_FILE blender/master_opt_B_condo.blend
+PROBE_AD_SCENE master_opt_B engine BLENDER_EEVEE
+PROBE_AD_CAMS
+  CAM CAM_B_AERIAL loc [195.0, -50.0, 80.0] lens 35.0 euler [60.8, -0.0, 53.5]
+  CAM CAM_B_STREET loc [80.0, 82.0, 6.0] lens 30.0 euler [82.9, 0.0, 180.0]
+  CAM CAM_B_SPINE loc [40.0, 38.5, 2.2] lens 28.0 euler [89.0, -0.0, -90.0]
+  CAM CAM_B_AMENITY loc [60.0, 22.0, 5.0] lens 32.0 euler [79.8, -0.0, 126.9]
+PROBE_AD_LIGHTS
+  LIGHT SUN_B SUN E 3.5 col [1.0, 1.0, 1.0] euler [35.0, 0.0, -125.0]
+PROBE_AD_WORLD ['OUTPUT_WORLD', 'BACKGROUND']
+PROBE_AD_MESHES 1708
+PROBE_AD_SITEBBOX x0.00..160.00 y0.00..71.54 z-1.69..7.35
+PROBE_AD_MAJOR
+  MAJ AM_COWORK_BODY x108.00..118.00 y3.00..11.00 z0.00..3.60
+  MAJ AM_GYM_BODY x92.00..102.00 y3.00..10.00 z0.00..3.40
+  MAJ AM_PDECK_N x24.00..52.00 y11.00..14.00 z0.05..0.06
+  MAJ AM_PDECK_S x24.00..52.00 y1.00..3.00 z0.05..0.06
+  MAJ PARA_R10_0 x2.00..76.00 y44.50..44.70 z6.45..7.35
+  MAJ PARA_R10_1 x2.00..76.00 y56.80..57.00 z6.45..7.35
+  MAJ PARA_R11_0 x84.00..158.00 y44.50..44.70 z6.45..7.35
+  MAJ PARA_R11_1 x84.00..158.00 y56.80..57.00 z6.45..7.35
+  MAJ PARA_R20_0 x2.00..76.00 y20.00..20.20 z6.45..7.35
+  MAJ PARA_R20_1 x2.00..76.00 y32.30..32.50 z6.45..7.35
+  MAJ PARA_R21_0 x84.00..158.00 y20.00..20.20 z6.45..7.35
+  MAJ PARA_R21_1 x84.00..158.00 y32.30..32.50 z6.45..7.35
+  MAJ RD_00 x0.00..160.00 y63.00..69.00 z0.01..0.02
+  MAJ RD_02 x77.00..83.00 y14.00..69.00 z0.01..0.02
+  MAJ RD_03 x2.00..76.00 y57.00..63.00 z0.01..0.02
+  MAJ RD_04 x84.00..158.00 y57.00..63.00 z0.01..0.02
+  MAJ RD_05 x2.00..76.00 y14.00..20.00 z0.01..0.02
+  MAJ RD_06 x84.00..158.00 y14.00..20.00 z0.01..0.02
+  MAJ ROOF_G_R10 x2.20..75.80 y44.70..56.80 z6.46..6.47
+  MAJ ROOF_G_R11 x84.20..157.80 y44.70..56.80 z6.46..6.47
+  MAJ ROOF_G_R20 x2.20..75.80 y20.20..32.30 z6.46..6.47
+  MAJ ROOF_G_R21 x84.20..157.80 y20.20..32.30 z6.46..6.47
+  MAJ ROOF_R10 x2.00..76.00 y44.50..57.00 z6.20..6.45
+  MAJ ROOF_R11 x84.00..158.00 y44.50..57.00 z6.20..6.45
+  MAJ ROOF_R20 x2.00..76.00 y20.00..32.50 z6.20..6.45
+  MAJ ROOF_R21 x84.00..158.00 y20.00..32.50 z6.20..6.45
+  MAJ TREE_CANOPY_02 x30.43..33.57 y67.95..71.25 z1.66..5.75
+  MAJ TREE_CANOPY_03 x42.30..45.70 y67.81..71.39 z2.24..5.82
+  MAJ TREE_CANOPY_04 x54.16..57.84 y67.66..71.54 z2.19..6.52
+  MAJ TREE_CANOPY_08 x102.30..105.70 y67.81..71.39 z1.81..6.25
+  MAJ TREE_CANOPY_09 x114.16..117.84 y67.66..71.54 z2.42..6.29
+  MAJ TREE_CANOPY_13 x66.30..69.70 y4.21..7.79 z2.02..6.04
+  MAJ TREE_CANOPY_14 x78.16..81.84 y4.06..7.94 z1.96..6.76
+  MAJ TREE_CANOPY_17 x146.43..149.57 y4.35..7.65 z1.66..5.75
+  MAJ TREE_CANOPY_18 x78.80..82.20 y22.21..25.79 z2.24..5.82
+  MAJ TREE_CANOPY_19 x78.66..82.34 y46.06..49.94 z2.19..6.52
+PROBE_AD_COLL
+COL 00_Site_Terrain_Roads objs 179
+COL 01_Parking_Allocation objs 11
+COL 02_Amenities_Pool_Ranchos objs 31
+COL 03_Amenities_Gym_Cowork_DogPark objs 19
+COL 04_Buildings_Shells_Instanced objs 1468
+COL 05_Hero_Unit_100m2_Interior objs 0
+COL 06_Lighting_Cameras objs 5
+COL 07_Blueprint_Helpers objs 0
+PROBE_AD_DONE
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

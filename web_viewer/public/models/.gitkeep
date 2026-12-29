@@ -1,0 +1,2 @@
+# Phase 5: drop real exports here as opt_A.glb / opt_B.glb.
+# The app HEAD-checks /models/opt_A.glb on option switch: 200 -> load GLB, 404 -> placeholder scene.

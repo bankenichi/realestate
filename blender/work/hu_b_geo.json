@@ -1,0 +1,3197 @@
+{
+"HUB_BG_CONTEXT_GROUND": [
+-60.0,
+-60.0,
+-0.36,
+60.0,
+80.0,
+-0.26,
+"ContextGround"
+],
+"HUB_CEILING_G": [
+0.2,
+0.2,
+2.68,
+7.65,
+14.2,
+2.7,
+"Paint White Ceilings"
+],
+"HUB_CEILING_U": [
+0.2,
+0.2,
+5.68,
+7.65,
+14.2,
+5.7,
+"Paint White Ceilings"
+],
+"HUB_DOOR_BATH_F_HEAD": [
+4.9,
+0.6,
+5.04,
+5.0,
+1.4,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_BATH_F_JAMB1": [
+4.9,
+0.6,
+3.0,
+5.0,
+0.66,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_BATH_F_JAMB2": [
+4.9,
+1.34,
+3.0,
+5.0,
+1.4,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_BATH_F_LEAF": [
+4.93,
+0.63,
+3.01,
+4.97,
+1.37,
+5.07,
+"Wood Teak Warm"
+],
+"HUB_DOOR_BATH_G_HEAD": [
+5.5,
+9.5,
+2.04,
+5.6,
+10.3,
+2.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_BATH_G_JAMB1": [
+5.5,
+9.5,
+0.0,
+5.6,
+9.56,
+2.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_BATH_G_JAMB2": [
+5.5,
+10.24,
+0.0,
+5.6,
+10.3,
+2.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_BATH_G_LEAF": [
+5.53,
+9.53,
+0.01,
+5.57,
+10.27,
+2.07,
+"Wood Teak Warm"
+],
+"HUB_DOOR_BED2_HEAD": [
+4.9,
+5.9,
+5.04,
+5.0,
+6.7,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_BED2_JAMB1": [
+4.9,
+5.9,
+3.0,
+5.0,
+5.96,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_BED2_JAMB2": [
+4.9,
+6.64,
+3.0,
+5.0,
+6.7,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_BED2_LEAF": [
+4.93,
+5.93,
+3.01,
+4.97,
+6.67,
+5.07,
+"Wood Teak Warm"
+],
+"HUB_DOOR_BED3_HEAD": [
+3.7,
+3.6,
+5.04,
+3.8,
+4.4,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_BED3_JAMB1": [
+3.7,
+3.6,
+3.0,
+3.8,
+3.66,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_BED3_JAMB2": [
+3.7,
+4.34,
+3.0,
+3.8,
+4.4,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_BED3_LEAF": [
+3.73,
+3.63,
+3.01,
+3.77,
+4.37,
+5.07,
+"Wood Teak Warm"
+],
+"HUB_DOOR_CLOSET3_HEAD": [
+1.8,
+4.8,
+5.04,
+2.6,
+4.9,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_CLOSET3_JAMB1": [
+1.8,
+4.8,
+3.0,
+1.86,
+4.9,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_CLOSET3_JAMB2": [
+2.54,
+4.8,
+3.0,
+2.6,
+4.9,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_CLOSET4_HEAD": [
+5.6,
+4.8,
+5.04,
+6.4,
+4.9,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_CLOSET4_JAMB1": [
+5.6,
+4.8,
+3.0,
+5.66,
+4.9,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_CLOSET4_JAMB2": [
+6.34,
+4.8,
+3.0,
+6.4,
+4.9,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_ENTRY_HEAD": [
+5.5,
+11.3,
+2.04,
+5.6,
+12.1,
+2.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_ENTRY_JAMB1": [
+5.5,
+11.3,
+0.0,
+5.6,
+11.36,
+2.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_ENTRY_JAMB2": [
+5.5,
+12.04,
+0.0,
+5.6,
+12.1,
+2.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_ENTRY_LEAF": [
+5.53,
+11.33,
+0.01,
+5.57,
+12.07,
+2.07,
+"Wood Teak Warm"
+],
+"HUB_DOOR_ENTRY_MAIN_HEAD": [
+7.69,
+11.4,
+2.04,
+7.81,
+12.3,
+2.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_ENTRY_MAIN_JAMB1": [
+7.69,
+11.4,
+0.0,
+7.81,
+11.46,
+2.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_ENTRY_MAIN_JAMB2": [
+7.69,
+12.24,
+0.0,
+7.81,
+12.3,
+2.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_ENTRY_MAIN_LEAF": [
+7.73,
+11.43,
+0.01,
+7.77,
+12.27,
+2.07,
+"Wood Ipe Dark Accent"
+],
+"HUB_DOOR_GARAGE_HOUSE_HEAD": [
+4.5,
+9.3,
+2.04,
+5.4,
+9.4,
+2.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_GARAGE_HOUSE_JAMB1": [
+4.5,
+9.3,
+0.0,
+4.56,
+9.4,
+2.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_GARAGE_HOUSE_JAMB2": [
+5.34,
+9.3,
+0.0,
+5.4,
+9.4,
+2.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_GARAGE_HOUSE_LEAF": [
+4.53,
+9.33,
+0.01,
+5.37,
+9.37,
+2.07,
+"Wood Teak Warm"
+],
+"HUB_DOOR_LAUNDRY_HEAD": [
+5.5,
+12.9,
+2.04,
+5.6,
+13.7,
+2.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_LAUNDRY_JAMB1": [
+5.5,
+12.9,
+0.0,
+5.6,
+12.96,
+2.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_LAUNDRY_JAMB2": [
+5.5,
+13.64,
+0.0,
+5.6,
+13.7,
+2.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_LAUNDRY_LEAF": [
+5.53,
+12.93,
+0.01,
+5.57,
+13.67,
+2.07,
+"Wood Teak Warm"
+],
+"HUB_DOOR_LAUNDRY_YARD_HEAD": [
+5.9,
+14.24,
+2.04,
+6.8,
+14.36,
+2.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_LAUNDRY_YARD_JAMB1": [
+5.9,
+14.24,
+0.0,
+5.96,
+14.36,
+2.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_LAUNDRY_YARD_JAMB2": [
+6.74,
+14.24,
+0.0,
+6.8,
+14.36,
+2.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_LAUNDRY_YARD_LEAF": [
+5.93,
+14.28,
+0.01,
+6.77,
+14.32,
+2.07,
+"Wood Teak Warm"
+],
+"HUB_DOOR_MASTER_HEAD": [
+5.4,
+9.9,
+5.04,
+6.2,
+10.0,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_MASTER_JAMB1": [
+5.4,
+9.9,
+3.0,
+5.46,
+10.0,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_MASTER_JAMB2": [
+6.14,
+9.9,
+3.0,
+6.2,
+10.0,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_MASTER_LEAF": [
+5.43,
+9.93,
+3.01,
+6.17,
+9.97,
+5.07,
+"Wood Teak Warm"
+],
+"HUB_DOOR_MBATH2_HEAD": [
+3.7,
+12.7,
+5.04,
+3.8,
+13.5,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_MBATH2_JAMB1": [
+3.7,
+12.7,
+3.0,
+3.8,
+12.76,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_MBATH2_JAMB2": [
+3.7,
+13.44,
+3.0,
+3.8,
+13.5,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_MBATH2_LEAF": [
+3.73,
+12.73,
+3.01,
+3.77,
+13.47,
+5.07,
+"Wood Teak Warm"
+],
+"HUB_DOOR_MBATH_HEAD": [
+1.6,
+11.9,
+5.04,
+2.4,
+12.0,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_MBATH_JAMB1": [
+1.6,
+11.9,
+3.0,
+1.66,
+12.0,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_MBATH_JAMB2": [
+2.34,
+11.9,
+3.0,
+2.4,
+12.0,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_MBATH_LEAF": [
+1.63,
+11.93,
+3.01,
+2.37,
+11.97,
+5.07,
+"Wood Teak Warm"
+],
+"HUB_DOOR_OFFICE_HEAD": [
+1.8,
+8.3,
+5.04,
+2.6,
+8.4,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_OFFICE_JAMB1": [
+1.8,
+8.3,
+3.0,
+1.86,
+8.4,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_OFFICE_JAMB2": [
+2.54,
+8.3,
+3.0,
+2.6,
+8.4,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_OFFICE_LEAF": [
+1.83,
+8.33,
+3.01,
+2.57,
+8.37,
+5.07,
+"Wood Teak Warm"
+],
+"HUB_DOOR_WIC2_HEAD": [
+4.9,
+3.0,
+5.04,
+5.0,
+3.8,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_WIC2_JAMB1": [
+4.9,
+3.0,
+3.0,
+5.0,
+3.06,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_WIC2_JAMB2": [
+4.9,
+3.74,
+3.0,
+5.0,
+3.8,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_WIC2_LEAF": [
+4.93,
+3.03,
+3.01,
+4.97,
+3.77,
+5.07,
+"Wood Teak Warm"
+],
+"HUB_DOOR_WIC_HEAD": [
+3.7,
+10.3,
+5.04,
+3.8,
+11.1,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_WIC_JAMB1": [
+3.7,
+10.3,
+3.0,
+3.8,
+10.36,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_DOOR_WIC_JAMB2": [
+3.7,
+11.04,
+3.0,
+3.8,
+11.1,
+5.1,
+"Metal Dark Bronze"
+],
+"HUB_FIX_BED_2_BASE": [
+5.6,
+6.0,
+3.0,
+7.0,
+7.9,
+3.35,
+"Wood Ipe Dark Accent"
+],
+"HUB_FIX_BED_2_HEAD": [
+5.6,
+7.9,
+3.0,
+7.0,
+8.05,
+3.8,
+"Wood Ipe Dark Accent"
+],
+"HUB_FIX_BED_2_MATT": [
+5.65,
+6.05,
+3.35,
+6.95,
+7.9,
+3.55,
+"Bed Linen"
+],
+"HUB_FIX_BED_2_PIL": [
+5.85,
+7.5,
+3.55,
+6.75,
+7.85,
+3.7,
+"Bed Linen"
+],
+"HUB_FIX_BED_3_BASE": [
+1.1,
+1.2,
+3.0,
+2.5,
+3.1,
+3.35,
+"Wood Ipe Dark Accent"
+],
+"HUB_FIX_BED_3_HEAD": [
+1.1,
+3.1,
+3.0,
+2.5,
+3.25,
+3.8,
+"Wood Ipe Dark Accent"
+],
+"HUB_FIX_BED_3_MATT": [
+1.15,
+1.25,
+3.35,
+2.45,
+3.1,
+3.55,
+"Bed Linen"
+],
+"HUB_FIX_BED_3_PIL": [
+1.25,
+2.7,
+3.55,
+2.35,
+3.05,
+3.7,
+"Bed Linen"
+],
+"HUB_FIX_BED_M_BASE": [
+4.6,
+12.2,
+3.0,
+6.4,
+14.05,
+3.35,
+"Wood Ipe Dark Accent"
+],
+"HUB_FIX_BED_M_HEAD": [
+4.6,
+14.05,
+3.0,
+6.4,
+14.2,
+3.9,
+"Wood Ipe Dark Accent"
+],
+"HUB_FIX_BED_M_MATT": [
+4.65,
+12.25,
+3.35,
+6.35,
+14.0,
+3.55,
+"Bed Linen"
+],
+"HUB_FIX_BED_M_PIL1": [
+4.8,
+13.6,
+3.55,
+5.55,
+13.95,
+3.7,
+"Bed Linen"
+],
+"HUB_FIX_BED_M_PIL2": [
+5.65,
+13.6,
+3.55,
+6.4,
+13.95,
+3.7,
+"Bed Linen"
+],
+"HUB_FIX_CAR_BODY_0": [
+0.9,
+2.2,
+0.35,
+2.7,
+6.6,
+0.95,
+"Car Body Neutral"
+],
+"HUB_FIX_CAR_BODY_4": [
+5.15,
+2.2,
+0.35,
+6.95,
+6.6,
+0.95,
+"Car Body Neutral"
+],
+"HUB_FIX_CAR_CAB_0": [
+1.05,
+3.4,
+0.95,
+2.55,
+5.1,
+1.4,
+"Glass Clear Green"
+],
+"HUB_FIX_CAR_CAB_4": [
+5.3,
+3.4,
+0.95,
+6.8,
+5.1,
+1.4,
+"Glass Clear Green"
+],
+"HUB_FIX_CAR_ROOF_0": [
+1.0,
+3.75,
+1.4,
+2.6,
+4.75,
+1.46,
+"Car Body Neutral"
+],
+"HUB_FIX_CAR_ROOF_4": [
+5.25,
+3.75,
+1.4,
+6.85,
+4.75,
+1.46,
+"Car Body Neutral"
+],
+"HUB_FIX_CAR_W_1.00_2.75": [
+0.88,
+2.42,
+0.0,
+1.12,
+3.08,
+0.66,
+"Metal Matte Black"
+],
+"HUB_FIX_CAR_W_1.00_5.65": [
+0.88,
+5.32,
+0.0,
+1.12,
+5.98,
+0.66,
+"Metal Matte Black"
+],
+"HUB_FIX_CAR_W_2.60_2.75": [
+2.48,
+2.42,
+0.0,
+2.72,
+3.08,
+0.66,
+"Metal Matte Black"
+],
+"HUB_FIX_CAR_W_2.60_5.65": [
+2.48,
+5.32,
+0.0,
+2.72,
+5.98,
+0.66,
+"Metal Matte Black"
+],
+"HUB_FIX_CAR_W_5.25_2.75": [
+5.13,
+2.42,
+0.0,
+5.37,
+3.08,
+0.66,
+"Metal Matte Black"
+],
+"HUB_FIX_CAR_W_5.25_5.65": [
+5.13,
+5.32,
+0.0,
+5.37,
+5.98,
+0.66,
+"Metal Matte Black"
+],
+"HUB_FIX_CAR_W_6.85_2.75": [
+6.73,
+2.42,
+0.0,
+6.97,
+3.08,
+0.66,
+"Metal Matte Black"
+],
+"HUB_FIX_CAR_W_6.85_5.65": [
+6.73,
+5.32,
+0.0,
+6.97,
+5.98,
+0.66,
+"Metal Matte Black"
+],
+"HUB_FIX_COFFEE_PED": [
+4.05,
+12.5,
+0.0,
+4.25,
+13.0,
+0.3,
+"Metal Matte Black"
+],
+"HUB_FIX_COFFEE_TOP": [
+3.9,
+12.3,
+0.3,
+4.4,
+13.2,
+0.35,
+"Wood Teak Warm"
+],
+"HUB_FIX_DRYER": [
+7.1,
+13.35,
+0.0,
+7.65,
+13.9,
+0.85,
+"Appliance Steel"
+],
+"HUB_FIX_GUARD_VOID_E_GLASS": [
+1.2,
+9.4,
+3.05,
+1.22,
+10.4,
+4.01,
+"Glass Clear Green"
+],
+"HUB_FIX_GUARD_VOID_E_RAIL": [
+1.19,
+9.39,
+4.01,
+1.23,
+10.41,
+4.05,
+"Metal Matte Black"
+],
+"HUB_FIX_ISLAND": [
+2.0,
+11.2,
+0.0,
+3.6,
+12.1,
+0.86,
+"Cabinetry Matte Lacquer"
+],
+"HUB_FIX_ISLAND_TOP": [
+1.96,
+11.16,
+0.86,
+3.64,
+12.14,
+0.9,
+"Wood Teak Warm"
+],
+"HUB_FIX_KIT_COUNTER": [
+1.5,
+9.4,
+0.0,
+4.6,
+10.0,
+0.86,
+"Cabinetry Matte Lacquer"
+],
+"HUB_FIX_KIT_TOP": [
+1.48,
+9.38,
+0.86,
+4.62,
+10.02,
+0.9,
+"Quartz Countertop"
+],
+"HUB_FIX_LINE": [
+4.98,
+15.6,
+1.7,
+5.02,
+17.0,
+1.74,
+"Paint White Ceilings"
+],
+"HUB_FIX_LINE_POST_1": [
+4.97,
+15.57,
+0.0,
+5.03,
+15.63,
+1.75,
+"Metal Matte Black"
+],
+"HUB_FIX_LINE_POST_2": [
+4.97,
+16.97,
+0.0,
+5.03,
+17.03,
+1.75,
+"Metal Matte Black"
+],
+"HUB_FIX_SHWR_M": [
+1.3,
+13.6,
+3.0,
+2.1,
+14.15,
+3.06,
+"Porcelain Tile Wet"
+],
+"HUB_FIX_SOFA_BACK": [
+5.35,
+11.5,
+0.42,
+5.5,
+13.4,
+0.78,
+"Upholstery Weave"
+],
+"HUB_FIX_SOFA_SEAT": [
+4.7,
+11.5,
+0.12,
+5.35,
+13.4,
+0.42,
+"Upholstery Weave"
+],
+"HUB_FIX_STAIR_HANDRAIL": [
+1.14,
+9.3646,
+1.1429,
+1.19,
+12.9354,
+3.8171,
+"Wood Teak Warm"
+],
+"HUB_FIX_STAIR_POST_10.28": [
+1.145,
+10.26,
+2.2,
+1.185,
+10.3,
+3.0963,
+"Metal Matte Black"
+],
+"HUB_FIX_STAIR_POST_11.28": [
+1.145,
+11.26,
+1.4,
+1.185,
+11.3,
+2.3534,
+"Metal Matte Black"
+],
+"HUB_FIX_STAIR_POST_12.28": [
+1.145,
+12.26,
+0.6,
+1.185,
+12.3,
+1.6106,
+"Metal Matte Black"
+],
+"HUB_FIX_STAIR_POST_9.52": [
+1.145,
+9.5,
+2.8,
+1.185,
+9.54,
+3.6609,
+"Metal Matte Black"
+],
+"HUB_FIX_STAIR_STRINGER": [
+0.2,
+9.3088,
+-0.1683,
+0.26,
+12.9912,
+2.8283,
+"Metal Matte Black"
+],
+"HUB_FIX_STAIR_TREAD_01": [
+0.2,
+12.65,
+0.15,
+1.2,
+12.9,
+0.2,
+"Interior Oak Floor"
+],
+"HUB_FIX_STAIR_TREAD_02": [
+0.2,
+12.4,
+0.35,
+1.2,
+12.65,
+0.4,
+"Interior Oak Floor"
+],
+"HUB_FIX_STAIR_TREAD_03": [
+0.2,
+12.15,
+0.55,
+1.2,
+12.4,
+0.6,
+"Interior Oak Floor"
+],
+"HUB_FIX_STAIR_TREAD_04": [
+0.2,
+11.9,
+0.75,
+1.2,
+12.15,
+0.8,
+"Interior Oak Floor"
+],
+"HUB_FIX_STAIR_TREAD_05": [
+0.2,
+11.65,
+0.95,
+1.2,
+11.9,
+1.0,
+"Interior Oak Floor"
+],
+"HUB_FIX_STAIR_TREAD_06": [
+0.2,
+11.4,
+1.15,
+1.2,
+11.65,
+1.2,
+"Interior Oak Floor"
+],
+"HUB_FIX_STAIR_TREAD_07": [
+0.2,
+11.15,
+1.35,
+1.2,
+11.4,
+1.4,
+"Interior Oak Floor"
+],
+"HUB_FIX_STAIR_TREAD_08": [
+0.2,
+10.9,
+1.55,
+1.2,
+11.15,
+1.6,
+"Interior Oak Floor"
+],
+"HUB_FIX_STAIR_TREAD_09": [
+0.2,
+10.65,
+1.75,
+1.2,
+10.9,
+1.8,
+"Interior Oak Floor"
+],
+"HUB_FIX_STAIR_TREAD_10": [
+0.2,
+10.4,
+1.95,
+1.2,
+10.65,
+2.0,
+"Interior Oak Floor"
+],
+"HUB_FIX_STAIR_TREAD_11": [
+0.2,
+10.15,
+2.15,
+1.2,
+10.4,
+2.2,
+"Interior Oak Floor"
+],
+"HUB_FIX_STAIR_TREAD_12": [
+0.2,
+9.9,
+2.35,
+1.2,
+10.15,
+2.4,
+"Interior Oak Floor"
+],
+"HUB_FIX_STAIR_TREAD_13": [
+0.2,
+9.65,
+2.55,
+1.2,
+9.9,
+2.6,
+"Interior Oak Floor"
+],
+"HUB_FIX_STAIR_TREAD_14": [
+0.2,
+9.4,
+2.75,
+1.2,
+9.65,
+2.8,
+"Interior Oak Floor"
+],
+"HUB_FIX_STOOL_1": [
+3.68,
+11.28,
+0.0,
+4.02,
+11.62,
+0.45,
+"Wood Ipe Dark Accent"
+],
+"HUB_FIX_STOOL_2": [
+3.68,
+11.78,
+0.0,
+4.02,
+12.12,
+0.45,
+"Wood Ipe Dark Accent"
+],
+"HUB_FIX_THRESHOLD_ENTRY": [
+7.25,
+11.0,
+-0.02,
+7.45,
+11.9,
+0.005,
+"Metal Dark Bronze"
+],
+"HUB_FIX_THRESHOLD_GARAGE_HOUSE": [
+4.3,
+9.05,
+-0.02,
+5.2,
+9.15,
+0.005,
+"Metal Dark Bronze"
+],
+"HUB_FIX_THRESHOLD_LAUNDRY_YARD": [
+5.9,
+13.4,
+-0.02,
+6.8,
+13.6,
+0.005,
+"Metal Dark Bronze"
+],
+"HUB_FIX_TUB_F": [
+6.5,
+0.35,
+3.0,
+7.6,
+1.1,
+3.55,
+"Porcelain Tile Wet"
+],
+"HUB_FIX_VAN_F": [
+5.0,
+1.25,
+3.0,
+6.2,
+1.75,
+3.82,
+"Cabinetry Matte Lacquer"
+],
+"HUB_FIX_VAN_F_TOP": [
+4.98,
+1.23,
+3.82,
+6.22,
+1.77,
+3.86,
+"Quartz Countertop"
+],
+"HUB_FIX_VAN_G": [
+6.5,
+9.5,
+0.0,
+7.6,
+10.05,
+0.82,
+"Cabinetry Matte Lacquer"
+],
+"HUB_FIX_VAN_G_TOP": [
+6.48,
+9.48,
+0.82,
+7.62,
+10.07,
+0.86,
+"Quartz Countertop"
+],
+"HUB_FIX_VAN_M": [
+1.3,
+12.1,
+3.0,
+2.5,
+12.65,
+3.82,
+"Cabinetry Matte Lacquer"
+],
+"HUB_FIX_VAN_M_TOP": [
+1.28,
+12.08,
+3.82,
+2.52,
+12.67,
+3.86,
+"Quartz Countertop"
+],
+"HUB_FIX_WASHER": [
+7.1,
+12.7,
+0.0,
+7.65,
+13.25,
+0.85,
+"Appliance Steel"
+],
+"HUB_FIX_WC_G": [
+5.9,
+10.5,
+0.0,
+6.35,
+10.95,
+0.42,
+"Porcelain Tile Wet"
+],
+"HUB_FLOOR_G_BATH_G": [
+5.55,
+9.35,
+-0.02,
+7.7,
+11.05,
+0.0,
+"Porcelain Tile Wet"
+],
+"HUB_FLOOR_G_ENTRY": [
+5.55,
+11.05,
+-0.02,
+7.7,
+12.55,
+0.0,
+"Interior Oak Floor"
+],
+"HUB_FLOOR_G_GREAT": [
+1.35,
+9.35,
+-0.02,
+5.55,
+14.25,
+0.0,
+"Interior Oak Floor"
+],
+"HUB_FLOOR_G_LAUNDRY": [
+5.55,
+12.55,
+-0.02,
+7.7,
+14.25,
+0.0,
+"Porcelain Tile Wet"
+],
+"HUB_FLOOR_G_PARKING": [
+0.15,
+0.15,
+-0.02,
+7.7,
+9.35,
+0.0,
+"Garage Floor Epoxy"
+],
+"HUB_FLOOR_G_STAIR": [
+0.15,
+9.35,
+-0.02,
+1.45,
+14.25,
+0.0,
+"Interior Oak Floor"
+],
+"HUB_FLOOR_U_BATH_F": [
+4.95,
+0.15,
+2.98,
+7.7,
+2.25,
+3.0,
+"Porcelain Tile Wet"
+],
+"HUB_FLOOR_U_BED2": [
+4.95,
+4.85,
+2.98,
+7.7,
+8.35,
+3.0,
+"Interior Oak Floor"
+],
+"HUB_FLOOR_U_BED3": [
+0.15,
+0.15,
+2.98,
+3.75,
+4.85,
+3.0,
+"Interior Oak Floor"
+],
+"HUB_FLOOR_U_CLOSET3": [
+0.15,
+4.85,
+2.98,
+3.75,
+6.15,
+3.0,
+"Interior Oak Floor"
+],
+"HUB_FLOOR_U_CLOSET4": [
+4.95,
+4.15,
+2.98,
+7.7,
+4.85,
+3.0,
+"Interior Oak Floor"
+],
+"HUB_FLOOR_U_HALL_EW": [
+1.25,
+8.35,
+2.98,
+7.7,
+9.95,
+3.0,
+"Interior Oak Floor"
+],
+"HUB_FLOOR_U_HALL_NS": [
+3.75,
+0.15,
+2.98,
+4.95,
+8.35,
+3.0,
+"Interior Oak Floor"
+],
+"HUB_FLOOR_U_HALL_W": [
+0.15,
+8.35,
+2.98,
+1.35,
+9.45,
+3.0,
+"Interior Oak Floor"
+],
+"HUB_FLOOR_U_MASTER": [
+3.75,
+9.95,
+2.98,
+7.7,
+14.25,
+3.0,
+"Interior Oak Floor"
+],
+"HUB_FLOOR_U_MBATH": [
+1.25,
+11.95,
+2.98,
+3.75,
+14.25,
+3.0,
+"Porcelain Tile Wet"
+],
+"HUB_FLOOR_U_OFFICE": [
+0.15,
+6.15,
+2.98,
+3.75,
+8.35,
+3.0,
+"Interior Oak Floor"
+],
+"HUB_FLOOR_U_WIC": [
+1.25,
+9.95,
+2.98,
+3.75,
+11.95,
+3.0,
+"Interior Oak Floor"
+],
+"HUB_FLOOR_U_WIC2": [
+4.95,
+2.25,
+2.98,
+7.7,
+4.15,
+3.0,
+"Interior Oak Floor"
+],
+"HUB_GARAGE_DOOR_ACCENT": [
+0.87,
+0.02,
+2.16,
+6.58,
+0.03,
+2.24,
+"Wood Teak Warm"
+],
+"HUB_GARAGE_DOOR_FRAME_H": [
+0.85,
+0.0,
+2.3,
+6.6,
+0.2,
+2.36,
+"Metal Matte Black"
+],
+"HUB_GARAGE_DOOR_FRAME_L": [
+0.79,
+0.0,
+0.0,
+0.85,
+0.2,
+2.36,
+"Metal Matte Black"
+],
+"HUB_GARAGE_DOOR_FRAME_R": [
+6.6,
+0.0,
+0.0,
+6.66,
+0.2,
+2.36,
+"Metal Matte Black"
+],
+"HUB_GARAGE_DOOR_PANEL_0": [
+0.87,
+0.03,
+0.012,
+6.58,
+0.07,
+0.563,
+"Concrete Board-Formed"
+],
+"HUB_GARAGE_DOOR_PANEL_1": [
+0.87,
+0.03,
+0.587,
+6.58,
+0.07,
+1.138,
+"Concrete Board-Formed"
+],
+"HUB_GARAGE_DOOR_PANEL_2": [
+0.87,
+0.03,
+1.162,
+6.58,
+0.07,
+1.713,
+"Concrete Board-Formed"
+],
+"HUB_GARAGE_DOOR_PANEL_3": [
+0.87,
+0.03,
+1.737,
+6.58,
+0.07,
+2.288,
+"Concrete Board-Formed"
+],
+"HUB_LIGHT_DISC_GR_01": [
+0.525,
+0.525,
+2.69,
+0.675,
+0.675,
+2.696,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_GR_02": [
+0.525,
+2.025,
+2.69,
+0.675,
+2.175,
+2.696,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_GR_03": [
+0.525,
+3.525,
+2.69,
+0.675,
+3.675,
+2.696,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_GR_04": [
+0.525,
+5.025,
+2.69,
+0.675,
+5.175,
+2.696,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_GR_05": [
+0.525,
+6.525,
+2.69,
+0.675,
+6.675,
+2.696,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_GR_06": [
+0.525,
+8.025,
+2.69,
+0.675,
+8.175,
+2.696,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_GR_07": [
+2.025,
+0.525,
+2.69,
+2.175,
+0.675,
+2.696,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_GR_08": [
+2.025,
+2.025,
+2.69,
+2.175,
+2.175,
+2.696,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_GR_09": [
+2.025,
+3.525,
+2.69,
+2.175,
+3.675,
+2.696,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_GR_10": [
+2.025,
+5.025,
+2.69,
+2.175,
+5.175,
+2.696,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_GR_11": [
+2.025,
+6.525,
+2.69,
+2.175,
+6.675,
+2.696,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_GR_12": [
+2.025,
+8.025,
+2.69,
+2.175,
+8.175,
+2.696,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_GR_13": [
+3.525,
+0.525,
+2.69,
+3.675,
+0.675,
+2.696,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_GR_14": [
+3.525,
+2.025,
+2.69,
+3.675,
+2.175,
+2.696,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_GR_15": [
+3.525,
+3.525,
+2.69,
+3.675,
+3.675,
+2.696,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_GR_16": [
+3.525,
+5.025,
+2.69,
+3.675,
+5.175,
+2.696,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_GR_17": [
+3.525,
+6.525,
+2.69,
+3.675,
+6.675,
+2.696,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_GR_18": [
+3.525,
+8.025,
+2.69,
+3.675,
+8.175,
+2.696,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_GR_19": [
+5.025,
+0.525,
+2.69,
+5.175,
+0.675,
+2.696,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_GR_20": [
+5.025,
+2.025,
+2.69,
+5.175,
+2.175,
+2.696,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_GR_21": [
+5.025,
+3.525,
+2.69,
+5.175,
+3.675,
+2.696,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_GR_22": [
+5.025,
+5.025,
+2.69,
+5.175,
+5.175,
+2.696,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_GR_23": [
+5.025,
+6.525,
+2.69,
+5.175,
+6.675,
+2.696,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_GR_24": [
+5.025,
+8.025,
+2.69,
+5.175,
+8.175,
+2.696,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_GR_25": [
+6.525,
+0.525,
+2.69,
+6.675,
+0.675,
+2.696,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_GR_26": [
+6.525,
+2.025,
+2.69,
+6.675,
+2.175,
+2.696,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_GR_27": [
+6.525,
+3.525,
+2.69,
+6.675,
+3.675,
+2.696,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_GR_28": [
+6.525,
+5.025,
+2.69,
+6.675,
+5.175,
+2.696,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_GR_29": [
+6.525,
+6.525,
+2.69,
+6.675,
+6.675,
+2.696,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_GR_30": [
+6.525,
+8.025,
+2.69,
+6.675,
+8.175,
+2.696,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_G_01": [
+2.025,
+9.525,
+2.672,
+2.175,
+9.675,
+2.678,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_G_02": [
+2.025,
+11.025,
+2.672,
+2.175,
+11.175,
+2.678,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_G_03": [
+2.025,
+12.525,
+2.672,
+2.175,
+12.675,
+2.678,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_G_04": [
+3.525,
+9.525,
+2.672,
+3.675,
+9.675,
+2.678,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_G_05": [
+3.525,
+11.025,
+2.672,
+3.675,
+11.175,
+2.678,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_G_06": [
+3.525,
+12.525,
+2.672,
+3.675,
+12.675,
+2.678,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_G_07": [
+5.025,
+9.525,
+2.672,
+5.175,
+9.675,
+2.678,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_G_08": [
+5.025,
+11.025,
+2.672,
+5.175,
+11.175,
+2.678,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_G_09": [
+5.025,
+12.525,
+2.672,
+5.175,
+12.675,
+2.678,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_G_10": [
+6.525,
+9.525,
+2.672,
+6.675,
+9.675,
+2.678,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_G_11": [
+6.525,
+11.025,
+2.672,
+6.675,
+11.175,
+2.678,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_G_12": [
+6.525,
+12.525,
+2.672,
+6.675,
+12.675,
+2.678,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_01": [
+0.525,
+0.525,
+5.692,
+0.675,
+0.675,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_02": [
+0.525,
+2.025,
+5.692,
+0.675,
+2.175,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_03": [
+0.525,
+3.525,
+5.692,
+0.675,
+3.675,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_04": [
+0.525,
+5.025,
+5.692,
+0.675,
+5.175,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_05": [
+0.525,
+6.525,
+5.692,
+0.675,
+6.675,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_06": [
+0.525,
+8.025,
+5.692,
+0.675,
+8.175,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_07": [
+2.025,
+0.525,
+5.692,
+2.175,
+0.675,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_08": [
+2.025,
+2.025,
+5.692,
+2.175,
+2.175,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_09": [
+2.025,
+3.525,
+5.692,
+2.175,
+3.675,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_10": [
+2.025,
+5.025,
+5.692,
+2.175,
+5.175,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_11": [
+2.025,
+6.525,
+5.692,
+2.175,
+6.675,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_12": [
+2.025,
+8.025,
+5.692,
+2.175,
+8.175,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_13": [
+2.025,
+9.525,
+5.692,
+2.175,
+9.675,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_14": [
+2.025,
+11.025,
+5.692,
+2.175,
+11.175,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_15": [
+2.025,
+12.525,
+5.692,
+2.175,
+12.675,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_16": [
+3.525,
+0.525,
+5.692,
+3.675,
+0.675,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_17": [
+3.525,
+2.025,
+5.692,
+3.675,
+2.175,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_18": [
+3.525,
+3.525,
+5.692,
+3.675,
+3.675,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_19": [
+3.525,
+5.025,
+5.692,
+3.675,
+5.175,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_20": [
+3.525,
+6.525,
+5.692,
+3.675,
+6.675,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_21": [
+3.525,
+8.025,
+5.692,
+3.675,
+8.175,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_22": [
+3.525,
+9.525,
+5.692,
+3.675,
+9.675,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_23": [
+3.525,
+11.025,
+5.692,
+3.675,
+11.175,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_24": [
+3.525,
+12.525,
+5.692,
+3.675,
+12.675,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_25": [
+5.025,
+0.525,
+5.692,
+5.175,
+0.675,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_26": [
+5.025,
+2.025,
+5.692,
+5.175,
+2.175,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_27": [
+5.025,
+3.525,
+5.692,
+5.175,
+3.675,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_28": [
+5.025,
+5.025,
+5.692,
+5.175,
+5.175,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_29": [
+5.025,
+6.525,
+5.692,
+5.175,
+6.675,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_30": [
+5.025,
+8.025,
+5.692,
+5.175,
+8.175,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_31": [
+5.025,
+9.525,
+5.692,
+5.175,
+9.675,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_32": [
+5.025,
+11.025,
+5.692,
+5.175,
+11.175,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_33": [
+5.025,
+12.525,
+5.692,
+5.175,
+12.675,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_34": [
+6.525,
+0.525,
+5.692,
+6.675,
+0.675,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_35": [
+6.525,
+2.025,
+5.692,
+6.675,
+2.175,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_36": [
+6.525,
+3.525,
+5.692,
+6.675,
+3.675,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_37": [
+6.525,
+5.025,
+5.692,
+6.675,
+5.175,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_38": [
+6.525,
+6.525,
+5.692,
+6.675,
+6.675,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_39": [
+6.525,
+8.025,
+5.692,
+6.675,
+8.175,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_40": [
+6.525,
+9.525,
+5.692,
+6.675,
+9.675,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_41": [
+6.525,
+11.025,
+5.692,
+6.675,
+11.175,
+5.698,
+"HubLamp"
+],
+"HUB_LIGHT_DISC_U_42": [
+6.525,
+12.525,
+5.692,
+6.675,
+12.675,
+5.698,
+"HubLamp"
+],
+"HUB_LMP_1.9_2.4": [
+1.74,
+2.24,
+5.56,
+2.06,
+2.56,
+5.6,
+"Lamp Emit Warm"
+],
+"HUB_LMP_2.2_4.7": [
+2.04,
+4.54,
+2.56,
+2.36,
+4.86,
+2.6,
+"Lamp Emit Warm"
+],
+"HUB_LMP_3.6_11.6": [
+3.44,
+11.44,
+2.56,
+3.76,
+11.76,
+2.6,
+"Lamp Emit Warm"
+],
+"HUB_LMP_4.1_8.9": [
+3.94,
+8.74,
+5.56,
+4.26,
+9.06,
+5.6,
+"Lamp Emit Warm"
+],
+"HUB_LMP_4.6_10.1": [
+4.44,
+9.94,
+5.56,
+4.76,
+10.26,
+5.6,
+"Lamp Emit Warm"
+],
+"HUB_LMP_4.6_12.4": [
+4.44,
+12.24,
+5.56,
+4.76,
+12.56,
+5.6,
+"Lamp Emit Warm"
+],
+"HUB_LMP_5.9_5.1": [
+5.74,
+4.94,
+2.56,
+6.06,
+5.26,
+2.6,
+"Lamp Emit Warm"
+],
+"HUB_LMP_6.5_6.6": [
+6.34,
+6.44,
+5.56,
+6.66,
+6.76,
+5.6,
+"Lamp Emit Warm"
+],
+"HUB_LMP_6.8_10.2": [
+6.64,
+10.04,
+2.56,
+6.96,
+10.36,
+2.6,
+"Lamp Emit Warm"
+],
+"HUB_LMP_6.8_11.8": [
+6.64,
+11.64,
+2.56,
+6.96,
+11.96,
+2.6,
+"Lamp Emit Warm"
+],
+"HUB_LMP_6.8_13.3": [
+6.64,
+13.14,
+2.56,
+6.96,
+13.46,
+2.6,
+"Lamp Emit Warm"
+],
+"HUB_PARTITION_G_X570": [
+5.5,
+9.4,
+0.0,
+5.6,
+14.2,
+2.7,
+"Stucco Interior Warm Greige"
+],
+"HUB_PARTITION_G_Y1100": [
+5.6,
+11.0,
+0.0,
+7.65,
+11.1,
+2.7,
+"Stucco Interior Warm Greige"
+],
+"HUB_PARTITION_G_Y1250": [
+5.6,
+12.5,
+0.0,
+7.65,
+12.6,
+2.7,
+"Stucco Interior Warm Greige"
+],
+"HUB_PARTITION_G_Y930": [
+0.2,
+9.3,
+0.0,
+7.65,
+9.4,
+2.7,
+"Stucco Interior Warm Greige"
+],
+"HUB_PARTITION_U_VOID_E": [
+1.2,
+9.9,
+3.0,
+1.3,
+14.2,
+5.7,
+"Stucco Interior Warm Greige"
+],
+"HUB_PARTITION_U_X260": [
+3.7,
+10.0,
+3.0,
+3.8,
+14.2,
+5.7,
+"Stucco Interior Warm Greige"
+],
+"HUB_PARTITION_U_X370": [
+3.7,
+0.2,
+3.0,
+3.8,
+8.3,
+5.7,
+"Stucco Interior Warm Greige"
+],
+"HUB_PARTITION_U_X490": [
+4.9,
+0.2,
+3.0,
+5.0,
+8.3,
+5.7,
+"Stucco Interior Warm Greige"
+],
+"HUB_PARTITION_U_Y1190": [
+1.3,
+11.9,
+3.0,
+3.7,
+12.0,
+5.7,
+"Stucco Interior Warm Greige"
+],
+"HUB_PARTITION_U_Y220": [
+4.9,
+2.2,
+3.0,
+7.65,
+2.3,
+5.7,
+"Stucco Interior Warm Greige"
+],
+"HUB_PARTITION_U_Y420_E": [
+5.0,
+4.1,
+3.0,
+7.65,
+4.2,
+5.7,
+"Stucco Interior Warm Greige"
+],
+"HUB_PARTITION_U_Y480_E": [
+4.9,
+4.8,
+3.0,
+7.65,
+4.9,
+5.7,
+"Stucco Interior Warm Greige"
+],
+"HUB_PARTITION_U_Y480_W": [
+0.2,
+4.8,
+3.0,
+3.7,
+4.9,
+5.7,
+"Stucco Interior Warm Greige"
+],
+"HUB_PARTITION_U_Y620": [
+0.2,
+6.1,
+3.0,
+3.7,
+6.2,
+5.7,
+"Stucco Interior Warm Greige"
+],
+"HUB_PARTITION_U_Y830_E": [
+4.9,
+8.3,
+3.0,
+7.65,
+8.4,
+5.7,
+"Stucco Interior Warm Greige"
+],
+"HUB_PARTITION_U_Y830_W": [
+0.2,
+8.3,
+3.0,
+3.8,
+8.4,
+5.7,
+"Stucco Interior Warm Greige"
+],
+"HUB_PARTITION_U_Y990": [
+1.3,
+9.9,
+3.0,
+7.65,
+10.0,
+5.7,
+"Stucco Interior Warm Greige"
+],
+"HUB_PARTY_WALL_WEST": [
+0.0,
+0.0,
+0.0,
+0.2,
+14.4,
+5.9,
+"Stucco Warm White"
+],
+"HUB_SITE_APRON": [
+0.6,
+-1.35,
+-0.3,
+6.85,
+0.0,
+-0.05,
+"Pavers Sand Grey"
+],
+"HUB_SITE_CORRIDOR": [
+7.85,
+0.0,
+-0.3,
+9.2,
+14.4,
+-0.05,
+"Pavers Sand Grey"
+],
+"HUB_SITE_CURB": [
+-6.0,
+-1.5,
+-0.3,
+15.5,
+-1.35,
+-0.05,
+"Concrete Light"
+],
+"HUB_SITE_GROUND": [
+-6.0,
+-7.0,
+-0.4,
+15.5,
+26.0,
+-0.25,
+"Grass Lawn"
+],
+"HUB_SITE_STREET": [
+-6.0,
+-4.0,
+-0.3,
+15.5,
+-1.5,
+-0.12,
+"Asphalt Warm Grey"
+],
+"HUB_SITE_TREE_CANOPY": [
+1.2591,
+16.7733,
+1.5009,
+2.8036,
+18.3628,
+2.6456,
+"Foliage Canopy Deep"
+],
+"HUB_SITE_TREE_TRUNK": [
+1.93,
+17.53,
+-0.05,
+2.07,
+17.67,
+1.6,
+"Wood Ipe Dark Accent"
+],
+"HUB_SITE_WALK_ENTRY": [
+7.85,
+-1.35,
+-0.3,
+9.2,
+0.0,
+-0.05,
+"Pavers Sand Grey"
+],
+"HUB_SITE_YARD": [
+0.0,
+14.4,
+-0.3,
+9.2,
+18.4,
+-0.05,
+"Grass Lawn"
+],
+"HUB_SLAB_GROUND": [
+0.0,
+0.0,
+-0.25,
+7.85,
+14.4,
+-0.02,
+"Concrete Light"
+],
+"HUB_SLAB_MID": [
+0.0,
+0.0,
+2.7,
+7.85,
+14.4,
+2.98,
+"Concrete Light"
+],
+"HUB_SLAB_ROOF": [
+-0.4,
+-0.4,
+5.7,
+8.25,
+14.8,
+5.9,
+"Stucco Warm White"
+],
+"HUB_SLAB_ROOF_PARAPET_E": [
+8.1,
+-0.25,
+5.9,
+8.25,
+14.65,
+6.65,
+"Stucco Warm White"
+],
+"HUB_SLAB_ROOF_PARAPET_N": [
+-0.4,
+-0.4,
+5.9,
+8.25,
+-0.25,
+6.65,
+"Stucco Warm White"
+],
+"HUB_SLAB_ROOF_PARAPET_S": [
+-0.4,
+14.65,
+5.9,
+8.25,
+14.8,
+6.65,
+"Stucco Warm White"
+],
+"HUB_SLAB_ROOF_PARAPET_W": [
+-0.4,
+-0.25,
+5.9,
+-0.25,
+14.65,
+6.65,
+"Stucco Warm White"
+],
+"HUB_SLAB_ROOF_SOFFIT_TEAK_E": [
+7.85,
+0.0,
+5.64,
+8.25,
+14.4,
+5.7,
+"Wood Teak Warm"
+],
+"HUB_SLAB_ROOF_SOFFIT_TEAK_N": [
+-0.4,
+-0.4,
+5.64,
+8.25,
+0.0,
+5.7,
+"Wood Teak Warm"
+],
+"HUB_SLAB_ROOF_SOFFIT_TEAK_S": [
+-0.4,
+14.4,
+5.64,
+8.25,
+14.8,
+5.7,
+"Wood Teak Warm"
+],
+"HUB_SLAB_ROOF_SOFFIT_TEAK_W": [
+-0.4,
+0.0,
+5.64,
+0.0,
+14.4,
+5.7,
+"Wood Teak Warm"
+],
+"HUB_SLIDER_S_GREAT_GLASS": [
+2.05,
+14.288,
+0.05,
+3.75,
+14.312,
+2.35,
+"Glass Clear Green"
+],
+"HUB_SLIDER_S_GREAT_HEAD": [
+2.0,
+14.25,
+2.35,
+3.8,
+14.35,
+2.4,
+"Metal Dark Bronze"
+],
+"HUB_SLIDER_S_GREAT_J1": [
+2.0,
+14.25,
+0.0,
+2.05,
+14.35,
+2.4,
+"Metal Dark Bronze"
+],
+"HUB_SLIDER_S_GREAT_J2": [
+3.75,
+14.25,
+0.0,
+3.8,
+14.35,
+2.4,
+"Metal Dark Bronze"
+],
+"HUB_SLIDER_S_GREAT_MULL": [
+2.87,
+14.26,
+0.0,
+2.93,
+14.34,
+2.4,
+"Metal Dark Bronze"
+],
+"HUB_SLIDER_S_GREAT_SILL": [
+2.0,
+14.25,
+0.0,
+3.8,
+14.35,
+0.05,
+"Metal Dark Bronze"
+],
+"HUB_WALL_EXT_E_G": [
+7.65,
+0.0,
+0.0,
+7.85,
+14.4,
+2.7,
+"Stucco Warm White"
+],
+"HUB_WALL_EXT_E_U": [
+7.65,
+0.0,
+3.0,
+7.85,
+14.4,
+5.9,
+"Stucco Warm White"
+],
+"HUB_WALL_EXT_NORTH": [
+0.0,
+0.0,
+0.0,
+7.85,
+0.2,
+5.9,
+"Stucco Warm White"
+],
+"HUB_WALL_EXT_SOUTH": [
+0.0,
+14.2,
+0.0,
+7.85,
+14.4,
+5.9,
+"Stucco Warm White"
+],
+"HUB_WINDOW_E_BATH_G_GLASS": [
+7.738,
+9.55,
+1.55,
+7.762,
+10.05,
+2.05,
+"Glass Clear Green"
+],
+"HUB_WINDOW_E_BATH_G_HEAD": [
+7.7,
+9.5,
+2.05,
+7.8,
+10.1,
+2.1,
+"Metal Dark Bronze"
+],
+"HUB_WINDOW_E_BATH_G_J1": [
+7.7,
+9.5,
+1.5,
+7.8,
+9.55,
+2.1,
+"Metal Dark Bronze"
+],
+"HUB_WINDOW_E_BATH_G_J2": [
+7.7,
+10.05,
+1.5,
+7.8,
+10.1,
+2.1,
+"Metal Dark Bronze"
+],
+"HUB_WINDOW_E_BATH_G_SILL": [
+7.7,
+9.5,
+1.5,
+7.8,
+10.1,
+1.55,
+"Metal Dark Bronze"
+],
+"HUB_WINDOW_E_BED2_GLASS": [
+7.738,
+5.45,
+3.95,
+7.762,
+6.95,
+5.35,
+"Glass Clear Green"
+],
+"HUB_WINDOW_E_BED2_HEAD": [
+7.7,
+5.4,
+5.35,
+7.8,
+7.0,
+5.4,
+"Metal Dark Bronze"
+],
+"HUB_WINDOW_E_BED2_J1": [
+7.7,
+5.4,
+3.9,
+7.8,
+5.45,
+5.4,
+"Metal Dark Bronze"
+],
+"HUB_WINDOW_E_BED2_J2": [
+7.7,
+6.95,
+3.9,
+7.8,
+7.0,
+5.4,
+"Metal Dark Bronze"
+],
+"HUB_WINDOW_E_BED2_SILL": [
+7.7,
+5.4,
+3.9,
+7.8,
+7.0,
+3.95,
+"Metal Dark Bronze"
+],
+"HUB_WINDOW_E_MASTER_GLASS": [
+7.738,
+10.95,
+3.95,
+7.762,
+12.45,
+5.35,
+"Glass Clear Green"
+],
+"HUB_WINDOW_E_MASTER_HEAD": [
+7.7,
+10.9,
+5.35,
+7.8,
+12.5,
+5.4,
+"Metal Dark Bronze"
+],
+"HUB_WINDOW_E_MASTER_J1": [
+7.7,
+10.9,
+3.9,
+7.8,
+10.95,
+5.4,
+"Metal Dark Bronze"
+],
+"HUB_WINDOW_E_MASTER_J2": [
+7.7,
+12.45,
+3.9,
+7.8,
+12.5,
+5.4,
+"Metal Dark Bronze"
+],
+"HUB_WINDOW_E_MASTER_SILL": [
+7.7,
+10.9,
+3.9,
+7.8,
+12.5,
+3.95,
+"Metal Dark Bronze"
+],
+"HUB_WINDOW_N_BATH_F_GLASS": [
+5.25,
+0.088,
+4.65,
+6.75,
+0.112,
+5.35,
+"Glass Clear Green"
+],
+"HUB_WINDOW_N_BATH_F_HEAD": [
+5.2,
+0.05,
+5.35,
+6.8,
+0.15,
+5.4,
+"Metal Dark Bronze"
+],
+"HUB_WINDOW_N_BATH_F_J1": [
+5.2,
+0.05,
+4.6,
+5.25,
+0.15,
+5.4,
+"Metal Dark Bronze"
+],
+"HUB_WINDOW_N_BATH_F_J2": [
+6.75,
+0.05,
+4.6,
+6.8,
+0.15,
+5.4,
+"Metal Dark Bronze"
+],
+"HUB_WINDOW_N_BATH_F_SILL": [
+5.2,
+0.05,
+4.6,
+6.8,
+0.15,
+4.65,
+"Metal Dark Bronze"
+],
+"HUB_WINDOW_N_BED3_GLASS": [
+1.25,
+0.088,
+3.95,
+2.75,
+0.112,
+5.35,
+"Glass Clear Green"
+],
+"HUB_WINDOW_N_BED3_HEAD": [
+1.2,
+0.05,
+5.35,
+2.8,
+0.15,
+5.4,
+"Metal Dark Bronze"
+],
+"HUB_WINDOW_N_BED3_J1": [
+1.2,
+0.05,
+3.9,
+1.25,
+0.15,
+5.4,
+"Metal Dark Bronze"
+],
+"HUB_WINDOW_N_BED3_J2": [
+2.75,
+0.05,
+3.9,
+2.8,
+0.15,
+5.4,
+"Metal Dark Bronze"
+],
+"HUB_WINDOW_N_BED3_SILL": [
+1.2,
+0.05,
+3.9,
+2.8,
+0.15,
+3.95,
+"Metal Dark Bronze"
+],
+"HUB_WINDOW_S_MASTER_GLASS": [
+4.45,
+14.288,
+3.95,
+6.35,
+14.312,
+5.35,
+"Glass Clear Green"
+],
+"HUB_WINDOW_S_MASTER_HEAD": [
+4.4,
+14.25,
+5.35,
+6.4,
+14.35,
+5.4,
+"Metal Dark Bronze"
+],
+"HUB_WINDOW_S_MASTER_J1": [
+4.4,
+14.25,
+3.9,
+4.45,
+14.35,
+5.4,
+"Metal Dark Bronze"
+],
+"HUB_WINDOW_S_MASTER_J2": [
+6.35,
+14.25,
+3.9,
+6.4,
+14.35,
+5.4,
+"Metal Dark Bronze"
+],
+"HUB_WINDOW_S_MASTER_MULL": [
+5.375,
+14.26,
+3.9,
+5.425,
+14.34,
+5.4,
+"Metal Dark Bronze"
+],
+"HUB_WINDOW_S_MASTER_SILL": [
+4.4,
+14.25,
+3.9,
+6.4,
+14.35,
+3.95,
+"Metal Dark Bronze"
+],
+"HUB_WINDOW_S_MBATH_GLASS": [
+1.65,
+14.288,
+4.65,
+2.75,
+14.312,
+5.35,
+"Glass Clear Green"
+],
+"HUB_WINDOW_S_MBATH_HEAD": [
+1.6,
+14.25,
+5.35,
+2.8,
+14.35,
+5.4,
+"Metal Dark Bronze"
+],
+"HUB_WINDOW_S_MBATH_J1": [
+1.6,
+14.25,
+4.6,
+1.65,
+14.35,
+5.4,
+"Metal Dark Bronze"
+],
+"HUB_WINDOW_S_MBATH_J2": [
+2.75,
+14.25,
+4.6,
+2.8,
+14.35,
+5.4,
+"Metal Dark Bronze"
+],
+"HUB_WINDOW_S_MBATH_SILL": [
+1.6,
+14.25,
+4.6,
+2.8,
+14.35,
+4.65,
+"Metal Dark Bronze"
+],
+"HUB_WINDOW_S_STAIR_GLASS": [
+0.35,
+14.288,
+0.95,
+0.85,
+14.312,
+2.35,
+"Glass Clear Green"
+],
+"HUB_WINDOW_S_STAIR_HEAD": [
+0.3,
+14.25,
+2.35,
+0.9,
+14.35,
+2.4,
+"Metal Dark Bronze"
+],
+"HUB_WINDOW_S_STAIR_J1": [
+0.3,
+14.25,
+0.9,
+0.35,
+14.35,
+2.4,
+"Metal Dark Bronze"
+],
+"HUB_WINDOW_S_STAIR_J2": [
+0.85,
+14.25,
+0.9,
+0.9,
+14.35,
+2.4,
+"Metal Dark Bronze"
+],
+"HUB_WINDOW_S_STAIR_SILL": [
+0.3,
+14.25,
+0.9,
+0.9,
+14.35,
+0.95,
+"Metal Dark Bronze"
+]
+}

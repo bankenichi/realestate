@@ -1,0 +1,254 @@
+{
+  "report": "QA report — Site A v02 skeleton (opt_A_apartments, Costa Rica 40-unit showcase), gate 3",
+  "date": "2026-12-27",
+  "reviewer": "qa_engineer + visual_inspector (combined independent review, slot site_reviewer)",
+  "scope_read_only": "blender/master_opt_A_apartments.blend, renders/preview/site_a_*.png, docs/site_a_metrics.json, specs/, docs/ — inspection scripts mutate in-memory scene only; NOTHING saved to master_*.blend, previews or metrics JSONs; all QA artifacts written under qa/ only",
+  "environment": {
+    "blender": "headless CLI only: & 'C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe' --background --python <script> -- <blend>; logs in qa/scripts/",
+    "blender_mcp": "NOT called (port 9876 reserved for orchestrator live GUI session)",
+    "ports_forbidden_untouched": [8080, 8081],
+    "evidence_scripts": ["qa/scripts/site_probe3.py -> probe3.log (PROBE3_DONE)", "qa/scripts/site_measure.py / site_measure2.py -> measure2.log", "qa/scripts/site_probe4.py -> probe4_a.log (PROBE4_DONE)", "qa/scripts/structure dump -> structure_a.log", "qa/scripts/palette_check.py -> palette_check.log (exit 0)"],
+    "exit_code_caveat": "PowerShell reports EXIT=0 even when Blender crashes; log sentinels/tracebacks treated as source of truth"
+  },
+  "criteria": [
+    {
+      "id": "structure_integrity",
+      "status": "PASS",
+      "evidence": "Structure dump: 0 degenerate faces, 0 negative-volume meshes, 0 missing material slots; OBJ_TOTAL 936; 04_Buildings_Shells_Instanced holds 616 objects with 0 subs; instancing healthy (932 mesh objects / 268 unique meshes / 22 shared-data groups). 05_Hero_Unit_100m2_Interior collection empty — consistent with hero units being separate in-flight work packages (see hero_embed).",
+      "refs": ["qa/scripts/structure_a.log", "docs/site_a_metrics.json objects_total=936"]
+    },
+    {
+      "id": "program_areas",
+      "status": "PASS",
+      "evidence": "Measured: pool basin 200.0 m2 = 25x8 (brief: 25x8) ✓; pool deck 4 pieces AM_POOLDECK_S/W/E/N total 179.0 m2 vs brief ~180 ✓ (metrics claims 163.0 — stale, see SA-08); gym AM_GYM_BODY 70.0 ✓ (~70); coworking AM_COWORK_BODY 80.0 ✓ (~80, north of gym: y38-46 vs gym y26-33 ✓); dog park AM_DOGGROUND 117.8 ≈ 120 ✓ with 5 fence pieces AM_DOGFENCE_0..4 ✓; 3 ranchos RANCHO0/1/2 with 3.0x3.0 nominal roofs (3.8x3.8 with eaves) ✓; central green spine present between blocks (gap y22.6-30.2).",
+      "refs": ["qa/scripts/measure2.log lines 19-28", "qa/scripts/probe4_a.log line 11 (A_POOLDECK n=4 area=179.0)", "qa/scripts/probe3.log line 29 (A_FENCE)", "docs/feasibility_brief.md §1 lines 45-48"]
+    },
+    {
+      "id": "massing_height_instancing",
+      "status": "PASS",
+      "evidence": "Main massing BLK1_MASS/BLK2_MASS z0.00-15.00 with parapets BLK1_PARA0..3 / BLK2_PARA0..3 topping at z15.90 = brief height ≈15.9 ✓. BLK1/2_TOWER (z15.00-17.30) and TOWERCAP (z17.30-17.60) read above parapet — EXPLICITLY PERMITTED by brief §1 line 32 ('lift tower reads above parapet'), therefore NOT a height violation; the earlier '16 objects >15 m' raw count is downgraded accordingly (12 of 16 are parapet/tower/band-trim elements within or permitted above the 15.9 envelope). 40-unit massing instanced via 04_ collection (616 objects, shared meshes).",
+      "refs": ["qa/scripts/probe4_a.log lines 12-14", "qa/scripts/probe3.log line 26 (A_OVER15_FULL)", "docs/feasibility_brief.md §1 lines 30-32"]
+    },
+    {
+      "id": "parking_stalls_program",
+      "status": "BLOCK",
+      "evidence": "Brief §1 locks 88 stalls = 80 residential + 6 visitor + 2 ADA, visitor/ADA on level 1 near lift core. Metrics admit ada_stalls=0, visitor_stalls=0; name probe A_COL01_ODD = [] (no visitor/ADA objects at all). 100 stripe objects exist (PK_STRK_S1_*/S2_*, metrics striped_stalls=96) at pitch 2.50 ✓ / dy 5.00 ✓ spanning x28-88, but the visitor+ADA quota is absent and the residential count is not separately verifiable from stripes alone. Level heights ✓ (L1FLOOR z0.04-0.05, L2FLOOR z3.01-3.02 → 3.0 m floor-to-floor). See fix tickets SA-03.",
+      "refs": ["docs/site_a_metrics.json parking block lines 28-47", "qa/scripts/probe3.log lines 21-24", "docs/feasibility_brief.md §1 lines 33-37"]
+    },
+    {
+      "id": "parking_stripes_placement",
+      "status": "BLOCK",
+      "evidence": "All 100 stall stripes float: 50 at z1.00-1.01 and 50 at z2.00-2.01, while deck floors are L1FLOOR z0.04-0.05 and L2FLOOR z3.01-3.02 (L2SLAB z2.80-3.00). Level-1 stripes hover ~0.96 m above the L1 floor; level-2 stripes sit ~1.0 m BELOW the L2 floor top (in/under the slab void). No stripe sits on a walking surface — visible floating-prop defect at pedestrian level and in any deck-interior shot. See SA-01.",
+      "refs": ["qa/scripts/measure2.log lines 10-11 (A_STRIPE_ZLEVELS {1.0:50, 2.0:50})", "qa/scripts/probe3.log lines 22-24 (A_STRIPE / A_PKDECK z-levels)"]
+    },
+    {
+      "id": "roads_sidewalks_walkway",
+      "status": "BLOCK",
+      "evidence": "North entry drive RD_00 (y68-74) = 6.0 m ✓, RD_01 entry stub 6x6 ✓, west RD_02 / east RD_03 = 6.0 m ✓. BUT RD_04 (south perimeter, y0-4) = 4.0 m and RD_05 (east amenity lane, y50-54) = 4.0 m vs brief 'perimeter/loop lanes 6.0 m wide'; RD_06 (x60-66, y66-68) = 2.0 m stub. Covered walkway: name search (WALK/SIDEW/PATH) returns only PK_GROOF_WALK, which sits ON the deck roof at z6.0-6.0 — there is NO ground-level 3 m covered walkway from core to Block 1 entry as brief §1 line 39 requires. Sidewalks (1.5 m) not located by name search (may be folded into road slabs — unverified, see unassessable). See SA-04/SA-05.",
+      "refs": ["qa/scripts/probe4_a.log lines 2-9", "qa/scripts/probe3.log line 27 (A_WALKWAY_NAMES ['PK_GROOF_WALK'])", "docs/feasibility_brief.md §1 lines 39, 43-44"]
+    },
+    {
+      "id": "green_land_use",
+      "status": "PASS",
+      "evidence": "Grid ray_cast reconciliation: A_GRID n=12000 cells → vegetative (M_GRASS 5040 + M_HEDGE 492 + M_FOLIAGE 304) = 5836 = 48.6% ≥ 35% target ✓; paved 3404 (28.4%), bldg 2528 (21.1%), water 166. Metrics reported green_plus_paths 5626.3 m2 (46.9%) — within 1.7 pp of grid figure, both comfortably above target. Coverage: metrics building footprint 2789.5 m2 = 23.2% ≤ 35% ✓. Extensive green roof on deck (PK_DECK_ROOF z5.80-6.00, M_CONCRETE surface + 4 GVR_PLANTER strips z6.00-6.55) present as brief §1 line 38 requires, noted separately from ground green.",
+      "refs": ["qa/scripts/probe3.log line 33 (A_GRID)", "docs/site_a_metrics.json land_use lines 48-57", "qa/scripts/measure2.log lines 12-13", "qa/scripts/probe3.log line 25 (A_GVR)"]
+    },
+    {
+      "id": "amenity_placement",
+      "status": "BLOCK",
+      "evidence": "Six rancho posts stand INSIDE the pool water volume: AM_RANCHO0_POST0/1, AM_RANCHO1_POST0/1, AM_RANCHO2_POST0/1 (e.g. AM_RANCHO0_POST0 x96.0-96.2, y12.2-12.4, z0.06-2.60) within water bbox x95.1-119.9, y5.6-13.4. Rancho roofs (y11.8-15.6) straddle the water edge (water ends y13.4), so each rancho half-overhangs the pool instead of standing in the south-east garden. Confirmed visually in site_a_aerial.png and site_a_pool.png (posts visibly standing in turquoise water). Intersecting-props defect per strict visual standards. See SA-02.",
+      "refs": ["qa/scripts/measure2.log line 18 (A_POSTS_IN_WATER n=6)", "qa/scripts/measure2.log lines 15-17 (rancho roof bboxes)", "renders/preview/site_a_aerial.png", "renders/preview/site_a_pool.png"]
+    },
+    {
+      "id": "palette_consistency",
+      "status": "BLOCK",
+      "evidence": "palette_check.py (sRGB-encodes the scene-linear Principled base colors, then diffs vs spec sRGB hex; verdicts dE<6 EXACT / <20 CLOSE / ≥20 DRIFT): 7 EXACT (M_STUCCO #F2EDE4 dE0.0, M_TEAK #B08356 0.0, M_WATER #45B3A8 0.0, M_PAVING #A89F91 5.8, M_ACCENT_AMBER #D99040 1.0, M_FOLIAGE #2E5D3B 1.0, M_ACCENT_TEAL n/a-A) + 1 CLOSE (M_HEDGE dE9.7) + 7 DRIFT: M_CONC_DARK dE91.9 (#8E8A82 vs #C6C0B3), M_ASPHALT 79.1 (#3B3B3D vs #6E6A63), M_CONCRETE 53.1 (#B9B4AA vs #D8D3C8), M_GLASS 50.0 (#BFD8DE vs #E8F1EC), M_WOOD_DARK 35.4 (#6E4932 vs #4F3A2A), M_METAL_DARK 26.6 (#32383D vs #3E3226), M_GRASS 21.5 (#5C8A4D vs #4C7C4A). The drift hits dominant surfaces (roads, concrete, glazing) — asphalt reads near-black in previews. 5 materials have no spec entry (M_GARAGE_DOOR n/a, M_POOL_BASIN, M_REVEAL, M_ROOF_GRAVEL, M_WHITE_LINE) — functional/neutral, acceptable. Identical drift exists in Site B (shared material set). See SA-06.",
+      "refs": ["qa/scripts/palette_check.log", "qa/scripts/probe3.log line 11 (A_MATS linear dump)", "specs/art_direction_spec.json palette lines 21-45"]
+    },
+    {
+      "id": "lighting_preset",
+      "status": "DEFERRED",
+      "evidence": "SUN_A: elevation 55.0°, energy 3.50, color #FFFFFF, dir (0.47,-0.33,-0.82); world node tree = OUTPUT_WORLD,BACKGROUND only (NO Nishita sky texture). Spec crisp_daylight locks elev 58°, azimuth 40°, energy 4.0, #FFF3E0, Nishita sky (air 1.0/dust 0.5/ozone 1.0) + sky-dome fill. Deviation documented; look-dev phase v03_lookdev is the designated place to land the locked rig (brief §3 checkpoints). Not a v02 skeleton failure, but must not slip past v03. See SA-10.",
+      "refs": ["qa/scripts/probe3.log lines 15-16 (A_WORLD/A_LIGHT)", "specs/art_direction_spec.json lighting lines 239-248", "docs/feasibility_brief.md §3 line 87"]
+    },
+    {
+      "id": "hero_embed",
+      "status": "DEFERRED",
+      "evidence": "No HERO* nodes in the site file (A_HERO = []). Brief §0b requires HERO_A embedded at its real location for interior exploration + dollhouse cutaway. Hero Unit A is a separate in-flight work package (review_queue: gate 2, BUILD RESUMED), so absence at the v02 skeleton stage is pipeline state, not a build defect — BUT nothing currently reserves the hero footprint inside BLK1 massing, making the merge non-deterministic. Must land before v03/merge. See SA-11.",
+      "refs": ["qa/scripts/probe3.log line 30 (A_HERO [])", "docs/feasibility_brief.md §0b lines 21-22", "docs/review_queue.md rows 'Hero Unit A' / gate 2"]
+    },
+    {
+      "id": "shot_list_cameras",
+      "status": "DEFERRED",
+      "evidence": "Preview cameras deviate from comparison_shot_list pairing rules and are recorded here as the gate-4 baseline, not judged now (paired final renders are gate 4): CAM_A_AERIAL pos(185,-55,78) lens 35 mm dip 27.8° vs rule 50 mm / 90-110 m AGL / 45-55° tilt; CAM_A_ENTRY pos(75,95,9) lens 28 vs pedestrian 1.55-1.65 m; CAM_A_POOL pos(84,27,5) lens 35 vs pool-shot 28 mm / 1.5 m. Render engine EEVEE 1920x1080 AgX exp 0 — acceptable for previews per shot-list footer (EEVEE for previews).",
+      "refs": ["qa/scripts/probe3.log lines 17-20", "specs/comparison_shot_list.md pairing rules lines 7-15", "specs/art_direction_spec.json camera_matching lines 262-271"]
+    }
+  ],
+  "fix_tickets": [
+    {
+      "id": "SA-01",
+      "severity": "BLOCKER",
+      "title": "100 parking-deck stall stripes float in mid-air",
+      "file": "blender/master_opt_A_apartments.blend (collection 03_*/parking deck: PK_STRK_S1_*, PK_STRK_S2_*)",
+      "function": null,
+      "lines": "stripe objects z1.00-1.01 (50) and z2.00-2.01 (50); deck floors PK_DECK_L1FLOOR z0.04-0.05, PK_DECK_L2FLOOR z3.01-3.02, PK_DECK_L2SLAB z2.80-3.00",
+      "description": "Level-1 stripes hover ~0.96 m above the L1 walking surface; level-2 stripes sit ~1.0 m below the L2 floor top. No stripe contacts a floor. Visible as floating props in any deck-level or section view; also breaks the blueprint-to-mesh dimension parity check (markings must lie on the slab).",
+      "evidence": "qa/scripts/measure2.log lines 10-11; qa/scripts/probe3.log lines 22-24.",
+      "suggested_fix": "Seat stripes on their floors: L1 stripes at z≈0.05 (floor top + 0.001-0.01 offset to avoid Z-fighting), L2 stripes at z≈3.02. Re-render a deck-level check shot after the move.",
+      "estimated_effort": "transform-only, ~100 objects, scriptable in one pass"
+    },
+    {
+      "id": "SA-02",
+      "severity": "BLOCKER",
+      "title": "6 rancho posts stand inside the pool water; ranchos half-overhang the pool",
+      "file": "blender/master_opt_A_apartments.blend (AM_RANCHO0/1/2_POST*, AM_POOL_WATER)",
+      "function": null,
+      "lines": "posts e.g. AM_RANCHO0_POST0 x96.0-96.2 y12.2-12.4 z0.06-2.60; water bbox x95.1-119.9 y5.6-13.4; rancho roofs y11.8-15.6",
+      "description": "Brief §1 places 3 ranchos (3x3 m) in the south-east GARDEN; as built, each rancho straddles the pool edge and 2 posts per rancho (6 total) intersect the water volume. Intersecting-props defect, visible in both A pool previews.",
+      "evidence": "qa/scripts/measure2.log line 18 (A_POSTS_IN_WATER n=6); renders/preview/site_a_aerial.png, site_a_pool.png.",
+      "suggested_fix": "Move each rancho wholly onto the deck/garden side of the waterline (shift +y or -y so roof bbox y-range clears y13.4, or reposition along x outside 95.1-119.9), keeping 3x3 m footprint in the SE garden per brief.",
+      "estimated_effort": "translate 3 rancho assemblies (posts+roof) once; re-render pool shot",
+      "status": "FIXED",
+      "resolution": "2026-12-27: rancho centers moved y=13.7 -> y=18.0 (site_a_build.py:35 RANCHO_C). Southmost post/roof edges now y~16.1-16.5 vs pool water bbox y5.6-13.4: wholly clear with ~2.7 m margin (x-overlap irrelevant, y-disjoint). Fix follows suggested_fix (+y shift clearing y13.4); SE-garden placement retained per brief. master_opt_A_apartments.blend rebuilt 21:33, after the fix landed in the script at 20:27. Pool-shot re-render + gate-3 re-review still pending."
+    },
+    {
+      "id": "SA-03",
+      "severity": "BLOCKER",
+      "title": "Visitor (6) and ADA (2) stalls absent from the parking deck",
+      "file": "blender/master_opt_A_apartments.blend (parking deck, level 1 near lift core); docs/site_a_metrics.json parking block",
+      "function": null,
+      "lines": "metrics ada_stalls=0 visitor_stalls=0; probe A_COL01_ODD = []",
+      "description": "Brief §1 LOCKED base case: 88 stalls = 80 residential + 6 visitor + 2 ADA, visitor/ADA on level 1 near the lift core. Neither category exists in the model or the metrics.",
+      "evidence": "docs/site_a_metrics.json lines 32-33; qa/scripts/probe3.log line 21.",
+      "suggested_fix": "Add 6 visitor + 2 ADA striped stalls on level 1 adjacent to the lift/stair core (keep 2.5x5.0 m pitch, 6.0 m double-loaded aisle); update metrics striped_stalls/ada_stalls/visitor_stalls accordingly.",
+      "estimated_effort": "stripe/stall placement pass + metrics update"
+    },
+    {
+      "id": "SA-04",
+      "severity": "MAJOR",
+      "title": "Ground-level 3 m covered walkway from core to Block 1 entry missing",
+      "file": "blender/master_opt_A_apartments.blend (walkway search: only PK_GROOF_WALK exists)",
+      "function": null,
+      "lines": "PK_GROOF_WALK sits on deck roof z6.0-6.0 (x58-68, y42.5-65.5) — not a ground walkway",
+      "description": "Brief §1 line 39 requires a 3 m covered walkway from the parking core to the Block 1 entry. No ground-level covered circulation exists in v02.",
+      "evidence": "qa/scripts/probe3.log line 27; qa/scripts/probe4_a.log line 9.",
+      "suggested_fix": "Model a 3 m wide roofed walkway at grade linking the deck core to BLK1_MASS entry face; keep clear height ≥2.4 m.",
+      "estimated_effort": "one new assembly (roof + posts), placed on the core→Block 1 axis"
+    },
+    {
+      "id": "SA-05",
+      "severity": "MAJOR",
+      "title": "Perimeter/amenity lanes 4.0 m and 2.0 m vs locked 6.0 m",
+      "file": "blender/master_opt_A_apartments.blend (RD_04, RD_05, RD_06)",
+      "function": null,
+      "lines": "RD_04 y0-4 (4.0 m), RD_05 y50-54 (4.0 m), RD_06 x60-66 y66-68 (2.0 m)",
+      "description": "Brief §1: perimeter/loop lanes 6.0 m wide. RD_04 (south perimeter) and RD_05 (east amenity lane) are 4.0 m — cramped vehicle access per strict visual standards; RD_06 is a 2.0 m stub near the entry.",
+      "evidence": "qa/scripts/probe4_a.log lines 6-8.",
+      "suggested_fix": "Widen RD_04/RD_05 to 6.0 m (adjust adjacent planting bands if needed) or re-document RD_04/05 as pedestrian-priority paths in the brief with orchestrator sign-off; RD_06 reconcile to 1.5 m sidewalk or 6.0 m lane.",
+      "estimated_effort": "slab width edits + planting band trim"
+    },
+    {
+      "id": "SA-06",
+      "severity": "MAJOR",
+      "title": "7 palette materials DRIFT from art-direction spec (dominant surfaces)",
+      "file": "blender/master_opt_A_apartments.blend materials (shared with Site B)",
+      "function": null,
+      "lines": "M_CONC_DARK dE91.9, M_ASPHALT 79.1, M_CONCRETE 53.1, M_GLASS 50.0, M_WOOD_DARK 35.4, M_METAL_DARK 26.6, M_GRASS 21.5; CLOSE: M_HEDGE 9.7",
+      "description": "Spec-locked sRGB targets missed on the site's most visible surfaces (asphalt roads render near-black, concrete reads grey-green, glazing reads blue-cyan). Same root cause in both options — fix once, apply to both masters.",
+      "evidence": "qa/scripts/palette_check.log (full table); qa/scripts/probe3.log line 11.",
+      "suggested_fix": "Reset Principled Base Color to the spec sRGB hex (as #6E6A63 asphalt, #C6C0B3 board-form concrete, #D8D3C8 concrete, #E8F1EC glazing, #4F3A2A ipe, #3E3226 bronze, #4C7C4A grass, #2E5D3A hedge), then re-run palette_check.py until all ≤CLOSE.",
+      "estimated_effort": "8 material color edits + palette_check rerun"
+    },
+    {
+      "id": "SA-07",
+      "severity": "MINOR",
+      "title": "Street trees at 6.0 m centers vs spec 8-10 m",
+      "file": "blender/master_opt_A_apartments.blend (TREE_CANOPY_* street tree row)",
+      "function": null,
+      "lines": "A_TREECAN n=39, first x positions 8,14,20,26,... (6.0 m pitch)",
+      "description": "Brief §3 landscaping: street trees on 8-10 m centers. Modeled pitch is 6.0 m — denser than spec (not a safety issue; spacing budget/asset-count question).",
+      "evidence": "qa/scripts/probe3.log line 32.",
+      "suggested_fix": "Re-space to 8-10 m centers or document the denser planting as an intentional streetscape decision.",
+      "estimated_effort": "instance re-spacing pass"
+    },
+    {
+      "id": "SA-08",
+      "severity": "NIT",
+      "title": "Metrics pool_deck_m2 stale (163.0 vs measured 179.0)",
+      "file": "docs/site_a_metrics.json",
+      "function": "amenities.pool_deck_m2",
+      "lines": "line 70",
+      "description": "Measured AM_POOLDECK_S/W/E/N = 179.0 m2 (brief target ~180 ✓); metrics reports 163.0. Model is right, metrics figure is stale — report-only accuracy note, not a model defect.",
+      "evidence": "qa/scripts/probe4_a.log line 11; qa/scripts/measure2.log (deck pieces).",
+      "suggested_fix": "Update pool_deck_m2 to 179.0 at next metrics regeneration.",
+      "estimated_effort": "one-field metrics edit"
+    },
+    {
+      "id": "SA-09",
+      "severity": "MINOR",
+      "title": "Spec conflict: shot list demands identical amenity coordinates in A and B; brief locks different per-option zones",
+      "file": "specs/comparison_shot_list.md vs docs/feasibility_brief.md",
+      "function": null,
+      "lines": "shot list line 3 + line 59 + camera_matching line 269 ('amenity assets sit at the same site coordinates in both option scenes') vs brief §1 lines 45-48 (pool SE garden for A) and §2 lines 72-74 (pool SW quiet corner for B)",
+      "description": "v02 follows the brief (A pool x95-120/y5.5-13.5 SE; B pool x28-48/y3-11 SW). The shot list's 'identical coordinates' rule cannot hold simultaneously with the brief's locked per-option amenity zones. Flagged for reconciliation BEFORE gate 4 paired amenity renders; not a v02 defect.",
+      "evidence": "qa/scripts/measure2.log lines 19, 52 (pool bboxes per site); specs files cited.",
+      "suggested_fix": "Orchestrator decision: either relax the shot-list coordinate-identity rule to 'identical camera logic relative to each option's locked amenity zone', or move shared amenity assets to common coordinates in a later phase. Document the choice in the gate-4 render plan.",
+      "estimated_effort": "documentation decision; no geometry change if rule is relaxed"
+    },
+    {
+      "id": "SA-10",
+      "severity": "MAJOR",
+      "title": "Sun/world rig not yet the locked crisp_daylight preset (v03 look-dev)",
+      "file": "blender/master_opt_A_apartments.blend (SUN_A, world)",
+      "function": null,
+      "lines": "SUN_A elev 55.0 / E3.50 / #FFFFFF; world = BACKGROUND+OUTPUT only",
+      "description": "crisp_daylight locks elev 58 / azimuth 40 / E4.0 / #FFF3E0 + Nishita sky + sky-fill. Current rig is a functional placeholder. Deferred by phase design (v03_lookdev), tracked so it does not slip.",
+      "evidence": "qa/scripts/probe3.log lines 15-16; specs/art_direction_spec.json lines 239-248.",
+      "suggested_fix": "At v03: replace world with Nishita (sun disc off, alt 58, air 1.0, dust 0.5, ozone 1.0), set SUN_A elev 58 / az 40 (camera-relative) / E4.0 / #FFF3E0, add sky fill per spec.",
+      "estimated_effort": "world+sun rig swap, both scenes together (paired lock)"
+    },
+    {
+      "id": "SA-11",
+      "severity": "MAJOR",
+      "title": "HERO_A node absent — merge dependency, footprint not reserved",
+      "file": "blender/master_opt_A_apartments.blend (05_Hero_Unit_100m2_Interior empty; no HERO* nodes)",
+      "function": null,
+      "lines": "A_HERO = []",
+      "description": "Brief §0b embed requirement. Hero Unit A is a separate in-flight package (gate 2), so this is pipeline state — but BLK1 massing currently fills the block footprint with no reserved hero location, so the merge will be ad-hoc. Place a named placeholder/reservation now so hero_a_builder's final module dims drop in deterministically.",
+      "evidence": "qa/scripts/probe3.log line 30; docs/review_queue.md gate-2 rows.",
+      "suggested_fix": "Add HERO_A collection/empty at the intended unit location in BLK1 (reserved footprint per pending hero dims), wire the Hero Unit Interior preset + dollhouse tokens to it at merge.",
+      "estimated_effort": "placeholder node now; full embed at merge"
+    }
+  ],
+  "counts": {
+    "PASS": 4,
+    "PASS_WITH_MINOR": 0,
+    "BLOCK": 5,
+    "DEFERRED": 3,
+    "total_criteria": 12,
+    "fix_tickets": { "blocker": 3, "major": 4, "minor": 2, "nit": 1, "deferred_major": 2 }
+  },
+  "unassessable": [
+    {
+      "criterion": "parking_stalls_program — deck aisle width (6.0 m double-loaded) and ramp run (18 m @ 1:6)",
+      "reason": "v02 probes logged stripe pitch/depth and deck z-levels but did not measure the aisle bay width or the RAMPS_DECK run/slope; metrics claims taken at face value. A measured aisle/ramp pass is needed at the next geometry audit."
+    },
+    {
+      "criterion": "roads_sidewalks_walkway — 1.5 m sidewalks",
+      "reason": "Name search found no sidewalk objects; they may be folded into road slabs or absent. Not resolvable without a material/geometry probe of the road assemblies."
+    },
+    {
+      "criterion": "turning radius ≥6.0 m",
+      "reason": "Metrics note states fillets are not modeled in v02 (design intent only); no kerb geometry exists to measure."
+    }
+  ],
+  "tool_failures_log": [
+    "site_probe3.py first run on B: AttributeError 'Camera' object has no attribute 'polygons' — fixed by guarding ob.type=='MESH' before mesh scans; rerun clean (probe3.log, PROBE3_DONE).",
+    "site_measure.py on B: IndexError on 'U_S_DOOR' name prefix — script made defensive; rerun clean (measure_b.log).",
+    "PowerShell reports EXIT=0 even when Blender crashes mid-script; all runs judged by log sentinels (PROBE3_DONE/PROBE4_DONE) and absence of Traceback, never by exit code.",
+    "Benign DeprecationWarnings ('Material.use_nodes', 'World.use_nodes') in probe3 log — expected on Blender 5.3, no data impact.",
+    "palette_check.py rerun exit 0; output saved to qa/scripts/palette_check.log (first run in this review was console-only)."
+  ],
+  "overall_verdict": "BLOCK",
+  "verdict_reasoning": "The v02 skeleton is structurally sound and program-faithful at the macro level: clean topology (0 degenerate/negative/missing), healthy instancing of the 40-unit massing, correct 15.9 m massing envelope with the tower explicitly permitted above parapet, all amenity program areas on target (pool 200, deck 179≈180, gym 70, cowork 80, dog 117.8≈120 fenced), green 48.6% and coverage 23.2% inside targets. It fails gate 3 on five localized but real defects: 100 floating stall stripes, 6 rancho posts inside the pool water, the locked visitor+ADA stall quota absent, the locked ground covered walkway absent (plus 4.0/2.0 m lanes vs 6.0), and a 7-material palette drift on dominant surfaces (asphalt near-black in renders). Every BLOCK has a targeted, cheap ticket; none requires redesign. Deferred items (crisp_daylight rig at v03, HERO_A embed at merge, shot-list cameras at gate 4) are tracked so they cannot slip. Site A returns to review after SA-01..SA-06 land."
+}

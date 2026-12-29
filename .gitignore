@@ -1,0 +1,13 @@
+# Raw third-party CC0 asset library (247 MB) — metadata kept in assets/README.md, manifest.json, _tools/
+assets/cc0/
+
+# Python / Node tooling caches
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+*.tmp

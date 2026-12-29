@@ -1,0 +1,598 @@
+{
+ "textures": [
+  {
+   "id": "old_wooden_floor_01",
+   "type": "texture",
+   "path": "assets/cc0/textures/old_wooden_floor_01",
+   "license": "CC0",
+   "source_url": "https://polyhaven.com/a/old_wooden_floor_01",
+   "downloaded": "2026-12-27",
+   "maps": [
+    {
+     "role": "basecolor",
+     "file": "old_wooden_floor_01_basecolor.jpg",
+     "format": "jpg",
+     "dims": "2048x2048",
+     "size_bytes": 2246753,
+     "magic_ok": true,
+     "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/old_wooden_floor_01/old_wooden_floor_01_diff_2k.jpg"
+    },
+    {
+     "role": "roughness",
+     "file": "old_wooden_floor_01_roughness.jpg",
+     "format": "jpg",
+     "dims": "2048x2048",
+     "size_bytes": 1314637,
+     "magic_ok": true,
+     "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/old_wooden_floor_01/old_wooden_floor_01_rough_2k.jpg"
+    },
+    {
+     "role": "ao",
+     "file": "old_wooden_floor_01_ao.jpg",
+     "format": "jpg",
+     "dims": "2048x2048",
+     "size_bytes": 3217682,
+     "magic_ok": true,
+     "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/old_wooden_floor_01/old_wooden_floor_01_ao_2k.jpg"
+    },
+    {
+     "role": "normal",
+     "file": "old_wooden_floor_01_normal.png",
+     "format": "png",
+     "dims": "2048x2048",
+     "size_bytes": 22324600,
+     "magic_ok": true,
+     "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/old_wooden_floor_01/old_wooden_floor_01_nor_gl_2k.png"
+    }
+   ],
+   "resolution": "2048x2048 (2K)",
+   "triangles": null,
+   "intended_use": "interior wood plank flooring (living areas, bedrooms)",
+   "validation": {
+    "size_bytes": 29103672,
+    "magic_ok": true,
+    "dims": "2048x2048"
+   },
+   "notes": "normal map is nor_gl (OpenGL/+Y, glTF & Blender convention). basecolor/roughness/ao as JPG (size discipline), normal as PNG (lossless). Higher resolutions available on Poly Haven. Missing: none - Poly Haven publishes no metallic map for this dielectric material"
+  },
+  {
+   "id": "plaster_grey_04",
+   "type": "texture",
+   "path": "assets/cc0/textures/plaster_grey_04",
+   "license": "CC0",
+   "source_url": "https://polyhaven.com/a/plaster_grey_04",
+   "downloaded": "2026-12-27",
+   "maps": [
+    {
+     "role": "basecolor",
+     "file": "plaster_grey_04_basecolor.jpg",
+     "format": "jpg",
+     "dims": "2048x2048",
+     "size_bytes": 1987693,
+     "magic_ok": true,
+     "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/plaster_grey_04/plaster_grey_04_diff_2k.jpg"
+    },
+    {
+     "role": "roughness",
+     "file": "plaster_grey_04_roughness.jpg",
+     "format": "jpg",
+     "dims": "2048x2048",
+     "size_bytes": 1616488,
+     "magic_ok": true,
+     "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/plaster_grey_04/plaster_grey_04_rough_2k.jpg"
+    },
+    {
+     "role": "ao",
+     "file": "plaster_grey_04_ao.jpg",
+     "format": "jpg",
+     "dims": "2048x2048",
+     "size_bytes": 1750625,
+     "magic_ok": true,
+     "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/plaster_grey_04/plaster_grey_04_ao_2k.jpg"
+    },
+    {
+     "role": "normal",
+     "file": "plaster_grey_04_normal.png",
+     "format": "png",
+     "dims": "2048x2048",
+     "size_bytes": 25370502,
+     "magic_ok": true,
+     "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/plaster_grey_04/plaster_grey_04_nor_gl_2k.png"
+    }
+   ],
+   "resolution": "2048x2048 (2K)",
+   "triangles": null,
+   "intended_use": "exterior plaster/stucco walls (clean neutral base, tintable to warm white)",
+   "validation": {
+    "size_bytes": 30725308,
+    "magic_ok": true,
+    "dims": "2048x2048"
+   },
+   "notes": "normal map is nor_gl (OpenGL/+Y, glTF & Blender convention). basecolor/roughness/ao as JPG (size discipline), normal as PNG (lossless). Higher resolutions available on Poly Haven. Missing: none - Poly Haven publishes no metallic map for this dielectric material"
+  },
+  {
+   "id": "brushed_concrete",
+   "type": "texture",
+   "path": "assets/cc0/textures/brushed_concrete",
+   "license": "CC0",
+   "source_url": "https://polyhaven.com/a/brushed_concrete",
+   "downloaded": "2026-12-27",
+   "maps": [
+    {
+     "role": "basecolor",
+     "file": "brushed_concrete_basecolor.jpg",
+     "format": "jpg",
+     "dims": "2048x2048",
+     "size_bytes": 3590812,
+     "magic_ok": true,
+     "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brushed_concrete/brushed_concrete_diff_2k.jpg"
+    },
+    {
+     "role": "roughness",
+     "file": "brushed_concrete_roughness.jpg",
+     "format": "jpg",
+     "dims": "2048x2048",
+     "size_bytes": 3219426,
+     "magic_ok": true,
+     "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brushed_concrete/brushed_concrete_rough_2k.jpg"
+    },
+    {
+     "role": "ao",
+     "file": "brushed_concrete_ao.jpg",
+     "format": "jpg",
+     "dims": "2048x2048",
+     "size_bytes": 2856456,
+     "magic_ok": true,
+     "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brushed_concrete/brushed_concrete_ao_2k.jpg"
+    },
+    {
+     "role": "normal",
+     "file": "brushed_concrete_normal.png",
+     "format": "png",
+     "dims": "2048x2048",
+     "size_bytes": 21268230,
+     "magic_ok": true,
+     "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/brushed_concrete/brushed_concrete_nor_gl_2k.png"
+    }
+   ],
+   "resolution": "2048x2048 (2K)",
+   "triangles": null,
+   "intended_use": "architectural concrete, smooth trowel finish (walls, floors, feature concrete)",
+   "validation": {
+    "size_bytes": 30934924,
+    "magic_ok": true,
+    "dims": "2048x2048"
+   },
+   "notes": "normal map is nor_gl (OpenGL/+Y, glTF & Blender convention). basecolor/roughness/ao as JPG (size discipline), normal as PNG (lossless). Higher resolutions available on Poly Haven. Missing: none - Poly Haven publishes no metallic map for this dielectric material"
+  },
+  {
+   "id": "floor_tiles_08",
+   "type": "texture",
+   "path": "assets/cc0/textures/floor_tiles_08",
+   "license": "CC0",
+   "source_url": "https://polyhaven.com/a/floor_tiles_08",
+   "downloaded": "2026-12-27",
+   "maps": [
+    {
+     "role": "basecolor",
+     "file": "floor_tiles_08_basecolor.jpg",
+     "format": "jpg",
+     "dims": "2048x2048",
+     "size_bytes": 1781345,
+     "magic_ok": true,
+     "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/floor_tiles_08/floor_tiles_08_diff_2k.jpg"
+    },
+    {
+     "role": "roughness",
+     "file": "floor_tiles_08_roughness.jpg",
+     "format": "jpg",
+     "dims": "2048x2048",
+     "size_bytes": 775045,
+     "magic_ok": true,
+     "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/floor_tiles_08/floor_tiles_08_rough_2k.jpg"
+    },
+    {
+     "role": "ao",
+     "file": "floor_tiles_08_ao.jpg",
+     "format": "jpg",
+     "dims": "2048x2048",
+     "size_bytes": 1216015,
+     "magic_ok": true,
+     "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/floor_tiles_08/floor_tiles_08_ao_2k.jpg"
+    },
+    {
+     "role": "normal",
+     "file": "floor_tiles_08_normal.png",
+     "format": "png",
+     "dims": "2048x2048",
+     "size_bytes": 5803946,
+     "magic_ok": true,
+     "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/floor_tiles_08/floor_tiles_08_nor_gl_2k.png"
+    }
+   ],
+   "resolution": "2048x2048 (2K)",
+   "triangles": null,
+   "intended_use": "bath/kitchen ceramic tile floors and walls",
+   "validation": {
+    "size_bytes": 9576351,
+    "magic_ok": true,
+    "dims": "2048x2048"
+   },
+   "notes": "normal map is nor_gl (OpenGL/+Y, glTF & Blender convention). basecolor/roughness/ao as JPG (size discipline), normal as PNG (lossless). Higher resolutions available on Poly Haven. Missing: none - Poly Haven publishes no metallic map for this dielectric material"
+  },
+  {
+   "id": "leafy_grass",
+   "type": "texture",
+   "path": "assets/cc0/textures/leafy_grass",
+   "license": "CC0",
+   "source_url": "https://polyhaven.com/a/leafy_grass",
+   "downloaded": "2026-12-27",
+   "maps": [
+    {
+     "role": "basecolor",
+     "file": "leafy_grass_basecolor.jpg",
+     "format": "jpg",
+     "dims": "2048x2048",
+     "size_bytes": 4766204,
+     "magic_ok": true,
+     "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_diff_2k.jpg"
+    },
+    {
+     "role": "roughness",
+     "file": "leafy_grass_roughness.jpg",
+     "format": "jpg",
+     "dims": "2048x2048",
+     "size_bytes": 2274652,
+     "magic_ok": true,
+     "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_rough_2k.jpg"
+    },
+    {
+     "role": "ao",
+     "file": "leafy_grass_ao.jpg",
+     "format": "jpg",
+     "dims": "2048x2048",
+     "size_bytes": 4175463,
+     "magic_ok": true,
+     "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_ao_2k.jpg"
+    },
+    {
+     "role": "normal",
+     "file": "leafy_grass_normal.png",
+     "format": "png",
+     "dims": "2048x2048",
+     "size_bytes": 24430051,
+     "magic_ok": true,
+     "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/leafy_grass/leafy_grass_nor_gl_2k.png"
+    }
+   ],
+   "resolution": "2048x2048 (2K)",
+   "triangles": null,
+   "intended_use": "landscape lawn / grass areas",
+   "validation": {
+    "size_bytes": 35646370,
+    "magic_ok": true,
+    "dims": "2048x2048"
+   },
+   "notes": "normal map is nor_gl (OpenGL/+Y, glTF & Blender convention). basecolor/roughness/ao as JPG (size discipline), normal as PNG (lossless). Higher resolutions available on Poly Haven. Missing: none - Poly Haven publishes no metallic map for this dielectric material"
+  },
+  {
+   "id": "concrete_pavers_02",
+   "type": "texture",
+   "path": "assets/cc0/textures/concrete_pavers_02",
+   "license": "CC0",
+   "source_url": "https://polyhaven.com/a/concrete_pavers_02",
+   "downloaded": "2026-12-27",
+   "maps": [
+    {
+     "role": "basecolor",
+     "file": "concrete_pavers_02_basecolor.jpg",
+     "format": "jpg",
+     "dims": "2048x2048",
+     "size_bytes": 3187581,
+     "magic_ok": true,
+     "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_pavers_02/concrete_pavers_02_diff_2k.jpg"
+    },
+    {
+     "role": "roughness",
+     "file": "concrete_pavers_02_roughness.jpg",
+     "format": "jpg",
+     "dims": "2048x2048",
+     "size_bytes": 1639441,
+     "magic_ok": true,
+     "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_pavers_02/concrete_pavers_02_rough_2k.jpg"
+    },
+    {
+     "role": "ao",
+     "file": "concrete_pavers_02_ao.jpg",
+     "format": "jpg",
+     "dims": "2048x2048",
+     "size_bytes": 1696865,
+     "magic_ok": true,
+     "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_pavers_02/concrete_pavers_02_ao_2k.jpg"
+    },
+    {
+     "role": "normal",
+     "file": "concrete_pavers_02_normal.png",
+     "format": "png",
+     "dims": "2048x2048",
+     "size_bytes": 22165918,
+     "magic_ok": true,
+     "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/concrete_pavers_02/concrete_pavers_02_nor_gl_2k.png"
+    }
+   ],
+   "resolution": "2048x2048 (2K)",
+   "triangles": null,
+   "intended_use": "paving: roads, driveways, patios, decks",
+   "validation": {
+    "size_bytes": 28689805,
+    "magic_ok": true,
+    "dims": "2048x2048"
+   },
+   "notes": "normal map is nor_gl (OpenGL/+Y, glTF & Blender convention). basecolor/roughness/ao as JPG (size discipline), normal as PNG (lossless). Higher resolutions available on Poly Haven. Missing: none - Poly Haven publishes no metallic map for this dielectric material"
+  }
+ ],
+ "hdris": [
+  {
+   "id": "kloofendal_48d_partly_cloudy_puresky",
+   "type": "hdri",
+   "path": "assets/cc0/hdris/kloofendal_48d_partly_cloudy_puresky.hdr",
+   "license": "CC0",
+   "source_url": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+   "downloaded": "2026-12-27",
+   "maps": [],
+   "resolution": "4096x2048 (4K .hdr, Radiance)",
+   "triangles": null,
+   "intended_use": "crisp midday daylight HDRI, defined sun, partly cloudy pure sky (Cycles IBL / exterior renders)",
+   "validation": {
+    "size_bytes": 20674857,
+    "magic_ok": true,
+    "dims": "4096x2048"
+   },
+   "notes": "8K/16K available on Poly Haven if more resolution is needed; 2K also available to save space."
+  },
+  {
+   "id": "kiara_8_sunset",
+   "type": "hdri",
+   "path": "assets/cc0/hdris/kiara_8_sunset.hdr",
+   "license": "CC0",
+   "source_url": "https://polyhaven.com/a/kiara_8_sunset",
+   "downloaded": "2026-12-27",
+   "maps": [],
+   "resolution": "4096x2048 (4K .hdr, Radiance)",
+   "triangles": null,
+   "intended_use": "golden-hour low-sun warm sunset HDRI (Cycles IBL / evening renders)",
+   "validation": {
+    "size_bytes": 25862306,
+    "magic_ok": true,
+    "dims": "4096x2048"
+   },
+   "notes": "8K/16K available on Poly Haven if more resolution is needed; 2K also available to save space."
+  }
+ ],
+ "models": [
+  {
+   "id": "potted_plant_04",
+   "type": "model",
+   "path": "assets/cc0/models/potted_plant_04/potted_plant_04.glb",
+   "license": "CC0",
+   "source_url": "https://polyhaven.com/a/potted_plant_04",
+   "downloaded": "2026-12-27",
+   "maps": [],
+   "resolution": null,
+   "triangles": 8929,
+   "intended_use": "potted succulent plant (interior styling)",
+   "validation": {
+    "size_bytes": 8257432,
+    "magic_ok": true,
+    "dims": null
+   },
+   "notes": "triangles counted from glTF accessors: 8929; GLB packed from Poly Haven .gltf + .bin + 2K textures (self-contained); photoreal scan; use for Cycles renders; .blend source kept (0.30MB); its image textures are not packed - relink to assets/cc0/textures/ maps or the glTF map URLs if editing in Blender",
+   "extra_files": [
+    "assets/cc0/models/potted_plant_04/potted_plant_04.blend"
+   ]
+  },
+  {
+   "id": "calathea_orbifolia_01",
+   "type": "model",
+   "path": "assets/cc0/models/calathea_orbifolia_01/calathea_orbifolia_01.glb",
+   "license": "CC0",
+   "source_url": "https://polyhaven.com/a/calathea_orbifolia_01",
+   "downloaded": "2026-12-27",
+   "maps": [],
+   "resolution": null,
+   "triangles": 16688,
+   "intended_use": "tropical calathea foliage plant (interior/patio styling)",
+   "validation": {
+    "size_bytes": 7520556,
+    "magic_ok": true,
+    "dims": null
+   },
+   "notes": "triangles counted from glTF accessors: 16688; GLB packed from Poly Haven .gltf + .bin + 2K textures (self-contained); photoreal scan; use for Cycles renders; .blend source kept (0.48MB); its image textures are not packed - relink to assets/cc0/textures/ maps or the glTF map URLs if editing in Blender",
+   "extra_files": [
+    "assets/cc0/models/calathea_orbifolia_01/calathea_orbifolia_01.blend"
+   ]
+  },
+  {
+   "id": "anthurium_botany_01",
+   "type": "model",
+   "path": "assets/cc0/models/anthurium_botany_01/anthurium_botany_01.glb",
+   "license": "CC0",
+   "source_url": "https://polyhaven.com/a/anthurium_botany_01",
+   "downloaded": "2026-12-27",
+   "maps": [],
+   "resolution": null,
+   "triangles": 15808,
+   "intended_use": "tropical anthurium plant (interior styling)",
+   "validation": {
+    "size_bytes": 9534256,
+    "magic_ok": true,
+    "dims": null
+   },
+   "notes": "GLB packed from Poly Haven .gltf + .bin + 2K textures (self-contained); photoreal scan, use for Cycles renders. TRIMMED: the source asset bundles 6 anthurium variants in a grid (67,152 tris total, over the 50k budget), so the GLB keeps only the primary variant anthurium_botany_01_a (15,808 tris, centered at origin, base at z=0), re-exported via headless Blender. The untouched 6-variant grid remains in the .blend source (0.20MB); its image textures are not packed - relink to the 2K maps if editing in Blender.",
+   "extra_files": [
+    "assets/cc0/models/anthurium_botany_01/anthurium_botany_01.blend"
+   ]
+  },
+  {
+   "id": "fern_02",
+   "type": "model",
+   "path": "assets/cc0/models/fern_02/fern_02.glb",
+   "license": "CC0",
+   "source_url": "https://polyhaven.com/a/fern_02",
+   "downloaded": "2026-12-27",
+   "maps": [],
+   "resolution": null,
+   "triangles": 6232,
+   "intended_use": "fern (shaded exterior/interior accents)",
+   "validation": {
+    "size_bytes": 4460412,
+    "magic_ok": true,
+    "dims": null
+   },
+   "notes": "triangles counted from glTF accessors: 6232; GLB packed from Poly Haven .gltf + .bin + 2K textures (self-contained); photoreal scan; use for Cycles renders; .blend source kept (0.26MB); its image textures are not packed - relink to assets/cc0/textures/ maps or the glTF map URLs if editing in Blender",
+   "extra_files": [
+    "assets/cc0/models/fern_02/fern_02.blend"
+   ]
+  },
+  {
+   "id": "shrub_03",
+   "type": "model",
+   "path": "assets/cc0/models/shrub_03/shrub_03.glb",
+   "license": "CC0",
+   "source_url": "https://polyhaven.com/a/shrub_03",
+   "downloaded": "2026-12-27",
+   "maps": [],
+   "resolution": null,
+   "triangles": 8287,
+   "intended_use": "outdoor shrub (landscape planting)",
+   "validation": {
+    "size_bytes": 5911948,
+    "magic_ok": true,
+    "dims": null
+   },
+   "notes": "triangles counted from glTF accessors: 8287; GLB packed from Poly Haven .gltf + .bin + 2K textures (self-contained); photoreal scan; use for Cycles renders; .blend source kept (0.35MB); its image textures are not packed - relink to assets/cc0/textures/ maps or the glTF map URLs if editing in Blender",
+   "extra_files": [
+    "assets/cc0/models/shrub_03/shrub_03.blend"
+   ]
+  },
+  {
+   "id": "planter_box_01",
+   "type": "model",
+   "path": "assets/cc0/models/planter_box_01/planter_box_01.glb",
+   "license": "CC0",
+   "source_url": "https://polyhaven.com/a/planter_box_01",
+   "downloaded": "2026-12-27",
+   "maps": [],
+   "resolution": null,
+   "triangles": 8094,
+   "intended_use": "modern planter box with plants (terrace/balcony styling)",
+   "validation": {
+    "size_bytes": 10568448,
+    "magic_ok": true,
+    "dims": null
+   },
+   "notes": "triangles counted from glTF accessors: 8094; GLB packed from Poly Haven .gltf + .bin + 2K textures (self-contained); photoreal scan; use for Cycles renders; .blend source kept (0.34MB); its image textures are not packed - relink to assets/cc0/textures/ maps or the glTF map URLs if editing in Blender",
+   "extra_files": [
+    "assets/cc0/models/planter_box_01/planter_box_01.blend"
+   ]
+  },
+  {
+   "id": "palm_tree_1",
+   "type": "model",
+   "path": "assets/cc0/models/palm_tree_1/palm_tree_1.glb",
+   "license": "CC0",
+   "source_url": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/main/public/glb/nature_pack/PalmTree_1.glb",
+   "downloaded": "2026-12-27",
+   "maps": [],
+   "resolution": null,
+   "triangles": 1772,
+   "intended_use": "low-poly palm tree (exterior landscaping; stylized)",
+   "validation": {
+    "size_bytes": 100824,
+    "magic_ok": true,
+    "dims": null
+   },
+   "notes": "Quaternius 'Ultimate Nature' pack (CC0-1.0, quaternius.com/packs/ultimatenature.html); GLB conversion fetched from the trebeljahr/quaternius-showcase public mirror (LICENSES.md verifies CC0-1.0). Stylized low-poly - pairs with the WebGL viewer; for photoreal Cycles renders prefer the Poly Haven plants."
+  },
+  {
+   "id": "palm_tree_3",
+   "type": "model",
+   "path": "assets/cc0/models/palm_tree_3/palm_tree_3.glb",
+   "license": "CC0",
+   "source_url": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/main/public/glb/nature_pack/PalmTree_3.glb",
+   "downloaded": "2026-12-27",
+   "maps": [],
+   "resolution": null,
+   "triangles": 1496,
+   "intended_use": "low-poly palm tree variant (exterior landscaping; stylized)",
+   "validation": {
+    "size_bytes": 88128,
+    "magic_ok": true,
+    "dims": null
+   },
+   "notes": "Quaternius 'Ultimate Nature' pack (CC0-1.0, quaternius.com/packs/ultimatenature.html); GLB conversion fetched from the trebeljahr/quaternius-showcase public mirror (LICENSES.md verifies CC0-1.0). Stylized low-poly - pairs with the WebGL viewer; for photoreal Cycles renders prefer the Poly Haven plants."
+  },
+  {
+   "id": "grass_clump",
+   "type": "model",
+   "path": "assets/cc0/models/grass_clump/grass_clump.glb",
+   "license": "CC0",
+   "source_url": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/main/public/glb/nature_pack/Grass.glb",
+   "downloaded": "2026-12-27",
+   "maps": [],
+   "resolution": null,
+   "triangles": 192,
+   "intended_use": "low-poly grass clump (ground cover accents; stylized)",
+   "validation": {
+    "size_bytes": 12632,
+    "magic_ok": true,
+    "dims": null
+   },
+   "notes": "Quaternius 'Ultimate Nature' pack (CC0-1.0, quaternius.com/packs/ultimatenature.html); GLB conversion fetched from the trebeljahr/quaternius-showcase public mirror (LICENSES.md verifies CC0-1.0). Stylized low-poly - pairs with the WebGL viewer; for photoreal Cycles renders prefer the Poly Haven plants."
+  },
+  {
+   "id": "bush_1",
+   "type": "model",
+   "path": "assets/cc0/models/bush_1/bush_1.glb",
+   "license": "CC0",
+   "source_url": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/main/public/glb/nature_pack/Bush_1.glb",
+   "downloaded": "2026-12-27",
+   "maps": [],
+   "resolution": null,
+   "triangles": 364,
+   "intended_use": "low-poly bush/shrub (landscape planting; stylized)",
+   "validation": {
+    "size_bytes": 21348,
+    "magic_ok": true,
+    "dims": null
+   },
+   "notes": "Quaternius 'Ultimate Nature' pack (CC0-1.0, quaternius.com/packs/ultimatenature.html); GLB conversion fetched from the trebeljahr/quaternius-showcase public mirror (LICENSES.md verifies CC0-1.0). Stylized low-poly - pairs with the WebGL viewer; for photoreal Cycles renders prefer the Poly Haven plants."
+  },
+  {
+   "id": "plant_3",
+   "type": "model",
+   "path": "assets/cc0/models/plant_3/plant_3.glb",
+   "license": "CC0",
+   "source_url": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/main/public/glb/nature_pack/Plant_3.glb",
+   "downloaded": "2026-12-27",
+   "maps": [],
+   "resolution": null,
+   "triangles": 600,
+   "intended_use": "low-poly ornamental plant (styling accents; stylized)",
+   "validation": {
+    "size_bytes": 34872,
+    "magic_ok": true,
+    "dims": null
+   },
+   "notes": "Quaternius 'Ultimate Nature' pack (CC0-1.0, quaternius.com/packs/ultimatenature.html); GLB conversion fetched from the trebeljahr/quaternius-showcase public mirror (LICENSES.md verifies CC0-1.0). Stylized low-poly - pairs with the WebGL viewer; for photoreal Cycles renders prefer the Poly Haven plants."
+  }
+ ],
+ "license_checks": [
+  {
+   "pack": "nature_pack (Quaternius Ultimate Nature)",
+   "line": "`nature_pack` | Ultimate Nature Pack | CC0-1.0 | https://quaternius.com/packs/ultimatenature.html |",
+   "checked": "2026-12-27"
+  }
+ ],
+ "errors": []
+}

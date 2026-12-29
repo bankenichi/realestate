@@ -1,0 +1,340 @@
+{
+  "spec_version": "1.0",
+  "date": "2026-12-27",
+  "author": "art_director subagent",
+  "project": {
+    "name": "Costa Rica 40-Unit Development Showcase",
+    "location": "Costa Rica, Pacific-slope site (coastal variant; lighting and camera rules are orientation-agnostic)",
+    "units_summary": {
+      "option_a": "opt_A_apartments: 40 apartments x 100 m² net, 4-6 story massing, shared parking (80+ stalls)",
+      "option_b": "opt_B_condo_attached_parking: 40 attached/semi-detached townhomes x 100 m² net, 1-2 story rows, each with private 2-car garage/carport built into the unit",
+      "total_units": 40,
+      "shared_amenities": "Pool with open-air ranchos/gazebos, dog park, gym, coworking space, lush green areas"
+    },
+    "deliverables": [
+      "Matched Blender renders (Cycles/EEVEE) for both options",
+      "WebGL (Three.js) browser showcase: camera presets (Aerial Masterplan, Pool & Ranchos, Dog Park, Gym, Coworking, Hero Unit Interior, Parking Flow), dollhouse cutaway toggle, Crisp Daylight vs Golden Hour toggle",
+      "Metric plan/blueprint sheets with WebGL overlay"
+    ]
+  },
+  "style": "Modern tropical-minimalist. Clean horizontal planes and crisp soffits; deep shading overhangs and operable wood louvers for cross-ventilation; warm natural wood (teak/oak) set against warm-white stucco and architectural concrete; lush native landscaping pressed close to the buildings; indoor-outdoor continuity via full-height sliding glazing and terraces that flow into the pool deck. Every composition reads as a developer pitch: calm, ordered, daylight-forward, uncluttered staging, ornament limited to material and shadow. Metric units (m, cm, m²) everywhere.",
+  "palette": [
+    { "name": "Warm White Stucco", "hex": "#F2EDE4", "usage": "Primary facade render, amenity pavilion walls, painted soffit undersides" },
+    { "name": "Architectural Concrete Light", "hex": "#D8D3C8", "usage": "Structural walls, planters, pool deck bands, parking core (A)" },
+    { "name": "Architectural Concrete Board-Formed", "hex": "#C6C0B3", "usage": "Feature walls, garage pods (B), stair/elevator cores, rancho plinths" },
+    { "name": "Warm Wood Teak", "hex": "#B08356", "usage": "Soffits, louvers/screens, rancho fascia, furniture frames, cabinetry accent runs" },
+    { "name": "Dark Wood Accent (Ipe/Walnut)", "hex": "#4F3A2A", "usage": "Deck boards, accent battens, feature doors, slatted privacy screens, carport soffits (B)" },
+    { "name": "Glazing Clear Green Tint", "hex": "#E8F1EC", "usage": "Main sliding glazing walls, windows, balustrades" },
+    { "name": "Glazing Bronze Tint", "hex": "#D9C9AE", "usage": "Secondary glazing, privacy screens, warm reflection at golden hour" },
+    { "name": "Pool Water Turquoise", "hex": "#45B3A8", "usage": "Pool surface, shallow edge, spa" },
+    { "name": "Terrazzo Deck Warm", "hex": "#E8E1D3", "usage": "Pool terrace, podium deck (A), indoor-outdoor floor continuation, rancho floor" },
+    { "name": "Pavers Sand Grey", "hex": "#A89F91", "usage": "Driveways, walkways, courtyards, dog park surround" },
+    { "name": "Asphalt Warm Grey", "hex": "#6E6A63", "usage": "Shared parking stalls (A), service lanes" },
+    { "name": "Foliage Deep Tropical", "hex": "#2E5D3A", "usage": "Canopy trees, dense hedges, screening palms" },
+    { "name": "Foliage Mid Green", "hex": "#4C7C4A", "usage": "Lawns, shrub masses, dog park turf" },
+    { "name": "Foliage Light Sage", "hex": "#8FA96B", "usage": "Accent grasses, young planting, groundcover drifts, building-edge softening" },
+    { "name": "Soil / Mulch", "hex": "#5A4632", "usage": "Planting beds, tree pits, bark mulch" },
+    { "name": "Metal Frame Dark Bronze", "hex": "#3E3226", "usage": "Window/door frames, railings, rancho posts, louver brackets, bollards" },
+    { "name": "Metal Frame Matte Black", "hex": "#26241F", "usage": "Gym/coworking storefronts, handrails, bike racks, garage door frames (B)" },
+    { "name": "Sky Day", "hex": "#A9CBE2", "usage": "Clear-day sky dome, backdrop, WebGL hemisphere sky color" },
+    { "name": "Interior Oak Floor", "hex": "#C2996B", "usage": "Unit living/bedroom flooring, stair treads" },
+    { "name": "Quartz Counter", "hex": "#EDEAE3", "usage": "Kitchen island, counters, wet areas, reception desks" },
+    { "name": "Upholstery Oatmeal", "hex": "#D8CFC2", "usage": "Sofas, armchairs, barstool seats, outdoor lounge cushions" },
+    { "name": "Accent Teal (Brand)", "hex": "#147D6F", "usage": "UI accent, signage, wayfinding, one staging cushion/art accent (max 10% of frame)" },
+    { "name": "Accent Amber (Brand)", "hex": "#D9903F", "usage": "UI secondary accent, wayfinding highlights, ties to golden-hour light (max 10% of frame)" }
+  ],
+  "materials": [
+    {
+      "name": "Stucco Warm White",
+      "base_color_hex": "#F2EDE4",
+      "metallic": 0.0,
+      "roughness": 0.9,
+      "blender_setup": "Principled BSDF, roughness 0.9; noise texture (scale 800, detail 2) into Bump strength 0.03 for orange-peel; sheen 0.1",
+      "web_note": "Flat color + roughness 0.9 acceptable; bake 2K noise albedo/normal tile only for close-up hero shots",
+      "surfaces": ["Main facade render", "Amenity pavilion walls", "Painted soffit undersides"]
+    },
+    {
+      "name": "Concrete Light",
+      "base_color_hex": "#D8D3C8",
+      "metallic": 0.0,
+      "roughness": 0.75,
+      "blender_setup": "Principled BSDF, roughness 0.75; large-scale noise (scale 8) mixed +/-5% into base color for mottling; bump 0.02; optional Voronoi tie-rod dimples",
+      "web_note": "Bake mottling to 2K albedo; flat + roughness 0.75 reads fine from aerial distance",
+      "surfaces": ["Structural walls", "Planters", "Pool deck bands", "Parking core (A)"]
+    },
+    {
+      "name": "Concrete Board-Formed",
+      "base_color_hex": "#C6C0B3",
+      "metallic": 0.0,
+      "roughness": 0.8,
+      "blender_setup": "As Concrete Light plus Wave texture (bands, ~12 boards/m, distortion 0.3) into base color and bump strength 0.05; roughness varies 0.75-0.85 along boards",
+      "web_note": "Bake board pattern to 2K tileable albedo + normal; at distance flat #C6C0B3 + roughness 0.8",
+      "surfaces": ["Feature walls", "Garage pods (B)", "Stair/elevator cores (A)", "Rancho plinths"]
+    },
+    {
+      "name": "Wood Teak Warm",
+      "base_color_hex": "#B08356",
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "blender_setup": "Principled BSDF, roughness 0.5; grain via noise stretched by mapping (scale 1, 12, 1) into color ramp #9A6F45..#C29463; bump 0.02 along grain; clearcoat 0.05 optional",
+      "web_note": "Bake grain to 2K tileable albedo + roughness; orient UVs with grain along member length",
+      "surfaces": ["Soffits", "Louvers/screens", "Rancho fascia", "Furniture frames", "Cabinetry accent runs"]
+    },
+    {
+      "name": "Wood Ipe Dark Accent",
+      "base_color_hex": "#4F3A2A",
+      "metallic": 0.0,
+      "roughness": 0.55,
+      "blender_setup": "Same wood setup with darker ramp #3E2C1F..#5C4433, roughness 0.55",
+      "web_note": "Bake grain or use flat #4F3A2A + roughness 0.55; grain optional at distance",
+      "surfaces": ["Deck boards", "Accent battens", "Feature doors", "Slatted privacy screens", "Carport soffits (B)"]
+    },
+    {
+      "name": "Glass Clear Green",
+      "base_color_hex": "#E8F1EC",
+      "metallic": 0.0,
+      "roughness": 0.04,
+      "blender_setup": "Principled BSDF: transmission 1.0, roughness 0.04, IOR 1.45, base #E8F1EC; single-plane panes; enable refraction for Cycles",
+      "web_note": "MeshPhysicalMaterial transmission 0.95, roughness 0.05, thickness 0.006, ior 1.45; fallback opacity 0.15 + environment reflection",
+      "surfaces": ["Sliding glazing walls", "Windows", "Shower screens", "Balustrades"]
+    },
+    {
+      "name": "Glass Bronze Tint",
+      "base_color_hex": "#D9C9AE",
+      "metallic": 0.0,
+      "roughness": 0.08,
+      "blender_setup": "As clear glass with base #D9C9AE and roughness 0.08 for softer reflections",
+      "web_note": "MeshPhysicalMaterial transmission 0.85, roughness 0.08, color #D9C9AE",
+      "surfaces": ["Secondary glazing", "Privacy screens", "Office/bath partitions", "Carport side screens (B)"]
+    },
+    {
+      "name": "Pool Water",
+      "base_color_hex": "#45B3A8",
+      "metallic": 0.0,
+      "roughness": 0.05,
+      "blender_setup": "Principled BSDF: transmission 1.0, roughness 0.03, IOR 1.333, base #45B3A8; noise bump (scale 3, detail 4) strength 0.04 for ripples; optional shallow volume absorption #7FD4C8 for depth gradient",
+      "web_note": "MeshPhysicalMaterial transmission 0.9, roughness 0.05, color #45B3A8 + scrolling normal map for ripple; fallback flat #45B3A8 opacity 0.85 roughness 0.05",
+      "surfaces": ["Main pool", "Spa/plunge", "Shallow edge"]
+    },
+    {
+      "name": "Terrazzo Deck",
+      "base_color_hex": "#E8E1D3",
+      "metallic": 0.0,
+      "roughness": 0.3,
+      "blender_setup": "Principled BSDF roughness 0.3 (polished); Voronoi (scale 250, F1) into color ramp, sparse dark/warm chips mixed 8% into base; bump 0.01",
+      "web_note": "Bake speckle to 2K tileable albedo; roughness flat 0.3; grid joints baked as lines every 1.2 m",
+      "surfaces": ["Pool terrace", "Podium deck (A)", "Indoor-outdoor floor continuation", "Rancho floor"]
+    },
+    {
+      "name": "Pavers",
+      "base_color_hex": "#A89F91",
+      "metallic": 0.0,
+      "roughness": 0.85,
+      "blender_setup": "Brick texture (~0.8 m module, 0.4 m row height) as joint mask: darken base 10% at joints + bump; roughness 0.85 with noise variation",
+      "web_note": "Bake paver grid to 2K tileable albedo + normal; joints must stay legible at aerial scale",
+      "surfaces": ["Driveways", "Walkways", "Courtyards", "Dog park surround"]
+    },
+    {
+      "name": "Asphalt",
+      "base_color_hex": "#6E6A63",
+      "metallic": 0.0,
+      "roughness": 0.95,
+      "blender_setup": "Roughness 0.95; fine noise bump (scale 400) strength 0.02; painted stall lines as separate thin planes or texture mask",
+      "web_note": "Flat #6E6A63 + roughness 0.95; stall lines as decal geometry",
+      "surfaces": ["Shared parking stalls (A)", "Service lanes", "Driveway base course"]
+    },
+    {
+      "name": "Soil / Mulch",
+      "base_color_hex": "#5A4632",
+      "metallic": 0.0,
+      "roughness": 1.0,
+      "blender_setup": "Roughness 1.0; noise bump (scale 60) strength 0.08 for chunky mulch",
+      "web_note": "Flat color; optional baked noise normal for close-ups",
+      "surfaces": ["Planting beds", "Tree pits", "Rain garden edges"]
+    },
+    {
+      "name": "Grass Lawn",
+      "base_color_hex": "#4C7C4A",
+      "metallic": 0.0,
+      "roughness": 0.85,
+      "blender_setup": "Base #4C7C4A with large-scale noise (scale 4) mixing toward #5E8F52 for mowing variation; roughness 0.85; short grass cards only at hero distances",
+      "web_note": "Flat albedo + subtle noise texture; scatter low-poly tufts near camera paths only; keep flat for aerials",
+      "surfaces": ["Lawns", "Green buffers", "Dog park turf"]
+    },
+    {
+      "name": "Foliage Canopy Deep",
+      "base_color_hex": "#2E5D3A",
+      "metallic": 0.0,
+      "roughness": 0.65,
+      "blender_setup": "Leaf cards: Principled base #2E5D3A with Translucent BSDF mix 0.25 for backlit glow; alpha-tested, double-sided; per-instance hue variation +/-8%",
+      "web_note": "alphaTest 0.5, side DoubleSide, baked leaf-clump texture; use instanced meshes for performance",
+      "surfaces": ["Canopy trees", "Hedges", "Screening palms", "Rancho surround planting"]
+    },
+    {
+      "name": "Foliage Light Sage",
+      "base_color_hex": "#8FA96B",
+      "metallic": 0.0,
+      "roughness": 0.7,
+      "blender_setup": "As canopy foliage with base #8FA96B and translucent mix 0.3 (thinner leaves glow more)",
+      "web_note": "Same pipeline as canopy with lighter color; use to soften building edges",
+      "surfaces": ["Accent grasses", "Young planting", "Groundcover drifts", "Green roof edges"]
+    },
+    {
+      "name": "Metal Dark Bronze",
+      "base_color_hex": "#3E3226",
+      "metallic": 1.0,
+      "roughness": 0.35,
+      "blender_setup": "Metallic 1.0, roughness 0.35, anisotropic 0.3 along extrusion direction for brushed feel",
+      "web_note": "metalness 1.0, roughness 0.35; environment reflection essential (hemisphere light as cheap proxy)",
+      "surfaces": ["Window/door frames", "Railings", "Rancho posts", "Louver brackets", "Bollards"]
+    },
+    {
+      "name": "Metal Matte Black Powder-Coat",
+      "base_color_hex": "#26241F",
+      "metallic": 0.1,
+      "roughness": 0.5,
+      "blender_setup": "Powder-coated look: metallic 0.1, roughness 0.5 (paint over steel reads dielectric)",
+      "web_note": "metalness 0.1, roughness 0.5, flat #26241F",
+      "surfaces": ["Gym/coworking storefronts", "Handrails", "Bike racks", "Garage door frames (B)", "Pergola steel"]
+    },
+    {
+      "name": "Interior Oak Floor",
+      "base_color_hex": "#C2996B",
+      "metallic": 0.0,
+      "roughness": 0.4,
+      "blender_setup": "Brick texture planks (0.19 m x 1.9 m, offset 0.33) driving per-plank hue variation +/-6% via color ramp + joint bump; roughness 0.4 (satin urethane), clearcoat 0.1 optional",
+      "web_note": "Bake plank pattern to 2K tileable albedo + normal; roughness flat 0.4",
+      "surfaces": ["Unit living/bedroom floors", "Stair treads", "Coworking floors (variant)"]
+    },
+    {
+      "name": "Quartz Countertop",
+      "base_color_hex": "#EDEAE3",
+      "metallic": 0.0,
+      "roughness": 0.2,
+      "blender_setup": "Roughness 0.2 (polished); very subtle warm-grey speckle (Voronoi scale 400, 3% mix); clearcoat 0.3 optional",
+      "web_note": "Flat #EDEAE3 + roughness 0.2; speckle only in close-ups",
+      "surfaces": ["Kitchen island", "Perimeter counters", "Wet areas", "Reception/joinery desks"]
+    },
+    {
+      "name": "Cabinetry Matte Lacquer",
+      "base_color_hex": "#F0EBE1",
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "blender_setup": "Matte lacquer: roughness 0.5, no clearcoat; handleless push-latch faces stay clean; teak accent runs use Wood Teak material",
+      "web_note": "Flat #F0EBE1 + roughness 0.5; bake teak runs from wood material",
+      "surfaces": ["Kitchen cabinetry", "Wardrobes", "Vanities", "Reception joinery"]
+    },
+    {
+      "name": "Upholstery Weave",
+      "base_color_hex": "#D8CFC2",
+      "metallic": 0.0,
+      "roughness": 0.95,
+      "blender_setup": "Roughness 0.95, sheen 0.3, fine noise bump (scale 300) strength 0.03 for weave; alternate tone #B8AC9C for accent chairs",
+      "web_note": "Flat + roughness 0.95; weave bump only in hero close-ups",
+      "surfaces": ["Sofas", "Armchairs", "Barstool seats", "Outdoor lounge cushions", "Bed linen (if shown)"]
+    }
+  ],
+  "lighting": {
+    "notes": "All azimuth values are orientation-agnostic: degrees measured clockwise from the camera's view direction (0 deg = sun directly behind camera). Rotate the whole rig with the camera; never key light to a fixed site north.",
+    "crisp_daylight": {
+      "sun_elevation_deg": 58,
+      "sun_azimuth_deg": 40,
+      "sun_energy": 4.0,
+      "sun_energy_unit": "Blender Sun strength (W/m²)",
+      "sun_color_hex": "#FFF3E0",
+      "sky_treatment": "Nishita sky texture: sun disc OFF (separate Sun lamp), altitude 58 deg, air 1.0, dust 0.5, ozone 1.0. Horizon approx #B9D4E8, zenith approx #6FA3CF. Optional thin haze for aerial depth.",
+      "fill": "Sky dome is the primary fill. Add one large area light camera-left at ~0.3x sun energy, color #E9F0F4, to lift the shadow side. Warm-white bounce card (#F5EFE4) below frame for ground bounce. Keep shadow-side detail, never crush to black.",
+      "interior_lighting_mood": "Bright and airy: 5200-5500K feel. Whites read clean. Artificial light minimal or off (recessed accents max 20%). Daylight pools on oak floors and quartz counters.",
+      "webgl_translation": "HDRI-less: DirectionalLight #FFF3E0 intensity 3.0 + HemisphereLight (sky #A9CBE2, ground #9AA77E) intensity 0.7. ACESFilmicToneMapping, exposure 1.05. PCFSoftShadowMap with a tight ortho shadow camera per shot (~40x40 m frustum). Optional fog #DCE8F0 density 0.0015 for aerial depth."
+    },
+    "golden_hour": {
+      "sun_elevation_deg": 11,
+      "sun_azimuth_deg": 115,
+      "sun_energy": 2.0,
+      "sun_energy_unit": "Blender Sun strength (W/m²)",
+      "sun_color_hex": "#FF8F4D",
+      "sky_treatment": "Nishita: altitude 10 deg, dust 2.5, ozone 2.0. Gradient horizon #FFC98A -> mid #E8A87C -> zenith #7E93B8. Glazing picks up orange sky reflections; soffits catch warm rim.",
+      "fill": "Cool sky fill #8FA3C0 at ~0.25x sun energy; warm ground bounce #E8A87C at ~0.15x. Hemisphere keeps shadow sides readable. Let shadows run long but never dead-black.",
+      "interior_lighting_mood": "Warm and inviting: 2700-3000K practicals ON (island pendants, sconces, floor lamps) at low energy; pool/coworking read as end-of-day lounge; facades still sun-kissed at grazing angle.",
+      "webgl_translation": "DirectionalLight #FF8F4D intensity 1.6 at low elevation + HemisphereLight (sky #FFC98A, ground #6B5A4A) intensity 0.45. Add 2-4 warm PointLights #FFB870 (intensity 8-15, distance-limited) for practicals. Exposure 0.95. Optional exponential fog #FFD9B0 density 0.002 for glow."
+    }
+  },
+  "camera_matching": [
+    "Render every shot twice (Option A scene, Option B scene) with identical camera logic: same lens, same height, same distance, same framing anchors. Only the architecture differs.",
+    "Lens focal lengths are full-frame (36 mm sensor) equivalents. Never change lens between pair members to fix composition; move the camera (dolly/pedestal) instead and record the new distance in the shot's framing notes.",
+    "Pedestrian shots: camera 1.55-1.65 m. Interior shots: 1.50 m. Aerials: 90-110 m AGL, tilt 45-55 deg down, identical north rotation, site occupying the same fraction of frame (+/-10%).",
+    "Framing anchors: primary subject on a third line, horizon on a third line, subject spanning 55-70% of frame width. Identical anchors within a pair.",
+    "Option B (1-2 story rows) will read lower in frame than Option A (4-6 stories) at identical camera - that massing difference IS the story. Keep camera identical; if B needs more context, step the camera back along the same axis and document it.",
+    "Dollhouse pairs: identical cut plane (1.30 m above each floor FFL), identical camera altitude/angle, identical even lighting. Only floor-plate depth and garage-bay treatment differ.",
+    "Shared amenity shots (pool, dog park, gym, coworking) use identical camera logic in both scenes: amenity assets sit in each option's locked amenity zone (feasibility brief §1/§2) and the camera is placed relative to that zone (same lens, height, distance, framing anchors) - not at identical site coordinates (SA-09 resolution, 27-Dec-2026).",
+    "Color management, exposure, world setup and sun position are locked between pair members; render pairs in the same Blender session.",
+    "What differs: massing height, garage expression (shared stalls vs private carports), roof planes, tree-cover density. What must not differ: lens, camera height, distance (unless documented), framing anchors, lighting preset, exposure."
+  ],
+  "ui_theme": {
+    "theme": "light (dark-panel variant documented)",
+    "background": "#FAF7F1",
+    "panel_bg": "#FFFFFF",
+    "text_primary": "#2A2620",
+    "text_muted": "#7A7264",
+    "accent": "#147D6F",
+    "accent_hover": "#0F6156",
+    "border": "#E3DCCE",
+    "font_family": "'Inter', 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif",
+    "font_mono": "'IBM Plex Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace",
+    "corner_radius": "8 px for controls, 12 px for panels/cards",
+    "toggle_button_style": "Pill toggles 44x24 px: track = border color, active track = accent, 18 px white knob with 1 px shadow. Buttons: ghost (1 px border, transparent bg) for secondary, solid accent for primary; hover = accent_hover; focus ring 2 px accent at 40% alpha. Lighting toggle (Crisp Daylight / Golden Hour) and dollhouse toggle use the same pill pattern, placed top-right of the viewport.",
+    "blueprint_overlay": {
+      "line_color": "#274B6D",
+      "line_color_secondary": "#5B7A99",
+      "weights_px": { "cut": 2, "object": 1.25, "dimension": 1 },
+      "dash": "4-3 dash pattern for hidden/services lines",
+      "note": "Overlay renders over the scene at 60-75% opacity; dimension text carries a 2 px halo in panel_bg color for legibility over any render."
+    },
+    "dark_panel_option": "Dark variant swaps panel_bg to #221F1A, text_primary to #F2EDE4, border to #3A352C; the 3D viewport itself stays light in both variants."
+  },
+  "staging": {
+    "include": [
+      "Living: low-profile oatmeal sofa, two wood-frame armchairs, wood coffee table, flatweave rug in sand tone, one or two large-leaf plants (monstera/strelitzia), floor lamp",
+      "Kitchen: quartz island with three wood/upholstered barstools, matte cabinetry (warm white + one teak accent run), two or three pendants over the island, fully integrated appliances (no visible small appliances)",
+      "Dining (if in frame): solid-wood table for 4-6 with simple chairs or a bench",
+      "Terrace/balcony: two loungers or a small sofa set consistent with the interior palette"
+    ],
+    "avoid": [
+      "Busy patterns, visible logos, or more than one accent color in frame",
+      "More than three objects per horizontal surface; no cluttered shelving or knick-knacks",
+      "TV walls with consoles and cables; if a TV is present it is flush and off",
+      "Cool-blue electronics glow, plastic greens, synthetic 'tropical' props (fake palms, tiki)",
+      "Over-staging: the hero unit must read as a model home, not a catalog shoot"
+    ],
+    "color_discipline": "60/30/10: upholstery and wall neutrals ~60%, wood tones (oak floor, teak joinery, ipe accents) ~30%, a single accent (brand teal #147D6F or amber #D9903F, or planting green) max 10%. Plants are the only loud element allowed.",
+    "notes": "Stage at 1:1 metric reality (sofa 2.2 m, island 2.4-3.0 m, ceilings 2.6-3.0 m). Keep sightlines open so dollhouse/cutaway views read. Use the same staging language in Option A and Option B interiors so the comparison reads as product difference, not style change."
+  },
+  "blueprint_typography": {
+    "units": "Metric everywhere: m, cm, m². Linear dimensions to 2 decimals in m.",
+    "line_weights_mm_paper": {
+      "cut_walls_plan": 0.5,
+      "object_edges_elevation": 0.35,
+      "dimension_extension_lines": 0.18,
+      "hatch_section": 0.13
+    },
+    "dimension_text_height_mm": {
+      "paper_dimensions": 2.5,
+      "room_labels": 3.0,
+      "sheet_title": 6.0,
+      "title_block": 3.5
+    },
+    "webgl_overlay_legibility": {
+      "min_screen_px": 11,
+      "max_screen_px": 14,
+      "scaling": "Screen-space constant size (does not shrink with zoom), clamped 11-14 px",
+      "halo": "2 px halo in panel_bg color so callouts stay legible over any render or lighting preset"
+    },
+    "title_block_notes": [
+      "Project name + option (A: Apartments / B: Condo with Attached Parking)",
+      "Sheet title, sheet number, scale (1:100 and 1:200 typical)",
+      "North arrow, date, revision, and the standing note 'ALL DIMENSIONS IN METERS'",
+      "Drawn-by / checked-by placeholders"
+    ],
+    "sheet_style": "White sheet, 0.35 mm border frame inset 10 mm, title block bottom-right, plan centered with minimum 15 mm margins. Dimension text horizontal and readable from the right edge of the sheet. Light 5 mm grid allowed in CAD views only, never in the print sheet or the WebGL overlay."
+  }
+}

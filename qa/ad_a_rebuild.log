@@ -1,0 +1,12 @@
+00:01.782  blend            | Read blend: "C:\Users\kenic\Documents\realestate\blender\master_opt_A_apartments.blend"
+C:\Users\kenic\Documents\realestate\blender\orchestrator\site_a_build.py:99: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+C:\Users\kenic\Documents\realestate\blender\orchestrator\site_a_build.py:482: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes = True
+METRICS: {"building_footprint_m2": 2789.5, "paved_m2": 3584.2, "coverage_pct": 23.2, "coverage_target_pct": 35.0, "green_plus_paths_m2": 5626.3, "green_pct": 46.9, "green_target_pct": 35.0, "green_roof_m2_extra": 1536.0} stalls: 96
+Info: Saved "master_opt_A_apartments.blend"
+SAVED: C:\Users\kenic\Documents\realestate\blender\master_opt_A_apartments.blend
+SITE_A_BUILD_DONE objects=936
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

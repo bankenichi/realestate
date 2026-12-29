@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>Costa Rica 40-Unit Showcase</title>
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./src/styles.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./vendor/three/build/three.module.js",
+      "three/addons/": "./vendor/three/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body class="in-site">
+  <div id="app">
+    <canvas id="viewport"></canvas>
+
+    <!-- ── Top bar ─────────────────────────────────────────────── -->
+    <header id="topbar" class="chrome">
+      <div id="titleblock">
+        <h1>Costa Rica 40-Unit Showcase</h1>
+        <span id="subtitle">Pacific-slope site · metric · WebGL preview</span>
+      </div>
+
+      <div id="option-switch" role="group" aria-label="Option switcher">
+        <button id="opt-A" class="opt-btn active" data-option="A" title="Shortcut: 1">
+          <b>A</b><span>Apartments</span>
+        </button>
+        <button id="opt-B" class="opt-btn" data-option="B" title="Shortcut: 2">
+          <b>B</b><span>Townhouses</span>
+        </button>
+      </div>
+
+      <div id="mode-switch" role="group" aria-label="Camera mode">
+        <button id="mode-orbit" class="mode-btn active" title="Orbit: drag rotate, right-drag pan, wheel zoom">Orbit</button>
+        <button id="mode-fp" class="mode-btn" title="Shortcut: F — WASD + mouse look, Shift run, Esc exit">Walk</button>
+      </div>
+
+      <div class="spacer"></div>
+
+      <div id="lighting-toggle" class="pill-toggle" role="group" aria-label="Lighting preset" title="Shortcut: L">
+        <span class="pill-label">Crisp Daylight</span>
+        <button id="lighting-pill" class="pill" aria-pressed="false" aria-label="Toggle Golden Hour">
+          <span class="knob"></span>
+        </button>
+        <span class="pill-label">Golden Hour</span>
+      </div>
+
+      <div id="topbar-actions">
+        <button id="btn-presets" class="icon-btn" title="Camera presets (P)">▦ Presets</button>
+        <div id="floor-layer" class="seg" role="group" aria-label="Floor layer">
+          <button data-floor="both" class="active" title="Both floors">Both</button>
+          <button data-floor="gf" title="Ground floor top view">GF</button>
+          <button data-floor="uf" title="Upper floor top view">UF</button>
+        </div>
+        <button id="btn-layers" class="icon-btn" title="Layer visibility">◫ Layers</button>
+        <button id="btn-blueprints" class="icon-btn" title="Blueprint overlay / room schedule (B)">⌗ Blueprints</button>
+        <button id="btn-costs" class="icon-btn" title="Cost comparison (C)">¤ Costs</button>
+        <button id="btn-fps" class="icon-btn" title="Toggle FPS meter">FPS</button>
+        <button id="btn-help" class="icon-btn" title="Keyboard shortcuts (?)">?</button>
+      </div>
+    </header>
+
+    <!-- ── Status chips ────────────────────────────────────────── -->
+    <div id="status-chips" class="chrome">
+      <span id="placeholder-badge" class="chip chip-amber" hidden>PLACEHOLDER MODE</span>
+      <span id="model-badge" class="chip chip-teal" hidden></span>
+      <span id="fps-meter" class="chip chip-mono" hidden>– fps</span>
+    </div>
+
+    <div id="loadbar" hidden><div id="loadbar-fill"></div><span id="loadbar-text">Loading…</span></div>
+
+    <!-- ── Preset bar (bottom) ─────────────────────────────────── -->
+    <nav id="presetbar" class="chrome" aria-label="Camera presets"></nav>
+
+    <!-- ── Layers popover ──────────────────────────────────────── -->
+    <div id="layers-pop" class="popover chrome" hidden>
+      <h2>Layer visibility</h2>
+      <label class="layer-row"><input type="checkbox" id="layer-roofs" checked>
+        <span>Roofs / Ceilings <em>(dollhouse cutaway)</em></span></label>
+      <label class="layer-row"><input type="checkbox" id="layer-landscape" checked>
+        <span>Landscape <em>(planting, turf)</em></span></label>
+      <label class="layer-row"><input type="checkbox" id="layer-furniture" checked>
+        <span>Furniture</span></label>
+      <label class="layer-row"><input type="checkbox" id="layer-labels" checked>
+        <span>Labels / Annotations</span></label>
+
+    </div>
+
+    <!-- ── Blueprints drawer ───────────────────────────────────── -->
+    <aside id="blueprint-drawer" class="drawer chrome" hidden aria-label="Blueprint overlay">
+      <div class="drawer-head">
+        <h2>Blueprint · Hero Unit <span id="bp-option-tag">A</span></h2>
+        <button class="drawer-close" data-close="blueprint-drawer" aria-label="Close">×</button>
+      </div>
+      <div id="bp-body" class="drawer-body">
+        <p class="muted">Loading schedule…</p>
+      </div>
+      <div class="drawer-foot">
+        <span class="hint">ALL DIMENSIONS IN METERS</span>
+      </div>
+    </aside>
+
+    <!-- ── Cost comparison drawer ──────────────────────────────── -->
+    <aside id="cost-drawer" class="drawer chrome" hidden aria-label="Cost comparison">
+      <div class="drawer-head">
+        <h2>Cost comparison · A vs B</h2>
+        <button class="drawer-close" data-close="cost-drawer" aria-label="Close">×</button>
+      </div>
+      <div class="drawer-controls">
+        <div id="cost-case" class="seg" role="group" aria-label="Cost case">
+          <button data-case="low">Low</button>
+          <button data-case="base" class="active">Base</button>
+          <button data-case="high">High</button>
+        </div>
+        <div id="cost-currency" class="seg" role="group" aria-label="Currency">
+          <button data-cur="usd" class="active">USD</button>
+          <button data-cur="crc">CRC</button>
+        </div>
+      </div>
+      <div id="cost-body" class="drawer-body">
+        <p class="muted">Loading cost summary…</p>
+      </div>
+      <div class="drawer-foot">
+        <span class="hint" id="cost-disclaimer">Class 5 planning estimate.</span>
+      </div>
+    </aside>
+
+    <!-- ── Help popover ────────────────────────────────────────── -->
+    <div id="help-pop" class="popover chrome" hidden>
+      <h2>Keyboard shortcuts</h2>
+      <ul class="keys">
+        <li><kbd>1</kbd> / <kbd>2</kbd> Option A / Option B</li>
+        <li><kbd>P</kbd> Presets menu</li>
+        <li><kbd>F</kbd> First-person walk <em>(WASD + mouse, Shift run, Esc exit)</em></li>
+        <li><kbd>L</kbd> Lighting: Crisp Daylight ↔ Golden Hour</li>
+        <li><kbd>B</kbd> Blueprints drawer</li>
+        <li><kbd>C</kbd> Costs drawer</li>
+        <li><kbd>H</kbd> Hide / show all UI</li>
+        <li><kbd>Esc</kbd> Close drawer / exit walk mode</li>
+      </ul>
+      <p class="hint">Orbit: drag rotate · right-drag pan · wheel zoom. Preset buttons tween the camera (~1.2 s).</p>
+    </div>
+
+    <!-- ── Exit-walk pill (shown in FP mode; touch has no Esc key) ── -->
+    <button id="fp-exit" class="chrome" hidden>✕ Exit walk</button>
+
+    <div id="toast" class="chrome" hidden></div>
+
+    <!-- Back-link to the showcase website (shown only when the viewer is embedded there) -->
+    <a id="site-home" class="chrome" href="../index.html" title="Back to the showcase website">&#8592; Showcase</a>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

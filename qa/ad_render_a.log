@@ -1,0 +1,11 @@
+00:01.844  blend            | Read blend: "C:\Users\kenic\Documents\realestate\blender\master_opt_A_apartments.blend"
+00:03.828  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+AD_DEVICE OPTIX samples 64
+01:47.375  render           | Saved: 'C:\Users\kenic\Documents\realestate\renders\preview\ad_a_deck.png'
+AD_RENDER_DONE name=ad_a_deck device=OPTIX samples=64 secs=103.6
+03:28.047  render           | Saved: 'C:\Users\kenic\Documents\realestate\renders\preview\ad_a_aerial.png'
+AD_RENDER_DONE name=ad_a_aerial device=OPTIX samples=64 secs=100.7
+AD_RENDER_ALL_DONE site=A
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

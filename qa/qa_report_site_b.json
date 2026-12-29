@@ -1,0 +1,272 @@
+{
+  "report": "QA report — Site B v02 skeleton (opt_B_condo, Costa Rica 40-unit showcase), gate 3",
+  "date": "2026-12-27",
+  "reviewer": "qa_engineer + visual_inspector (combined independent review, slot site_reviewer)",
+  "scope_read_only": "blender/master_opt_B_condo.blend, renders/preview/site_b_*.png, docs/site_b_metrics.json, specs/, docs/ — inspection scripts mutate in-memory scene only; NOTHING saved to master_*.blend, previews or metrics JSONs; all QA artifacts written under qa/ only",
+  "environment": {
+    "blender": "headless CLI only: & 'C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe' --background --python <script> -- <blend>; logs in qa/scripts/",
+    "blender_mcp": "NOT called (port 9876 reserved for orchestrator live GUI session)",
+    "ports_forbidden_untouched": [8080, 8081],
+    "evidence_scripts": ["qa/scripts/site_probe3.py -> probe3.log (PROBE3_DONE)", "qa/scripts/site_measure.py / site_measure2.py -> measure_b.log / measure2.log", "qa/scripts/site_probe4.py -> probe4_b.log", "qa/scripts/structure dump -> structure_b.log", "qa/scripts/palette_check.py -> palette_check.log (exit 0)", "qa/scripts/probe5/6/8/9/10/11 -> probe5.log, probe6.log, probe8.log, probe9.log, probe10.log, probe11.log (P11_DONE)"],
+    "exit_code_caveat": "PowerShell reports EXIT=0 even when Blender crashes; log sentinels/tracebacks treated as source of truth"
+  },
+  "criteria": [
+    {
+      "id": "structure_integrity",
+      "status": "PASS",
+      "evidence": "Structure dump: 0 degenerate faces, 0 negative-volume meshes, 0 missing material slots; OBJ_TOTAL 1713; 04_Buildings collection holds 1468 objects. Unit instancing healthy: 1400 objects / 35 unique meshes (B_U_INSTancing). Hero collection empty — hero is a separate in-flight work package (see hero_embed).",
+      "refs": ["qa/scripts/structure_b.log", "qa/scripts/measure2.log line 45 (B_U_INSTancing objs=1400 unique_meshes=35)", "docs/site_b_metrics.json line 63 (objects_total=1713)"]
+    },
+    {
+      "id": "program_areas",
+      "status": "PASS",
+      "evidence": "Measured: pool basin floor 160.0 m2 = 20x8 (brief: 20x8) with water 154.4 ✓; pool deck ring AM_PDECK_S/N/W/E (M_PAVING, z0.05-0.06) surrounds the basin on all four sides, union ≈204 m2 ✓; 5 loungers AM_LOUNGER0..4 on the south deck strip (0.7x1.0 each, z0.06-0.45) ✓; 2 ranchos (brief allows 2-3) with posts on dry land ✓; dog park AM_DOGGROUND 117.8 ≈ 120 with 5 fence pieces AM_DOGFENCE_0..4 ✓; gym AM_GYM_BODY 70.0 ✓ (~60-70); coworking AM_COWORK_BODY 80.0 ✓ (~70-80). Sport court beside the pool reads in site_b_aerial.png.",
+      "refs": ["qa/scripts/measure2.log lines 52, 57-60", "qa/scripts/probe11.log (P11_DECK n=9: AM_PDECK_S/N/W/E + AM_LOUNGER0-4)", "qa/scripts/probe5.log lines 3-15", "docs/feasibility_brief.md §2 lines 72-74"]
+    },
+    {
+      "id": "massing_height_instancing",
+      "status": "BLOCK",
+      "evidence": "Brief §2 line 56 locks height 6.5-7.2 m (floor-to-floor 3.0-3.2, flat roof + parapet). Measured parapet tops z7.35 (B_OVER65 n=19; top entries PARA_R21_0..3 and PARA_R20_3 all at 7.3499) exceed the locked upper bound by 0.15 m; metrics height_m 7.35 agrees. Two-storey massing otherwise on spec and 40-unit instancing healthy (1400/35). Small but real locked-envelope breach: drop parapets to ≤7.2 or get an orchestrator variance. See SB-03.",
+      "refs": ["qa/scripts/measure2.log line 44 (B_OVER65)", "docs/site_b_metrics.json line 22 (height_m 7.35)", "docs/feasibility_brief.md line 56"]
+    },
+    {
+      "id": "parking_stalls_program",
+      "status": "PASS",
+      "evidence": "Brief §2 lines 57-59 lock 2 dedicated spaces per unit (covered garage 30-36 m2/unit, doors facing 6.0 m private access lanes) + visitor 4 + ADA 2 surface stalls (2.5 x 5.0 m) near the amenity core. Built: 40 garage doors (mesh U_N_GARAGE, 40 object users, carrying M_GARAGE_DOOR; measure_b B_GARAGE_DOORS n=40) ✓; visitor PK_VIS_0..3 (4) + ADA PK_ADA_0/1 (2) — 2.20x4.70 m pads INSET in compliant 2.50x5.00 m striped-bay envelopes (divider lines PK_VISL_*/PK_ADAL_0 run 5.00 m long, y3.00-8.00; bays are spec-sized, pads are insets, NOT undersized) ✓; metrics visitor=4/ada=2 agree. Private lanes 6.0 m wide ✓.",
+      "refs": ["qa/scripts/probe6.log lines 2, 12", "qa/scripts/measure_b.log line 9 + lines 21-33", "qa/scripts/probe4_b.log line 2 (U_N_GARAGE users=40)", "docs/site_b_metrics.json lines 31-33", "docs/feasibility_brief.md lines 57-59"]
+    },
+    {
+      "id": "parking_stripes_placement",
+      "status": "PASS",
+      "evidence": "All stall pads and bay dividers sit at grade: PK_ADA_0 z0.02-0.03, PK_VISL_3 z0.03-0.04 — no floating analogue of Site A's SA-01 stripe defect. Striped-bay envelopes 2.50x5.00 m per spec.",
+      "refs": ["qa/scripts/probe6.log lines 2-12"]
+    },
+    {
+      "id": "roads_sidewalks_walkway",
+      "status": "PASS",
+      "evidence": "All vehicle lanes 6.0 m ✓: RD_00 front street 160x6, RD_02 connector 6x55, RD_03-RD_06 rear lanes 74x6. Spine-garden paths PTH_00/01 1.5 m at y37.75-39.25 ✓ (brief line 71). Spine garden wall-to-wall clear gap 9.6 m (U_N_* walls y43.30-44.55 vs U_M_* y32.45-33.70) is inside the brief's 8-10 m band — the 12.0 m figure was roof-edge-to-roof-edge; the ground band y33.6-43.4 contains exactly the designed spine (PTH_00/01 + 8 SPN_BENCH + 14 SPN_TREE trunks; P10_COUNTS ge_s=40 ge_n=40 gard=24). NO deviation ticket needed. Minor notes: WKW entry-walkway strips dx=1.40 vs the 1.5 m pedestrian width convention (SB-07); 'rear perimeter lane/footpath 6.0 m' not separately identified (unassessable).",
+      "refs": ["qa/scripts/measure_b.log lines 21-33", "qa/scripts/probe10.log line 42 + wall bboxes", "qa/scripts/measure2.log line 48 (B_WKW)", "qa/scripts/probe11.log (P11_WKW)", "docs/feasibility_brief.md lines 62, 71"]
+    },
+    {
+      "id": "green_land_use",
+      "status": "PASS_WITH_MINOR",
+      "evidence": "Grid ray_cast reconciliation (B_GRID n=11200): vegetative = M_GRASS 2994 + M_HEDGE 254 + M_FOLIAGE 188 = 3436 = 30.7%, reconciling the reported 30.2% (metrics green_pct + deviation flag). Known deviation from the ≥35% target with documented mitigation options in the feasibility brief (+0.1 ha / narrower lanes / municipal variance) — figure verified, severity MINOR, not re-litigated. Coverage 34.4% ≤ 35% ✓. Green roofs are gravel ballast (ROOF_G_* z6.46-6.47, M_ROOF_GRAVEL, 4x 890.6 m2) rather than planted — note-only difference vs A's GVR_PLANTER strips (SB-09).",
+      "refs": ["qa/scripts/probe3.log line 54 (B_GRID)", "docs/site_b_metrics.json lines 39, 42-44", "qa/scripts/measure2.log lines 37-39, 61"]
+    },
+    {
+      "id": "amenity_placement",
+      "status": "PASS",
+      "evidence": "Contrast with A's SA-02: B rancho posts stand on dry land — AM_RANCHO0/1_POST0..3 at y11.23-13.77 while water bbox ends y10.9 (measure2 B_POSTS_IN_WATER n=0). Dog park fenced 10x12 (AM_DOGFENCE_0..4, x54-64 y2-14) with gate opening on the east side y7.25-8.75 ✓. Pool deck ring surrounds the basin; loungers on deck; gym/cowork pavilions clear of the pool zone. site_b_aerial.png shows the locked SW quiet-corner layout: pool + 2 ranchos + court at the NW end, fenced dog park, two pavilions — consistent with metrics.",
+      "refs": ["qa/scripts/probe5.log lines 3-15", "qa/scripts/measure2.log line 51 (B_POSTS_IN_WATER n=0)", "qa/scripts/measure2.log line 52 (pool bbox y3.1-10.9 water)", "renders/preview/site_b_aerial.png"]
+    },
+    {
+      "id": "street_tree_geometry",
+      "status": "BLOCK",
+      "evidence": "ALL 21 street-tree canopies float above their trunks (gap 0.18-0.73 m, median 0.42) and ALL 21 trunks are half-buried (trunk objects centered z0, e.g. TREE_TRUNK_00 z-1.19-1.19, TREE_TRUNK_19 z-1.69-1.69): P8_SUMMARY floating=21 buried=21 nopair=0. Visible as detached canopy blobs in site_b_street.png. The identical probe on Site A is clean (floating=0 buried=0) — B-only build defect. Additionally the 3 connector trees (TREE_CANOPY_18/19/20 at x80.5, y24/48/60) stand on bare RD_02 asphalt (road x77-83; probe9 P9_GS bare strip) — the connector has no median/planting strip. See SB-01/SB-02.",
+      "refs": ["qa/scripts/probe8.log lines 3-25 (pairs, P8_SUMMARY, P8_GAPS)", "qa/scripts/probe8_a.log line 42 (A clean contrast)", "qa/scripts/probe9.log (P9_GS)", "renders/preview/site_b_street.png"]
+    },
+    {
+      "id": "palette_consistency",
+      "status": "BLOCK",
+      "evidence": "palette_check.py (sRGB-encodes scene-linear Principled base colors, diffs vs spec sRGB hex; verdicts dE<6 EXACT / <20 CLOSE / ≥20 DRIFT): 7 EXACT, 1 CLOSE (M_HEDGE 9.7), 7 DRIFT — worst M_CONC_DARK dE91.9, M_ASPHALT 79.1, M_CONCRETE 53.1, M_GLASS 50.0, M_WOOD_DARK 35.4, M_METAL_DARK 26.6, M_GRASS 21.5. Drift hits dominant surfaces (roads read near-black in previews). Identical drift exists in Site A (shared material set) — fix once, apply to both masters. 5 materials without spec entry (M_GARAGE_DOOR, M_POOL_BASIN, M_REVEAL, M_ROOF_GRAVEL, M_WHITE_LINE) are functional/neutral, acceptable.",
+      "refs": ["qa/scripts/palette_check.log (full table)", "specs/art_direction_spec.json palette lines 21-45"]
+    },
+    {
+      "id": "lighting_preset",
+      "status": "DEFERRED",
+      "evidence": "SUN_B: elevation 55.0°, energy 3.50, #FFFFFF; world node tree = OUTPUT_WORLD,BACKGROUND only (NO Nishita sky). Spec crisp_daylight locks elev 58°, azimuth 40°, energy 4.0, #FFF3E0 + Nishita (air 1.0/dust 0.5/ozone 1.0) + sky fill. Functional placeholder by phase design; v03_lookdev is the designated place to land the locked rig (paired with A). See SB-10.",
+      "refs": ["qa/scripts/probe3.log line 37 (B_LIGHT)", "specs/art_direction_spec.json lighting lines 239-248", "docs/feasibility_brief.md §3"]
+    },
+    {
+      "id": "hero_embed",
+      "status": "DEFERRED",
+      "evidence": "B_HERO04 [] — no HERO_B nodes in the site file. Brief §0b embed requirement. Hero package is a separate in-flight work package (gate 2), so absence at v02 skeleton stage is pipeline state, not a build defect — but nothing reserves the hero footprint, making the merge non-deterministic. Must land before v03/merge. See SB-11.",
+      "refs": ["qa/scripts/probe3.log line 52 (B_HERO04 [])", "docs/feasibility_brief.md §0b", "docs/review_queue.md gate-2 rows"]
+    },
+    {
+      "id": "shot_list_cameras",
+      "status": "DEFERRED",
+      "evidence": "Preview cameras deviate from comparison_shot_list pairing rules; recorded as gate-4 baseline, not judged now: CAM_B_AERIAL pos(195,-50,80) lens 35 dip 29.2°; CAM_B_STREET pos(80,82,6) lens 30; CAM_B_SPINE pos(40,38.5,2.2) lens 28; CAM_B_AMENITY pos(60,22,5) lens 32. CAM_B_AMENITY is EMBEDDED in the row-2 footprint — site_b_amenity.png renders pitch-black (wasted preview slot; SB-12). Render engine EEVEE 1920x1080 AgX exp 0 — acceptable for previews per shot-list footer.",
+      "refs": ["qa/scripts/probe3.log lines 39-42 (B_CAM)", "renders/preview/site_b_amenity.png (pitch-black)", "specs/comparison_shot_list.md pairing rules"]
+    }
+  ],
+  "fix_tickets": [
+    {
+      "id": "SB-01",
+      "severity": "BLOCKER",
+      "title": "21 street-tree canopies float in mid-air; 21 trunks half-buried",
+      "file": "blender/master_opt_B_condo.blend (TREE_CANOPY_00..20 / TREE_TRUNK_00..20)",
+      "function": null,
+      "lines": "canopy-trunk gap 0.18-0.73 m (med 0.42); trunks centered z0 e.g. TREE_TRUNK_00 z-1.19-1.19, TREE_TRUNK_19 z-1.69-1.69; P8_SUMMARY floating=21 buried=21",
+      "description": "Every street tree in the file is defective: canopy bottom sits 0.18-0.73 m above the trunk top while the trunk object is centered at z0, so ~1.2-1.7 m of each trunk is buried and the crown hovers. Visible in site_b_street.png. Site A's identical probe is clean — this is a B-only build regression, not a shared convention.",
+      "evidence": "qa/scripts/probe8.log lines 3-25; qa/scripts/probe8_a.log line 42; renders/preview/site_b_street.png.",
+      "suggested_fix": "Rebuild the tree as one linked instance pair: trunk base seated at z0 (top ≈2.60), canopy base resting on the trunk top (z≈2.60), no burial, no gap; re-space instances per SB-08 while at it; re-render the street shot to confirm contact.",
+      "estimated_effort": "instance rebuild pass over 21 trees, scriptable in one go"
+    },
+    {
+      "id": "SB-02",
+      "severity": "MAJOR",
+      "title": "3 connector trees stand on bare RD_02 asphalt (no planting strip)",
+      "file": "blender/master_opt_B_condo.blend (TREE_CANOPY_18/19/20 + trunks; RD_02 connector)",
+      "function": null,
+      "lines": "trees at x80.5, y24/48/60; RD_02 asphalt spans x77-83 (probe9 P9_GS bare ground strip)",
+      "description": "The 6 m connector road has no median or planting strip, so its 3 street trees are placed on the driving surface — trunks intersect the road slab (and are half-buried per SB-01). Props-on-road placement defect at pedestrian/vehicle level.",
+      "evidence": "qa/scripts/probe8.log lines 21-23; qa/scripts/probe9.log (P9_GS).",
+      "suggested_fix": "Either add a planted median strip along the connector or relocate the 3 trees off the roadway into the adjacent green band.",
+      "estimated_effort": "3 instance moves + optional median slab"
+    },
+    {
+      "id": "SB-03",
+      "severity": "MAJOR",
+      "title": "Parapet tops z7.35 exceed locked 6.5-7.2 m height envelope",
+      "file": "blender/master_opt_B_condo.blend (PARA_R20_*/PARA_R21_* parapet bands); docs/site_b_metrics.json",
+      "function": null,
+      "lines": "B_OVER65 n=19, top entries all z7.3499 (PARA_R21_0..3, PARA_R20_3...); metrics height_m 7.35",
+      "description": "Brief §2 line 56 locks building height 6.5-7.2 m. As built, 19 parapet elements top out at 7.35 m — 0.15 m above the locked cap. Small but a locked-dimension breach; strict standards require either compliance or a signed variance.",
+      "evidence": "qa/scripts/measure2.log line 44; docs/site_b_metrics.json line 22; docs/feasibility_brief.md line 56.",
+      "suggested_fix": "Drop parapet bands 0.15 m so tops read ≤7.2 (or ≤7.20 exactly), keeping the 6.5 floor of the band; regenerate metrics height_m.",
+      "estimated_effort": "uniform parapet-height edit across 19 objects"
+    },
+    {
+      "id": "SB-04",
+      "severity": "MAJOR",
+      "title": "7 palette materials DRIFT from art-direction spec (shared with Site A)",
+      "file": "blender/master_opt_B_condo.blend materials (shared set with Site A)",
+      "function": null,
+      "lines": "M_CONC_DARK dE91.9, M_ASPHALT 79.1, M_CONCRETE 53.1, M_GLASS 50.0, M_WOOD_DARK 35.4, M_METAL_DARK 26.6, M_GRASS 21.5; CLOSE: M_HEDGE 9.7",
+      "description": "Same root cause as SA-06: spec-locked sRGB targets missed on the most visible surfaces (asphalt reads near-black, concrete grey-green, glazing blue-cyan). Identical drift in both options — fix once in the shared material set, apply to both masters.",
+      "evidence": "qa/scripts/palette_check.log (full table).",
+      "suggested_fix": "Reset Principled Base Color to spec sRGB hex (#6E6A63 asphalt, #C6C0B3 conc_dark, #D8D3C8 concrete, #E8F1EC glass, #4F3A2A wood_dark, #3E3226 metal_dark, #4C7C4A grass, #2E5D3A hedge), re-run palette_check.py until all ≤CLOSE, re-export to both blends.",
+      "estimated_effort": "8 material color edits + palette rerun + re-export both masters"
+    },
+    {
+      "id": "SB-05",
+      "severity": "MAJOR",
+      "title": "Spine-garden SPN trees: cube-canopy style drift + zero instancing (36 objects / 36 unique meshes)",
+      "file": "blender/master_opt_B_condo.blend (SPN_TREE0/1_*, SPN_CAN0/1_*, SPN_BENCH0/1_*)",
+      "function": null,
+      "lines": "measure2 B_SPN n=36 unique=36 (TREE0 7 + CAN0 7 + BENCH0 4 + TREE1 7 + CAN1 7 + BENCH1 4); probe6 SPN trunks 0.18 m boxes polys=6, canopies 2.8 m cubes z2.60-5.40 polys=6; street trees TREE_CANOPY n=21 unique=1 polys=80",
+      "description": "The spine garden's 36 objects carry 36 UNIQUE meshes — no linked data at all, violating the brief §3 instancing rule (lines 83-84) — and the cube canopies read visually wrong next to the rounded 80-poly street-tree crowns (cube-vs-sphere mismatch visible in site_b_aerial.png and site_b_spine.png). Style drift within one site.",
+      "evidence": "qa/scripts/measure2.log line 46; qa/scripts/measure_b.log line 74; qa/scripts/probe6.log lines 21-27, 47; renders/preview/site_b_spine.png, site_b_aerial.png; docs/feasibility_brief.md lines 83-84.",
+      "suggested_fix": "Rebuild SPN trees as 2 linked meshes (trunk + crown) instanced 14x with the crown restyled to the street-tree silhouette/greens; bench as one linked mesh instanced 8x. Brings unique-mesh count from 36 to 3.",
+      "estimated_effort": "instance rebuild pass, scriptable"
+    },
+    {
+      "id": "SB-06",
+      "severity": "MINOR",
+      "title": "Driveway aprons 0.80 m deep vs brief 0.6 m",
+      "file": "blender/master_opt_B_condo.blend (40 driveway apron slabs)",
+      "function": null,
+      "lines": "all 40 aprons dy=0.80 (measure_b lines 34-73) vs brief line 71 'driveways apron 0.6 m'",
+      "description": "Every unit apron is 0.2 m deeper than the locked 0.6 m dimension. Cosmetic/width-budget item, not a safety issue.",
+      "evidence": "qa/scripts/measure_b.log lines 34-73; docs/feasibility_brief.md line 71.",
+      "suggested_fix": "Trim apron depth to 0.6 m or document the variance in the brief revision.",
+      "estimated_effort": "uniform slab edit across 40 objects"
+    },
+    {
+      "id": "SB-07",
+      "severity": "MINOR",
+      "title": "WKW entry-walkway strips 1.40 m wide vs 1.5 m pedestrian convention",
+      "file": "blender/master_opt_B_condo.blend (WKW_R*_** strips)",
+      "function": null,
+      "lines": "B_WKW n=40, ex=WKW_R10_00 dx=1.40 dy=2.20 (measure2 line 48); probe11 WKW_R10_00 x6.40-7.80, M_PAVING",
+      "description": "The 40 unit-entry walkway strips are 1.40 m wide while the brief's pedestrian widths (sidewalks, spine paths) are 1.5 m. Sub-convention width for entry walks.",
+      "evidence": "qa/scripts/measure2.log line 48; qa/scripts/probe11.log (P11_WKW).",
+      "suggested_fix": "Widen WKW strips to 1.5 m to match the pedestrian width convention.",
+      "estimated_effort": "uniform slab width edit across 40 objects"
+    },
+    {
+      "id": "SB-08",
+      "severity": "MINOR",
+      "title": "Street trees at 12.0 m median spacing vs spec 8-10 m centers",
+      "file": "blender/master_opt_B_condo.blend (TREE_CANOPY_* / TREE_TRUNK_* rows)",
+      "function": null,
+      "lines": "B_TREES nn min=9.6 med=12.0 max=18.0 (probe3 line 50) vs brief line 79 'street trees on 8-10 m centers'",
+      "description": "Median nearest-neighbor spacing is 12.0 m — sparser than the locked 8-10 m streetscape band (Site A's defect was the opposite: 6.0 m too dense). Spacing budget/asset-count question, not safety.",
+      "evidence": "qa/scripts/probe3.log line 50; docs/feasibility_brief.md line 79.",
+      "suggested_fix": "Re-space trees to 8-10 m centers (linked instances per SB-01 rebuild) or document the sparser planting as an intentional streetscape decision.",
+      "estimated_effort": "instance re-spacing pass, bundled with SB-01"
+    },
+    {
+      "id": "SB-09",
+      "severity": "NIT",
+      "title": "Green roofs are gravel ballast, not planted (vs A's GVR_PLANTER strips)",
+      "file": "blender/master_opt_B_condo.blend (ROOF_G_R11/R21)",
+      "function": null,
+      "lines": "ROOF_G_* z6.46-6.47, M_ROOF_GRAVEL, 4x 890.6 m2 (measure2 lines 37-39, 61)",
+      "description": "Site B's roof gardens read as gravel in renders; Site A's deck carries planted GVR_PLANTER strips. Brief §2 does not lock planted green roofs for B, so note-only — but the two options will read differently in paired gate-4 renders.",
+      "evidence": "qa/scripts/measure2.log lines 37-39, 61.",
+      "suggested_fix": "Optional at look-dev: add sedum/planted strips on ROOF_G_* for A↔B visual parity, or document the gravel-ballast choice.",
+      "estimated_effort": "note-only unless parity desired at v03"
+    },
+    {
+      "id": "SB-10",
+      "severity": "MAJOR",
+      "title": "Sun/world rig not yet the locked crisp_daylight preset (v03 look-dev)",
+      "file": "blender/master_opt_B_condo.blend (SUN_B, world)",
+      "function": null,
+      "lines": "SUN_B elev 55.0 / E3.50 / #FFFFFF; world = BACKGROUND+OUTPUT only",
+      "description": "crisp_daylight locks elev 58 / az 40 / E4.0 / #FFF3E0 + Nishita sky + sky fill. Current rig is a functional placeholder (same as A). Deferred by phase design (v03_lookdev), tracked so it does not slip; must land as a paired A/B lock.",
+      "evidence": "qa/scripts/probe3.log line 37; specs/art_direction_spec.json lines 239-248.",
+      "suggested_fix": "At v03: replace world with Nishita (sun disc off, alt 58, air 1.0, dust 0.5, ozone 1.0), set SUN_B elev 58 / az 40 / E4.0 / #FFF3E0, add sky fill per spec; same pass as Site A.",
+      "estimated_effort": "world+sun rig swap, both scenes together"
+    },
+    {
+      "id": "SB-11",
+      "severity": "MAJOR",
+      "title": "HERO_B node absent — merge dependency, footprint not reserved",
+      "file": "blender/master_opt_B_condo.blend (no HERO* nodes; 04/05 collections)",
+      "function": null,
+      "lines": "B_HERO04 = []",
+      "description": "Brief §0b embed requirement. Hero package is a separate in-flight work package (gate 2), so pipeline state — but no named placeholder reserves the hero location in the row massing, so the merge would be ad-hoc. Mirror of SA-11 for Site B.",
+      "evidence": "qa/scripts/probe3.log line 52; docs/review_queue.md gate-2 rows.",
+      "suggested_fix": "Add HERO_B collection/empty at the intended unit location now; wire hero interior + dollhouse tokens at merge.",
+      "estimated_effort": "placeholder node now; full embed at merge"
+    },
+    {
+      "id": "SB-12",
+      "severity": "MINOR",
+      "title": "CAM_B_AMENITY embedded in row-2 footprint — amenity preview renders pitch-black",
+      "file": "blender/master_opt_B_condo.blend (CAM_B_AMENITY)",
+      "function": null,
+      "lines": "CAM_B_AMENITY pos(60,22,5) lens 32 (probe3 line 42); renders/preview/site_b_amenity.png pitch-black",
+      "description": "The amenity camera sits inside the row-2 building footprint, so the amenity preview slot is a black frame — one of four preview renders wasted. Cameras are deferred to gate 4, but a preview camera that renders black is an immediate fix, not a look-dev item.",
+      "evidence": "qa/scripts/probe3.log lines 39-42; renders/preview/site_b_amenity.png (direct visual inspection: black frame).",
+      "suggested_fix": "Relocate CAM_B_AMENITY to view the SW pool/rancho/dog-park zone (e.g. above the amenity core at eye or drone height) and re-render the preview.",
+      "estimated_effort": "one camera transform + re-render"
+    }
+  ],
+  "counts": {
+    "PASS": 6,
+    "PASS_WITH_MINOR": 1,
+    "BLOCK": 3,
+    "DEFERRED": 3,
+    "total_criteria": 13,
+    "fix_tickets": { "blocker": 1, "major": 4, "minor": 4, "nit": 1, "deferred_major": 2 }
+  },
+  "unassessable": [
+    {
+      "criterion": "turning radius ≥6.0 m",
+      "reason": "Metrics note states fillets are not modeled in v02 (design intent only); no kerb geometry exists to measure. Same limitation as Site A."
+    },
+    {
+      "criterion": "roads_sidewalks_walkway — rear perimeter lane/footpath 6.0 m (brief line 62)",
+      "reason": "No separate object identified for the rear perimeter lane/footpath; it may be folded into RD_03-RD_06 slabs or the PTH strips. Not resolvable without a further material/geometry probe of the road assemblies."
+    },
+    {
+      "criterion": "parking_stalls_program — total garage footprint 1,200-1,440 m2 and per-unit door clear width",
+      "reason": "Doors verified present (40 object users of mesh U_N_GARAGE) but per-unit garage volumes and door opening widths were not probed in v02; name search returns 0 objects because the doors live on mesh data, not object names."
+    }
+  ],
+  "tool_failures_log": [
+    "site_probe3.py first run on B: AttributeError 'Camera' object has no attribute 'polygons' — fixed by guarding ob.type=='MESH' before mesh scans; rerun clean (probe3.log, PROBE3_DONE).",
+    "site_measure.py on B: IndexError on 'U_S_DOOR' name prefix — script made defensive; rerun clean (measure_b.log).",
+    "PowerShell reports EXIT=0 even when Blender crashes mid-script; all runs judged by log sentinels (PROBE3_DONE/P11_DONE) and absence of Traceback, never by exit code.",
+    "Benign DeprecationWarnings ('Material.use_nodes', 'World.use_nodes') in probe3 log — expected on Blender 5.3, no data impact.",
+    "Read tool rejects probe3.log/measure2.log as binary; citations anchored via PowerShell line-numbered Get-Content (UTF-8) instead.",
+    "probe11.py P11_GARAGE name search n=0 — name-prefix artifact (garage doors live on mesh U_N_GARAGE with 40 object users); resolved via measure_b line 9 + probe4_b line 2. Logged as artifact, not a defect.",
+    "measure2.log B_RANCHO nposts=0, probe3 B_FENCE []/B_DOORS n=0/B_APRON n=0/B_CONN [], measure_b B_UNITS n=0 — all name-prefix false negatives; each amenity re-verified geometrically (probe5 dog fence + rancho posts on dry land, probe4_b garage users, measure_b aprons) before verdicts."
+  ],
+  "overall_verdict": "BLOCK",
+  "verdict_reasoning": "The v02 B skeleton is program-faithful and structurally clean: 0 degenerate/negative/missing faces over 1713 objects; healthy unit instancing (1400 objects / 35 meshes); the locked parking program matches exactly (40 garage doors, visitor 4 + ADA 2 in compliant 2.5x5.0 bays); all vehicle lanes 6.0 m; spine garden 9.6 m clear inside the 8-10 m band; amenity placement clean where A failed (rancho posts dry, dog park fenced with gate, pool 20x8 + deck ring + 5 loungers + 2 ranchos + gym 70 + cowork 80 all on target); green 30.7% grid reconciles the flagged 30.2% deviation (documented mitigations, severity MINOR, not re-litigated); coverage 34.4% ≤35%. It fails gate 3 on: (1) all 21 street-tree canopies floating with half-buried trunks — a B-only regression, visible in site_b_street.png; (2) the locked 6.5-7.2 m height envelope exceeded by 0.15 m at the parapets; (3) the shared 7-material palette drift on dominant surfaces; (4) spine-garden cube-canopy style drift with zero instancing (36 unique meshes). Deferred items (crisp_daylight rig at v03, HERO_B embed at merge, shot-list cameras + the embedded amenity camera at gate 4) are tracked so they cannot slip. Site B returns to review after SB-01..SB-05 land."
+}
