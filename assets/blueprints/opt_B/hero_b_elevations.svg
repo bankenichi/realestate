@@ -1,0 +1,673 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3336" height="1648" font-family="Helvetica,Arial,sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="96.0" y="38" font-size="13" text-anchor="start" fill="#111">HERO B - OPENING SHEET: plan tags + schedule + frontal elevations per wall run - dims 2 dp, heights absolute z (m)</text>
+<text x="96.0" y="82.0" font-size="10" text-anchor="start" fill="#111">SCHEDULE (absolute z; GF FFL 0.00 head 2.70 / UF FFL 3.00 head 5.70)</text>
+<text x="96.0" y="100.0" font-size="10" text-anchor="start" fill="#333">ID</text>
+<text x="613.0" y="100.0" font-size="10" text-anchor="start" fill="#333">wall run</text>
+<text x="1130.0" y="100.0" font-size="10" text-anchor="start" fill="#333">kind</text>
+<text x="1647.0" y="100.0" font-size="10" text-anchor="start" fill="#333">opening (m along wall)</text>
+<text x="2164.0" y="100.0" font-size="10" text-anchor="start" fill="#333">width</text>
+<text x="2681.0" y="100.0" font-size="10" text-anchor="start" fill="#333">sill z</text>
+<text x="3198.0" y="100.0" font-size="10" text-anchor="start" fill="#333">head z</text>
+<text x="96.0" y="116.0" font-size="10" text-anchor="start" fill="#333">D1</text>
+<text x="613.0" y="116.0" font-size="10" text-anchor="start" fill="#333">N1</text>
+<text x="1130.0" y="116.0" font-size="10" text-anchor="start" fill="#333">sec</text>
+<text x="1647.0" y="116.0" font-size="10" text-anchor="start" fill="#333">0.85-6.60</text>
+<text x="2164.0" y="116.0" font-size="10" text-anchor="start" fill="#333">5.75</text>
+<text x="2681.0" y="116.0" font-size="10" text-anchor="start" fill="#333">0.00</text>
+<text x="3198.0" y="116.0" font-size="10" text-anchor="start" fill="#333">2.30</text>
+<text x="96.0" y="132.0" font-size="10" text-anchor="start" fill="#333">D2</text>
+<text x="613.0" y="132.0" font-size="10" text-anchor="start" fill="#333">E1</text>
+<text x="1130.0" y="132.0" font-size="10" text-anchor="start" fill="#333">entry</text>
+<text x="1647.0" y="132.0" font-size="10" text-anchor="start" fill="#333">11.40-12.30</text>
+<text x="2164.0" y="132.0" font-size="10" text-anchor="start" fill="#333">0.90</text>
+<text x="2681.0" y="132.0" font-size="10" text-anchor="start" fill="#333">0.00</text>
+<text x="3198.0" y="132.0" font-size="10" text-anchor="start" fill="#333">2.10</text>
+<text x="96.0" y="148.0" font-size="10" text-anchor="start" fill="#333">D3</text>
+<text x="613.0" y="148.0" font-size="10" text-anchor="start" fill="#333">Y930</text>
+<text x="1130.0" y="148.0" font-size="10" text-anchor="start" fill="#333">int</text>
+<text x="1647.0" y="148.0" font-size="10" text-anchor="start" fill="#333">4.50-5.40</text>
+<text x="2164.0" y="148.0" font-size="10" text-anchor="start" fill="#333">0.90</text>
+<text x="2681.0" y="148.0" font-size="10" text-anchor="start" fill="#333">0.00</text>
+<text x="3198.0" y="148.0" font-size="10" text-anchor="start" fill="#333">2.10</text>
+<text x="96.0" y="164.0" font-size="10" text-anchor="start" fill="#333">D4</text>
+<text x="613.0" y="164.0" font-size="10" text-anchor="start" fill="#333">X550</text>
+<text x="1130.0" y="164.0" font-size="10" text-anchor="start" fill="#333">int</text>
+<text x="1647.0" y="164.0" font-size="10" text-anchor="start" fill="#333">9.50-10.30</text>
+<text x="2164.0" y="164.0" font-size="10" text-anchor="start" fill="#333">0.80</text>
+<text x="2681.0" y="164.0" font-size="10" text-anchor="start" fill="#333">0.00</text>
+<text x="3198.0" y="164.0" font-size="10" text-anchor="start" fill="#333">2.10</text>
+<text x="96.0" y="180.0" font-size="10" text-anchor="start" fill="#333">D5</text>
+<text x="613.0" y="180.0" font-size="10" text-anchor="start" fill="#333">X550</text>
+<text x="1130.0" y="180.0" font-size="10" text-anchor="start" fill="#333">int</text>
+<text x="1647.0" y="180.0" font-size="10" text-anchor="start" fill="#333">11.30-12.10</text>
+<text x="2164.0" y="180.0" font-size="10" text-anchor="start" fill="#333">0.80</text>
+<text x="2681.0" y="180.0" font-size="10" text-anchor="start" fill="#333">0.00</text>
+<text x="3198.0" y="180.0" font-size="10" text-anchor="start" fill="#333">2.10</text>
+<text x="96.0" y="196.0" font-size="10" text-anchor="start" fill="#333">D6</text>
+<text x="613.0" y="196.0" font-size="10" text-anchor="start" fill="#333">X550</text>
+<text x="1130.0" y="196.0" font-size="10" text-anchor="start" fill="#333">int</text>
+<text x="1647.0" y="196.0" font-size="10" text-anchor="start" fill="#333">12.90-13.70</text>
+<text x="2164.0" y="196.0" font-size="10" text-anchor="start" fill="#333">0.80</text>
+<text x="2681.0" y="196.0" font-size="10" text-anchor="start" fill="#333">0.00</text>
+<text x="3198.0" y="196.0" font-size="10" text-anchor="start" fill="#333">2.10</text>
+<text x="96.0" y="212.0" font-size="10" text-anchor="start" fill="#333">D7</text>
+<text x="613.0" y="212.0" font-size="10" text-anchor="start" fill="#333">S1</text>
+<text x="1130.0" y="212.0" font-size="10" text-anchor="start" fill="#333">ext</text>
+<text x="1647.0" y="212.0" font-size="10" text-anchor="start" fill="#333">5.90-6.80</text>
+<text x="2164.0" y="212.0" font-size="10" text-anchor="start" fill="#333">0.90</text>
+<text x="2681.0" y="212.0" font-size="10" text-anchor="start" fill="#333">0.00</text>
+<text x="3198.0" y="212.0" font-size="10" text-anchor="start" fill="#333">2.10</text>
+<text x="96.0" y="228.0" font-size="10" text-anchor="start" fill="#333">D8</text>
+<text x="613.0" y="228.0" font-size="10" text-anchor="start" fill="#333">Y990</text>
+<text x="1130.0" y="228.0" font-size="10" text-anchor="start" fill="#333">int</text>
+<text x="1647.0" y="228.0" font-size="10" text-anchor="start" fill="#333">5.40-6.20</text>
+<text x="2164.0" y="228.0" font-size="10" text-anchor="start" fill="#333">0.80</text>
+<text x="2681.0" y="228.0" font-size="10" text-anchor="start" fill="#333">3.00</text>
+<text x="3198.0" y="228.0" font-size="10" text-anchor="start" fill="#333">5.10</text>
+<text x="96.0" y="244.0" font-size="10" text-anchor="start" fill="#333">D9</text>
+<text x="613.0" y="244.0" font-size="10" text-anchor="start" fill="#333">X370E</text>
+<text x="1130.0" y="244.0" font-size="10" text-anchor="start" fill="#333">slide</text>
+<text x="1647.0" y="244.0" font-size="10" text-anchor="start" fill="#333">10.30-11.10</text>
+<text x="2164.0" y="244.0" font-size="10" text-anchor="start" fill="#333">0.80</text>
+<text x="2681.0" y="244.0" font-size="10" text-anchor="start" fill="#333">3.00</text>
+<text x="3198.0" y="244.0" font-size="10" text-anchor="start" fill="#333">5.10</text>
+<text x="96.0" y="260.0" font-size="10" text-anchor="start" fill="#333">D10</text>
+<text x="613.0" y="260.0" font-size="10" text-anchor="start" fill="#333">Y1190</text>
+<text x="1130.0" y="260.0" font-size="10" text-anchor="start" fill="#333">int</text>
+<text x="1647.0" y="260.0" font-size="10" text-anchor="start" fill="#333">1.60-2.40</text>
+<text x="2164.0" y="260.0" font-size="10" text-anchor="start" fill="#333">0.80</text>
+<text x="2681.0" y="260.0" font-size="10" text-anchor="start" fill="#333">3.00</text>
+<text x="3198.0" y="260.0" font-size="10" text-anchor="start" fill="#333">5.10</text>
+<text x="96.0" y="276.0" font-size="10" text-anchor="start" fill="#333">D11</text>
+<text x="613.0" y="276.0" font-size="10" text-anchor="start" fill="#333">X370E</text>
+<text x="1130.0" y="276.0" font-size="10" text-anchor="start" fill="#333">int</text>
+<text x="1647.0" y="276.0" font-size="10" text-anchor="start" fill="#333">12.70-13.50</text>
+<text x="2164.0" y="276.0" font-size="10" text-anchor="start" fill="#333">0.80</text>
+<text x="2681.0" y="276.0" font-size="10" text-anchor="start" fill="#333">3.00</text>
+<text x="3198.0" y="276.0" font-size="10" text-anchor="start" fill="#333">5.10</text>
+<text x="96.0" y="292.0" font-size="10" text-anchor="start" fill="#333">D12</text>
+<text x="613.0" y="292.0" font-size="10" text-anchor="start" fill="#333">X490</text>
+<text x="1130.0" y="292.0" font-size="10" text-anchor="start" fill="#333">int</text>
+<text x="1647.0" y="292.0" font-size="10" text-anchor="start" fill="#333">5.90-6.70</text>
+<text x="2164.0" y="292.0" font-size="10" text-anchor="start" fill="#333">0.80</text>
+<text x="2681.0" y="292.0" font-size="10" text-anchor="start" fill="#333">3.00</text>
+<text x="3198.0" y="292.0" font-size="10" text-anchor="start" fill="#333">5.10</text>
+<text x="96.0" y="308.0" font-size="10" text-anchor="start" fill="#333">D13</text>
+<text x="613.0" y="308.0" font-size="10" text-anchor="start" fill="#333">X490</text>
+<text x="1130.0" y="308.0" font-size="10" text-anchor="start" fill="#333">int</text>
+<text x="1647.0" y="308.0" font-size="10" text-anchor="start" fill="#333">3.00-3.80</text>
+<text x="2164.0" y="308.0" font-size="10" text-anchor="start" fill="#333">0.80</text>
+<text x="2681.0" y="308.0" font-size="10" text-anchor="start" fill="#333">3.00</text>
+<text x="3198.0" y="308.0" font-size="10" text-anchor="start" fill="#333">5.10</text>
+<text x="96.0" y="324.0" font-size="10" text-anchor="start" fill="#333">D14</text>
+<text x="613.0" y="324.0" font-size="10" text-anchor="start" fill="#333">Y480E</text>
+<text x="1130.0" y="324.0" font-size="10" text-anchor="start" fill="#333">slide</text>
+<text x="1647.0" y="324.0" font-size="10" text-anchor="start" fill="#333">5.60-6.40</text>
+<text x="2164.0" y="324.0" font-size="10" text-anchor="start" fill="#333">0.80</text>
+<text x="2681.0" y="324.0" font-size="10" text-anchor="start" fill="#333">3.00</text>
+<text x="3198.0" y="324.0" font-size="10" text-anchor="start" fill="#333">5.10</text>
+<text x="96.0" y="340.0" font-size="10" text-anchor="start" fill="#333">D15</text>
+<text x="613.0" y="340.0" font-size="10" text-anchor="start" fill="#333">X490</text>
+<text x="1130.0" y="340.0" font-size="10" text-anchor="start" fill="#333">int</text>
+<text x="1647.0" y="340.0" font-size="10" text-anchor="start" fill="#333">0.60-1.40</text>
+<text x="2164.0" y="340.0" font-size="10" text-anchor="start" fill="#333">0.80</text>
+<text x="2681.0" y="340.0" font-size="10" text-anchor="start" fill="#333">3.00</text>
+<text x="3198.0" y="340.0" font-size="10" text-anchor="start" fill="#333">5.10</text>
+<text x="96.0" y="356.0" font-size="10" text-anchor="start" fill="#333">D16</text>
+<text x="613.0" y="356.0" font-size="10" text-anchor="start" fill="#333">X370</text>
+<text x="1130.0" y="356.0" font-size="10" text-anchor="start" fill="#333">int</text>
+<text x="1647.0" y="356.0" font-size="10" text-anchor="start" fill="#333">3.60-4.40</text>
+<text x="2164.0" y="356.0" font-size="10" text-anchor="start" fill="#333">0.80</text>
+<text x="2681.0" y="356.0" font-size="10" text-anchor="start" fill="#333">3.00</text>
+<text x="3198.0" y="356.0" font-size="10" text-anchor="start" fill="#333">5.10</text>
+<text x="96.0" y="372.0" font-size="10" text-anchor="start" fill="#333">D17</text>
+<text x="613.0" y="372.0" font-size="10" text-anchor="start" fill="#333">Y480W</text>
+<text x="1130.0" y="372.0" font-size="10" text-anchor="start" fill="#333">slide</text>
+<text x="1647.0" y="372.0" font-size="10" text-anchor="start" fill="#333">1.80-2.60</text>
+<text x="2164.0" y="372.0" font-size="10" text-anchor="start" fill="#333">0.80</text>
+<text x="2681.0" y="372.0" font-size="10" text-anchor="start" fill="#333">3.00</text>
+<text x="3198.0" y="372.0" font-size="10" text-anchor="start" fill="#333">5.10</text>
+<text x="96.0" y="388.0" font-size="10" text-anchor="start" fill="#333">D18</text>
+<text x="613.0" y="388.0" font-size="10" text-anchor="start" fill="#333">Y830W</text>
+<text x="1130.0" y="388.0" font-size="10" text-anchor="start" fill="#333">int</text>
+<text x="1647.0" y="388.0" font-size="10" text-anchor="start" fill="#333">1.80-2.60</text>
+<text x="2164.0" y="388.0" font-size="10" text-anchor="start" fill="#333">0.80</text>
+<text x="2681.0" y="388.0" font-size="10" text-anchor="start" fill="#333">3.00</text>
+<text x="3198.0" y="388.0" font-size="10" text-anchor="start" fill="#333">5.10</text>
+<text x="96.0" y="404.0" font-size="10" text-anchor="start" fill="#333">W1</text>
+<text x="613.0" y="404.0" font-size="10" text-anchor="start" fill="#333">E1</text>
+<text x="1130.0" y="404.0" font-size="10" text-anchor="start" fill="#333">fixed</text>
+<text x="1647.0" y="404.0" font-size="10" text-anchor="start" fill="#333">9.50-10.10</text>
+<text x="2164.0" y="404.0" font-size="10" text-anchor="start" fill="#333">0.60</text>
+<text x="2681.0" y="404.0" font-size="10" text-anchor="start" fill="#333">1.50</text>
+<text x="3198.0" y="404.0" font-size="10" text-anchor="start" fill="#333">2.10</text>
+<text x="96.0" y="420.0" font-size="10" text-anchor="start" fill="#333">W2</text>
+<text x="613.0" y="420.0" font-size="10" text-anchor="start" fill="#333">S1</text>
+<text x="1130.0" y="420.0" font-size="10" text-anchor="start" fill="#333">fixed</text>
+<text x="1647.0" y="420.0" font-size="10" text-anchor="start" fill="#333">0.30-0.90</text>
+<text x="2164.0" y="420.0" font-size="10" text-anchor="start" fill="#333">0.60</text>
+<text x="2681.0" y="420.0" font-size="10" text-anchor="start" fill="#333">0.90</text>
+<text x="3198.0" y="420.0" font-size="10" text-anchor="start" fill="#333">2.40</text>
+<text x="96.0" y="436.0" font-size="10" text-anchor="start" fill="#333">W3</text>
+<text x="613.0" y="436.0" font-size="10" text-anchor="start" fill="#333">S1</text>
+<text x="1130.0" y="436.0" font-size="10" text-anchor="start" fill="#333">slider</text>
+<text x="1647.0" y="436.0" font-size="10" text-anchor="start" fill="#333">2.00-3.80</text>
+<text x="2164.0" y="436.0" font-size="10" text-anchor="start" fill="#333">1.80</text>
+<text x="2681.0" y="436.0" font-size="10" text-anchor="start" fill="#333">0.00</text>
+<text x="3198.0" y="436.0" font-size="10" text-anchor="start" fill="#333">2.40</text>
+<text x="96.0" y="452.0" font-size="10" text-anchor="start" fill="#333">W4</text>
+<text x="613.0" y="452.0" font-size="10" text-anchor="start" fill="#333">E2</text>
+<text x="1130.0" y="452.0" font-size="10" text-anchor="start" fill="#333">fixed</text>
+<text x="1647.0" y="452.0" font-size="10" text-anchor="start" fill="#333">10.90-12.50</text>
+<text x="2164.0" y="452.0" font-size="10" text-anchor="start" fill="#333">1.60</text>
+<text x="2681.0" y="452.0" font-size="10" text-anchor="start" fill="#333">3.90</text>
+<text x="3198.0" y="452.0" font-size="10" text-anchor="start" fill="#333">5.40</text>
+<text x="96.0" y="468.0" font-size="10" text-anchor="start" fill="#333">W5</text>
+<text x="613.0" y="468.0" font-size="10" text-anchor="start" fill="#333">S2</text>
+<text x="1130.0" y="468.0" font-size="10" text-anchor="start" fill="#333">fixed</text>
+<text x="1647.0" y="468.0" font-size="10" text-anchor="start" fill="#333">4.40-6.40</text>
+<text x="2164.0" y="468.0" font-size="10" text-anchor="start" fill="#333">2.00</text>
+<text x="2681.0" y="468.0" font-size="10" text-anchor="start" fill="#333">3.90</text>
+<text x="3198.0" y="468.0" font-size="10" text-anchor="start" fill="#333">5.40</text>
+<text x="96.0" y="484.0" font-size="10" text-anchor="start" fill="#333">W6</text>
+<text x="613.0" y="484.0" font-size="10" text-anchor="start" fill="#333">S2</text>
+<text x="1130.0" y="484.0" font-size="10" text-anchor="start" fill="#333">fixed</text>
+<text x="1647.0" y="484.0" font-size="10" text-anchor="start" fill="#333">1.60-2.80</text>
+<text x="2164.0" y="484.0" font-size="10" text-anchor="start" fill="#333">1.20</text>
+<text x="2681.0" y="484.0" font-size="10" text-anchor="start" fill="#333">4.60</text>
+<text x="3198.0" y="484.0" font-size="10" text-anchor="start" fill="#333">5.40</text>
+<text x="96.0" y="500.0" font-size="10" text-anchor="start" fill="#333">W7</text>
+<text x="613.0" y="500.0" font-size="10" text-anchor="start" fill="#333">E2</text>
+<text x="1130.0" y="500.0" font-size="10" text-anchor="start" fill="#333">fixed</text>
+<text x="1647.0" y="500.0" font-size="10" text-anchor="start" fill="#333">5.40-7.00</text>
+<text x="2164.0" y="500.0" font-size="10" text-anchor="start" fill="#333">1.60</text>
+<text x="2681.0" y="500.0" font-size="10" text-anchor="start" fill="#333">3.90</text>
+<text x="3198.0" y="500.0" font-size="10" text-anchor="start" fill="#333">5.40</text>
+<text x="96.0" y="516.0" font-size="10" text-anchor="start" fill="#333">W8</text>
+<text x="613.0" y="516.0" font-size="10" text-anchor="start" fill="#333">N2</text>
+<text x="1130.0" y="516.0" font-size="10" text-anchor="start" fill="#333">fixed</text>
+<text x="1647.0" y="516.0" font-size="10" text-anchor="start" fill="#333">1.20-2.80</text>
+<text x="2164.0" y="516.0" font-size="10" text-anchor="start" fill="#333">1.60</text>
+<text x="2681.0" y="516.0" font-size="10" text-anchor="start" fill="#333">3.90</text>
+<text x="3198.0" y="516.0" font-size="10" text-anchor="start" fill="#333">5.40</text>
+<text x="96.0" y="532.0" font-size="10" text-anchor="start" fill="#333">W9</text>
+<text x="613.0" y="532.0" font-size="10" text-anchor="start" fill="#333">N2</text>
+<text x="1130.0" y="532.0" font-size="10" text-anchor="start" fill="#333">fixed</text>
+<text x="1647.0" y="532.0" font-size="10" text-anchor="start" fill="#333">5.20-6.80</text>
+<text x="2164.0" y="532.0" font-size="10" text-anchor="start" fill="#333">1.60</text>
+<text x="2681.0" y="532.0" font-size="10" text-anchor="start" fill="#333">4.60</text>
+<text x="3198.0" y="532.0" font-size="10" text-anchor="start" fill="#333">5.40</text>
+<text x="323.3" y="614.0" font-size="9" text-anchor="start" fill="#111">N1  [GF]  N street face - view from street (+Y)</text>
+<rect x="323.3" y="648.0" width="345.4" height="118.80000000000001" fill="none" stroke="#3a3a3a" stroke-width="2"/>
+<line x1="303.3" y1="766.8" x2="688.7" y2="766.8" stroke="#666" stroke-width="0.6" stroke-dasharray="3 2"/>
+<line x1="293.3" y1="766.8" x2="293.3" y2="648.0" stroke="#444" stroke-width="0.6"/>
+<line x1="319.3" y1="766.8" x2="293.3" y2="766.8" stroke="#444" stroke-width="0.6"/>
+<line x1="319.3" y1="665.6" x2="293.3" y2="665.6" stroke="#444" stroke-width="0.6"/>
+<line x1="319.3" y1="648.0" x2="293.3" y2="648.0" stroke="#444" stroke-width="0.6"/>
+<text x="289.3" y="718.7" font-size="7" text-anchor="end" fill="#333">2.30</text>
+<text x="289.3" y="659.3" font-size="7" text-anchor="end" fill="#333">0.40</text>
+<rect x="360.7" y="665.6" width="253.00000000000006" height="101.19999999999993" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<circle cx="487.20000000000005" cy="716.2" r="7.5" fill="#ffffff" stroke="#c62828" stroke-width="1"/>
+<text x="487.20000000000005" y="718.7" font-size="7.5" text-anchor="middle" fill="#c62828">D1</text>
+<text x="487.20000000000005" y="759.8" font-size="8.5" text-anchor="middle" fill="#0a6e6e">0.00-2.30</text>
+<line x1="323.3" y1="790.8" x2="323.3" y2="798.8" stroke="#444" stroke-width="0.5"/>
+<line x1="360.7" y1="790.8" x2="360.7" y2="798.8" stroke="#444" stroke-width="0.5"/>
+<line x1="613.7" y1="790.8" x2="613.7" y2="798.8" stroke="#444" stroke-width="0.5"/>
+<line x1="668.7" y1="790.8" x2="668.7" y2="798.8" stroke="#444" stroke-width="0.5"/>
+<text x="342.0" y="806.8" font-size="7" text-anchor="middle" fill="#333">0.85</text>
+<text x="487.20000000000005" y="806.8" font-size="7" text-anchor="middle" fill="#333">5.75</text>
+<text x="641.2" y="806.8" font-size="7" text-anchor="middle" fill="#333">1.25</text>
+<line x1="323.3" y1="794.8" x2="668.7" y2="794.8" stroke="#444" stroke-width="0.6"/>
+<text x="1123.3" y="614.0" font-size="9" text-anchor="start" fill="#111">S1  [GF]  S yard face - view from yard (-Y)</text>
+<rect x="1123.3" y="648.0" width="345.4" height="118.80000000000001" fill="none" stroke="#3a3a3a" stroke-width="2"/>
+<line x1="1103.3" y1="766.8" x2="1488.6999999999998" y2="766.8" stroke="#666" stroke-width="0.6" stroke-dasharray="3 2"/>
+<line x1="1093.3" y1="766.8" x2="1093.3" y2="648.0" stroke="#444" stroke-width="0.6"/>
+<line x1="1119.3" y1="766.8" x2="1093.3" y2="766.8" stroke="#444" stroke-width="0.6"/>
+<line x1="1119.3" y1="727.2" x2="1093.3" y2="727.2" stroke="#444" stroke-width="0.6"/>
+<line x1="1119.3" y1="674.4" x2="1093.3" y2="674.4" stroke="#444" stroke-width="0.6"/>
+<line x1="1119.3" y1="661.2" x2="1093.3" y2="661.2" stroke="#444" stroke-width="0.6"/>
+<line x1="1119.3" y1="648.0" x2="1093.3" y2="648.0" stroke="#444" stroke-width="0.6"/>
+<text x="1089.3" y="749.5" font-size="7" text-anchor="end" fill="#333">0.90</text>
+<text x="1089.3" y="703.3" font-size="7" text-anchor="end" fill="#333">1.20</text>
+<text x="1089.3" y="670.3" font-size="7" text-anchor="end" fill="#333">0.30</text>
+<text x="1089.3" y="657.1" font-size="7" text-anchor="end" fill="#333">0.30</text>
+<rect x="1382.9" y="674.4" width="39.59999999999991" height="92.39999999999998" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<circle cx="1402.7" cy="720.5999999999999" r="7.5" fill="#ffffff" stroke="#c62828" stroke-width="1"/>
+<text x="1402.7" y="723.0999999999999" font-size="7.5" text-anchor="middle" fill="#c62828">D7</text>
+<text x="1402.7" y="759.8" font-size="8.5" text-anchor="middle" fill="#0a6e6e">0.00-2.10</text>
+<rect x="1136.5" y="661.2" width="26.399999999999864" height="66.0" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<line x1="1136.5" y1="692.2" x2="1162.8999999999999" y2="692.2" stroke="#333" stroke-width="0.7"/>
+<line x1="1136.5" y1="696.2" x2="1162.8999999999999" y2="696.2" stroke="#333" stroke-width="0.7"/>
+<circle cx="1149.6999999999998" cy="694.2" r="7.5" fill="#ffffff" stroke="#c62828" stroke-width="1"/>
+<text x="1149.6999999999998" y="696.7" font-size="7.5" text-anchor="middle" fill="#c62828">W2</text>
+<line x1="1149.6999999999998" y1="727.2" x2="1149.6999999999998" y2="742.2" stroke="#0a6e6e" stroke-width="0.4"/>
+<text x="1149.6999999999998" y="744.2" font-size="8.5" text-anchor="middle" fill="#0a6e6e">0.90-2.40</text>
+<rect x="1211.3" y="661.2" width="79.20000000000005" height="105.59999999999991" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<rect x="1213.3" y="665.2" width="35.600000000000136" height="97.59999999999991" fill="none" stroke="#333" stroke-width="0.8"/>
+<rect x="1250.9" y="669.2" width="37.59999999999991" height="97.59999999999991" fill="none" stroke="#333" stroke-width="0.8"/>
+<circle cx="1250.9" cy="714.0" r="7.5" fill="#ffffff" stroke="#c62828" stroke-width="1"/>
+<text x="1250.9" y="716.5" font-size="7.5" text-anchor="middle" fill="#c62828">W3</text>
+<text x="1250.9" y="759.8" font-size="8.5" text-anchor="middle" fill="#0a6e6e">0.00-2.40</text>
+<line x1="1123.3" y1="790.8" x2="1123.3" y2="798.8" stroke="#444" stroke-width="0.5"/>
+<line x1="1136.5" y1="790.8" x2="1136.5" y2="798.8" stroke="#444" stroke-width="0.5"/>
+<line x1="1162.8999999999999" y1="790.8" x2="1162.8999999999999" y2="798.8" stroke="#444" stroke-width="0.5"/>
+<line x1="1211.3" y1="790.8" x2="1211.3" y2="798.8" stroke="#444" stroke-width="0.5"/>
+<line x1="1290.5" y1="790.8" x2="1290.5" y2="798.8" stroke="#444" stroke-width="0.5"/>
+<line x1="1382.9" y1="790.8" x2="1382.9" y2="798.8" stroke="#444" stroke-width="0.5"/>
+<line x1="1422.5" y1="790.8" x2="1422.5" y2="798.8" stroke="#444" stroke-width="0.5"/>
+<line x1="1468.6999999999998" y1="790.8" x2="1468.6999999999998" y2="798.8" stroke="#444" stroke-width="0.5"/>
+<text x="1129.9" y="806.8" font-size="7" text-anchor="middle" fill="#333">0.30</text>
+<text x="1149.6999999999998" y="806.8" font-size="7" text-anchor="middle" fill="#333">0.60</text>
+<text x="1187.1" y="806.8" font-size="7" text-anchor="middle" fill="#333">1.10</text>
+<text x="1250.9" y="806.8" font-size="7" text-anchor="middle" fill="#333">1.80</text>
+<text x="1336.7" y="806.8" font-size="7" text-anchor="middle" fill="#333">2.10</text>
+<text x="1402.7" y="806.8" font-size="7" text-anchor="middle" fill="#333">0.90</text>
+<text x="1445.6" y="806.8" font-size="7" text-anchor="middle" fill="#333">1.05</text>
+<line x1="1123.3" y1="794.8" x2="1468.6999999999998" y2="794.8" stroke="#444" stroke-width="0.6"/>
+<text x="1779.2" y="614.0" font-size="9" text-anchor="start" fill="#111">E1  [GF]  E face - view from corridor (+X)</text>
+<rect x="1779.2" y="648.0" width="633.6" height="118.80000000000001" fill="none" stroke="#3a3a3a" stroke-width="2"/>
+<line x1="1759.2" y1="766.8" x2="2432.8" y2="766.8" stroke="#666" stroke-width="0.6" stroke-dasharray="3 2"/>
+<line x1="1749.2" y1="766.8" x2="1749.2" y2="648.0" stroke="#444" stroke-width="0.6"/>
+<line x1="1775.2" y1="766.8" x2="1749.2" y2="766.8" stroke="#444" stroke-width="0.6"/>
+<line x1="1775.2" y1="700.8" x2="1749.2" y2="700.8" stroke="#444" stroke-width="0.6"/>
+<line x1="1775.2" y1="674.4" x2="1749.2" y2="674.4" stroke="#444" stroke-width="0.6"/>
+<line x1="1775.2" y1="648.0" x2="1749.2" y2="648.0" stroke="#444" stroke-width="0.6"/>
+<text x="1745.2" y="736.3" font-size="7" text-anchor="end" fill="#333">1.50</text>
+<text x="1745.2" y="690.1" font-size="7" text-anchor="end" fill="#333">0.60</text>
+<text x="1745.2" y="663.7" font-size="7" text-anchor="end" fill="#333">0.60</text>
+<rect x="2280.8" y="674.4" width="39.59999999999991" height="92.39999999999998" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<circle cx="2300.6000000000004" cy="720.5999999999999" r="7.5" fill="#ffffff" stroke="#c62828" stroke-width="1"/>
+<text x="2300.6000000000004" y="723.0999999999999" font-size="7.5" text-anchor="middle" fill="#c62828">D2</text>
+<text x="2300.6000000000004" y="759.8" font-size="8.5" text-anchor="middle" fill="#0a6e6e">0.00-2.10</text>
+<rect x="2197.2" y="674.4" width="26.40000000000009" height="26.399999999999977" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<line x1="2197.2" y1="685.5999999999999" x2="2223.6" y2="685.5999999999999" stroke="#333" stroke-width="0.7"/>
+<line x1="2197.2" y1="689.5999999999999" x2="2223.6" y2="689.5999999999999" stroke="#333" stroke-width="0.7"/>
+<circle cx="2210.3999999999996" cy="687.5999999999999" r="7.5" fill="#ffffff" stroke="#c62828" stroke-width="1"/>
+<text x="2210.3999999999996" y="690.0999999999999" font-size="7.5" text-anchor="middle" fill="#c62828">W1</text>
+<line x1="2210.3999999999996" y1="700.8" x2="2210.3999999999996" y2="715.8" stroke="#0a6e6e" stroke-width="0.4"/>
+<text x="2210.3999999999996" y="717.8" font-size="8.5" text-anchor="middle" fill="#0a6e6e">1.50-2.10</text>
+<line x1="1779.2" y1="790.8" x2="1779.2" y2="798.8" stroke="#444" stroke-width="0.5"/>
+<line x1="2197.2" y1="790.8" x2="2197.2" y2="798.8" stroke="#444" stroke-width="0.5"/>
+<line x1="2223.6" y1="790.8" x2="2223.6" y2="798.8" stroke="#444" stroke-width="0.5"/>
+<line x1="2280.8" y1="790.8" x2="2280.8" y2="798.8" stroke="#444" stroke-width="0.5"/>
+<line x1="2320.4" y1="790.8" x2="2320.4" y2="798.8" stroke="#444" stroke-width="0.5"/>
+<line x1="2412.8" y1="790.8" x2="2412.8" y2="798.8" stroke="#444" stroke-width="0.5"/>
+<text x="1988.1999999999998" y="806.8" font-size="7" text-anchor="middle" fill="#333">9.50</text>
+<text x="2210.3999999999996" y="806.8" font-size="7" text-anchor="middle" fill="#333">0.60</text>
+<text x="2252.2" y="806.8" font-size="7" text-anchor="middle" fill="#333">1.30</text>
+<text x="2300.6000000000004" y="806.8" font-size="7" text-anchor="middle" fill="#333">0.90</text>
+<text x="2366.6000000000004" y="806.8" font-size="7" text-anchor="middle" fill="#333">2.10</text>
+<line x1="1779.2" y1="794.8" x2="2412.8" y2="794.8" stroke="#444" stroke-width="0.6"/>
+<text x="2732.1" y="614.0" font-size="9" text-anchor="start" fill="#111">Y930  [GF]  GF garage/house partition - view from garage (-Y)</text>
+<rect x="2732.1" y="648.0" width="327.8" height="118.80000000000001" fill="none" stroke="#3a3a3a" stroke-width="2"/>
+<line x1="2712.1" y1="766.8" x2="3079.9" y2="766.8" stroke="#666" stroke-width="0.6" stroke-dasharray="3 2"/>
+<line x1="2702.1" y1="766.8" x2="2702.1" y2="648.0" stroke="#444" stroke-width="0.6"/>
+<line x1="2728.1" y1="766.8" x2="2702.1" y2="766.8" stroke="#444" stroke-width="0.6"/>
+<line x1="2728.1" y1="674.4" x2="2702.1" y2="674.4" stroke="#444" stroke-width="0.6"/>
+<line x1="2728.1" y1="648.0" x2="2702.1" y2="648.0" stroke="#444" stroke-width="0.6"/>
+<text x="2698.1" y="723.1" font-size="7" text-anchor="end" fill="#333">2.10</text>
+<text x="2698.1" y="663.7" font-size="7" text-anchor="end" fill="#333">0.60</text>
+<rect x="2921.2999999999997" y="674.4" width="39.600000000000364" height="92.39999999999998" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<circle cx="2941.1" cy="720.5999999999999" r="7.5" fill="#ffffff" stroke="#c62828" stroke-width="1"/>
+<text x="2941.1" y="723.0999999999999" font-size="7.5" text-anchor="middle" fill="#c62828">D3</text>
+<text x="2941.1" y="759.8" font-size="8.5" text-anchor="middle" fill="#0a6e6e">0.00-2.10</text>
+<line x1="2732.1" y1="790.8" x2="2732.1" y2="798.8" stroke="#444" stroke-width="0.5"/>
+<line x1="2921.2999999999997" y1="790.8" x2="2921.2999999999997" y2="798.8" stroke="#444" stroke-width="0.5"/>
+<line x1="2960.9" y1="790.8" x2="2960.9" y2="798.8" stroke="#444" stroke-width="0.5"/>
+<line x1="3059.9" y1="790.8" x2="3059.9" y2="798.8" stroke="#444" stroke-width="0.5"/>
+<text x="2826.7" y="806.8" font-size="7" text-anchor="middle" fill="#333">4.30</text>
+<text x="2941.1" y="806.8" font-size="7" text-anchor="middle" fill="#333">0.90</text>
+<text x="3010.4" y="806.8" font-size="7" text-anchor="middle" fill="#333">2.25</text>
+<line x1="2732.1" y1="794.8" x2="3059.9" y2="794.8" stroke="#444" stroke-width="0.6"/>
+<text x="390.40000000000003" y="864.0" font-size="9" text-anchor="start" fill="#111">X550  [GF]  GF service partition - view from great room (-X)</text>
+<rect x="390.40000000000003" y="898.0" width="211.19999999999996" height="118.80000000000001" fill="none" stroke="#3a3a3a" stroke-width="2"/>
+<line x1="370.40000000000003" y1="1016.8" x2="621.6" y2="1016.8" stroke="#666" stroke-width="0.6" stroke-dasharray="3 2"/>
+<line x1="360.40000000000003" y1="1016.8" x2="360.40000000000003" y2="898.0" stroke="#444" stroke-width="0.6"/>
+<line x1="386.40000000000003" y1="1016.8" x2="360.40000000000003" y2="1016.8" stroke="#444" stroke-width="0.6"/>
+<line x1="386.40000000000003" y1="924.4" x2="360.40000000000003" y2="924.4" stroke="#444" stroke-width="0.6"/>
+<line x1="386.40000000000003" y1="898.0" x2="360.40000000000003" y2="898.0" stroke="#444" stroke-width="0.6"/>
+<text x="356.40000000000003" y="973.1" font-size="7" text-anchor="end" fill="#333">2.10</text>
+<text x="356.40000000000003" y="913.7" font-size="7" text-anchor="end" fill="#333">0.60</text>
+<rect x="394.8" y="924.4" width="35.200000000000045" height="92.39999999999998" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<circle cx="412.40000000000003" cy="970.5999999999999" r="7.5" fill="#ffffff" stroke="#c62828" stroke-width="1"/>
+<text x="412.40000000000003" y="973.0999999999999" font-size="7.5" text-anchor="middle" fill="#c62828">D4</text>
+<text x="412.40000000000003" y="1009.8" font-size="8.5" text-anchor="middle" fill="#0a6e6e">0.00-2.10</text>
+<rect x="474.00000000000006" y="924.4" width="35.19999999999993" height="92.39999999999998" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<circle cx="491.6" cy="970.5999999999999" r="7.5" fill="#ffffff" stroke="#c62828" stroke-width="1"/>
+<text x="491.6" y="973.0999999999999" font-size="7.5" text-anchor="middle" fill="#c62828">D5</text>
+<text x="491.6" y="1009.8" font-size="8.5" text-anchor="middle" fill="#0a6e6e">0.00-2.10</text>
+<rect x="544.4000000000001" y="924.4" width="35.19999999999993" height="92.39999999999998" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<circle cx="562.0" cy="970.5999999999999" r="7.5" fill="#ffffff" stroke="#c62828" stroke-width="1"/>
+<text x="562.0" y="973.0999999999999" font-size="7.5" text-anchor="middle" fill="#c62828">D6</text>
+<text x="562.0" y="1009.8" font-size="8.5" text-anchor="middle" fill="#0a6e6e">0.00-2.10</text>
+<line x1="390.40000000000003" y1="1040.8" x2="390.40000000000003" y2="1048.8" stroke="#444" stroke-width="0.5"/>
+<line x1="394.8" y1="1040.8" x2="394.8" y2="1048.8" stroke="#444" stroke-width="0.5"/>
+<line x1="430.00000000000006" y1="1040.8" x2="430.00000000000006" y2="1048.8" stroke="#444" stroke-width="0.5"/>
+<line x1="474.00000000000006" y1="1040.8" x2="474.00000000000006" y2="1048.8" stroke="#444" stroke-width="0.5"/>
+<line x1="509.2" y1="1040.8" x2="509.2" y2="1048.8" stroke="#444" stroke-width="0.5"/>
+<line x1="544.4000000000001" y1="1040.8" x2="544.4000000000001" y2="1048.8" stroke="#444" stroke-width="0.5"/>
+<line x1="579.6" y1="1040.8" x2="579.6" y2="1048.8" stroke="#444" stroke-width="0.5"/>
+<line x1="601.6" y1="1040.8" x2="601.6" y2="1048.8" stroke="#444" stroke-width="0.5"/>
+<text x="392.6" y="1056.8" font-size="7" text-anchor="middle" fill="#333">0.10</text>
+<text x="412.40000000000003" y="1056.8" font-size="7" text-anchor="middle" fill="#333">0.80</text>
+<text x="452.00000000000006" y="1056.8" font-size="7" text-anchor="middle" fill="#333">1.00</text>
+<text x="491.6" y="1056.8" font-size="7" text-anchor="middle" fill="#333">0.80</text>
+<text x="526.8000000000001" y="1056.8" font-size="7" text-anchor="middle" fill="#333">0.80</text>
+<text x="562.0" y="1056.8" font-size="7" text-anchor="middle" fill="#333">0.80</text>
+<text x="590.6" y="1056.8" font-size="7" text-anchor="middle" fill="#333">0.50</text>
+<line x1="390.40000000000003" y1="1044.8" x2="601.6" y2="1044.8" stroke="#444" stroke-width="0.6"/>
+<text x="1123.3" y="864.0" font-size="9" text-anchor="start" fill="#111">N2  [UF]  N street face - view from street (+Y)</text>
+<rect x="1123.3" y="898.0" width="345.4" height="118.80000000000001" fill="none" stroke="#3a3a3a" stroke-width="2"/>
+<line x1="1103.3" y1="1016.8" x2="1488.6999999999998" y2="1016.8" stroke="#666" stroke-width="0.6" stroke-dasharray="3 2"/>
+<line x1="1093.3" y1="1016.8" x2="1093.3" y2="898.0" stroke="#444" stroke-width="0.6"/>
+<line x1="1119.3" y1="1016.8" x2="1093.3" y2="1016.8" stroke="#444" stroke-width="0.6"/>
+<line x1="1119.3" y1="977.2" x2="1093.3" y2="977.2" stroke="#444" stroke-width="0.6"/>
+<line x1="1119.3" y1="946.4" x2="1093.3" y2="946.4" stroke="#444" stroke-width="0.6"/>
+<line x1="1119.3" y1="911.2" x2="1093.3" y2="911.2" stroke="#444" stroke-width="0.6"/>
+<line x1="1119.3" y1="898.0" x2="1093.3" y2="898.0" stroke="#444" stroke-width="0.6"/>
+<text x="1089.3" y="999.5" font-size="7" text-anchor="end" fill="#333">0.90</text>
+<text x="1089.3" y="964.3" font-size="7" text-anchor="end" fill="#333">0.70</text>
+<text x="1089.3" y="931.3" font-size="7" text-anchor="end" fill="#333">0.80</text>
+<text x="1089.3" y="907.1" font-size="7" text-anchor="end" fill="#333">0.30</text>
+<rect x="1176.1" y="911.2" width="70.40000000000009" height="66.0" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<line x1="1176.1" y1="942.2" x2="1246.5" y2="942.2" stroke="#333" stroke-width="0.7"/>
+<line x1="1176.1" y1="946.2" x2="1246.5" y2="946.2" stroke="#333" stroke-width="0.7"/>
+<circle cx="1211.3" cy="944.2" r="7.5" fill="#ffffff" stroke="#c62828" stroke-width="1"/>
+<text x="1211.3" y="946.7" font-size="7.5" text-anchor="middle" fill="#c62828">W8</text>
+<line x1="1211.3" y1="977.2" x2="1211.3" y2="984.2" stroke="#0a6e6e" stroke-width="0.4"/>
+<text x="1211.3" y="986.2" font-size="8.5" text-anchor="middle" fill="#0a6e6e">3.90-5.40</text>
+<rect x="1352.1" y="911.2" width="70.40000000000009" height="35.19999999999993" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<line x1="1352.1" y1="926.8" x2="1422.5" y2="926.8" stroke="#333" stroke-width="0.7"/>
+<line x1="1352.1" y1="930.8" x2="1422.5" y2="930.8" stroke="#333" stroke-width="0.7"/>
+<circle cx="1387.3" cy="928.8" r="7.5" fill="#ffffff" stroke="#c62828" stroke-width="1"/>
+<text x="1387.3" y="931.3" font-size="7.5" text-anchor="middle" fill="#c62828">W9</text>
+<line x1="1387.3" y1="946.4" x2="1387.3" y2="953.4" stroke="#0a6e6e" stroke-width="0.4"/>
+<text x="1387.3" y="955.4" font-size="8.5" text-anchor="middle" fill="#0a6e6e">4.60-5.40</text>
+<line x1="1123.3" y1="1040.8" x2="1123.3" y2="1048.8" stroke="#444" stroke-width="0.5"/>
+<line x1="1176.1" y1="1040.8" x2="1176.1" y2="1048.8" stroke="#444" stroke-width="0.5"/>
+<line x1="1246.5" y1="1040.8" x2="1246.5" y2="1048.8" stroke="#444" stroke-width="0.5"/>
+<line x1="1352.1" y1="1040.8" x2="1352.1" y2="1048.8" stroke="#444" stroke-width="0.5"/>
+<line x1="1422.5" y1="1040.8" x2="1422.5" y2="1048.8" stroke="#444" stroke-width="0.5"/>
+<line x1="1468.6999999999998" y1="1040.8" x2="1468.6999999999998" y2="1048.8" stroke="#444" stroke-width="0.5"/>
+<text x="1149.6999999999998" y="1056.8" font-size="7" text-anchor="middle" fill="#333">1.20</text>
+<text x="1211.3" y="1056.8" font-size="7" text-anchor="middle" fill="#333">1.60</text>
+<text x="1299.3" y="1056.8" font-size="7" text-anchor="middle" fill="#333">2.40</text>
+<text x="1387.3" y="1056.8" font-size="7" text-anchor="middle" fill="#333">1.60</text>
+<text x="1445.6" y="1056.8" font-size="7" text-anchor="middle" fill="#333">1.05</text>
+<line x1="1123.3" y1="1044.8" x2="1468.6999999999998" y2="1044.8" stroke="#444" stroke-width="0.6"/>
+<text x="1923.3" y="864.0" font-size="9" text-anchor="start" fill="#111">S2  [UF]  S yard face - view from yard (-Y)</text>
+<rect x="1923.3" y="898.0" width="345.4" height="118.80000000000001" fill="none" stroke="#3a3a3a" stroke-width="2"/>
+<line x1="1903.3" y1="1016.8" x2="2288.7" y2="1016.8" stroke="#666" stroke-width="0.6" stroke-dasharray="3 2"/>
+<line x1="1893.3" y1="1016.8" x2="1893.3" y2="898.0" stroke="#444" stroke-width="0.6"/>
+<line x1="1919.3" y1="1016.8" x2="1893.3" y2="1016.8" stroke="#444" stroke-width="0.6"/>
+<line x1="1919.3" y1="977.2" x2="1893.3" y2="977.2" stroke="#444" stroke-width="0.6"/>
+<line x1="1919.3" y1="946.4" x2="1893.3" y2="946.4" stroke="#444" stroke-width="0.6"/>
+<line x1="1919.3" y1="911.2" x2="1893.3" y2="911.2" stroke="#444" stroke-width="0.6"/>
+<line x1="1919.3" y1="898.0" x2="1893.3" y2="898.0" stroke="#444" stroke-width="0.6"/>
+<text x="1889.3" y="999.5" font-size="7" text-anchor="end" fill="#333">0.90</text>
+<text x="1889.3" y="964.3" font-size="7" text-anchor="end" fill="#333">0.70</text>
+<text x="1889.3" y="931.3" font-size="7" text-anchor="end" fill="#333">0.80</text>
+<text x="1889.3" y="907.1" font-size="7" text-anchor="end" fill="#333">0.30</text>
+<rect x="2116.9" y="911.2" width="88.0" height="66.0" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<line x1="2116.9" y1="942.2" x2="2204.9" y2="942.2" stroke="#333" stroke-width="0.7"/>
+<line x1="2116.9" y1="946.2" x2="2204.9" y2="946.2" stroke="#333" stroke-width="0.7"/>
+<circle cx="2160.9" cy="944.2" r="7.5" fill="#ffffff" stroke="#c62828" stroke-width="1"/>
+<text x="2160.9" y="946.7" font-size="7.5" text-anchor="middle" fill="#c62828">W5</text>
+<line x1="2160.9" y1="977.2" x2="2160.9" y2="984.2" stroke="#0a6e6e" stroke-width="0.4"/>
+<text x="2160.9" y="986.2" font-size="8.5" text-anchor="middle" fill="#0a6e6e">3.90-5.40</text>
+<rect x="1993.7" y="911.2" width="52.799999999999955" height="35.19999999999993" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<line x1="1993.7" y1="926.8" x2="2046.5" y2="926.8" stroke="#333" stroke-width="0.7"/>
+<line x1="1993.7" y1="930.8" x2="2046.5" y2="930.8" stroke="#333" stroke-width="0.7"/>
+<circle cx="2020.1" cy="928.8" r="7.5" fill="#ffffff" stroke="#c62828" stroke-width="1"/>
+<text x="2020.1" y="931.3" font-size="7.5" text-anchor="middle" fill="#c62828">W6</text>
+<line x1="2020.1" y1="946.4" x2="2020.1" y2="961.4" stroke="#0a6e6e" stroke-width="0.4"/>
+<text x="2020.1" y="963.4" font-size="8.5" text-anchor="middle" fill="#0a6e6e">4.60-5.40</text>
+<line x1="1923.3" y1="1040.8" x2="1923.3" y2="1048.8" stroke="#444" stroke-width="0.5"/>
+<line x1="1993.7" y1="1040.8" x2="1993.7" y2="1048.8" stroke="#444" stroke-width="0.5"/>
+<line x1="2046.5" y1="1040.8" x2="2046.5" y2="1048.8" stroke="#444" stroke-width="0.5"/>
+<line x1="2116.9" y1="1040.8" x2="2116.9" y2="1048.8" stroke="#444" stroke-width="0.5"/>
+<line x1="2204.9" y1="1040.8" x2="2204.9" y2="1048.8" stroke="#444" stroke-width="0.5"/>
+<line x1="2268.7" y1="1040.8" x2="2268.7" y2="1048.8" stroke="#444" stroke-width="0.5"/>
+<text x="1958.5" y="1056.8" font-size="7" text-anchor="middle" fill="#333">1.60</text>
+<text x="2020.1" y="1056.8" font-size="7" text-anchor="middle" fill="#333">1.20</text>
+<text x="2081.7" y="1056.8" font-size="7" text-anchor="middle" fill="#333">1.60</text>
+<text x="2160.9" y="1056.8" font-size="7" text-anchor="middle" fill="#333">2.00</text>
+<text x="2236.8" y="1056.8" font-size="7" text-anchor="middle" fill="#333">1.45</text>
+<line x1="1923.3" y1="1044.8" x2="2268.7" y2="1044.8" stroke="#444" stroke-width="0.6"/>
+<text x="2579.2" y="864.0" font-size="9" text-anchor="start" fill="#111">E2  [UF]  E face - view from corridor (+X)</text>
+<rect x="2579.2" y="898.0" width="633.6" height="118.80000000000001" fill="none" stroke="#3a3a3a" stroke-width="2"/>
+<line x1="2559.2" y1="1016.8" x2="3232.7999999999997" y2="1016.8" stroke="#666" stroke-width="0.6" stroke-dasharray="3 2"/>
+<line x1="2549.2" y1="1016.8" x2="2549.2" y2="898.0" stroke="#444" stroke-width="0.6"/>
+<line x1="2575.2" y1="1016.8" x2="2549.2" y2="1016.8" stroke="#444" stroke-width="0.6"/>
+<line x1="2575.2" y1="977.2" x2="2549.2" y2="977.2" stroke="#444" stroke-width="0.6"/>
+<line x1="2575.2" y1="911.2" x2="2549.2" y2="911.2" stroke="#444" stroke-width="0.6"/>
+<line x1="2575.2" y1="898.0" x2="2549.2" y2="898.0" stroke="#444" stroke-width="0.6"/>
+<text x="2545.2" y="999.5" font-size="7" text-anchor="end" fill="#333">0.90</text>
+<text x="2545.2" y="946.7" font-size="7" text-anchor="end" fill="#333">1.50</text>
+<text x="2545.2" y="907.1" font-size="7" text-anchor="end" fill="#333">0.30</text>
+<rect x="3058.7999999999997" y="911.2" width="70.40000000000009" height="66.0" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<line x1="3058.7999999999997" y1="942.2" x2="3129.2" y2="942.2" stroke="#333" stroke-width="0.7"/>
+<line x1="3058.7999999999997" y1="946.2" x2="3129.2" y2="946.2" stroke="#333" stroke-width="0.7"/>
+<circle cx="3094.0" cy="944.2" r="7.5" fill="#ffffff" stroke="#c62828" stroke-width="1"/>
+<text x="3094.0" y="946.7" font-size="7.5" text-anchor="middle" fill="#c62828">W4</text>
+<line x1="3094.0" y1="977.2" x2="3094.0" y2="984.2" stroke="#0a6e6e" stroke-width="0.4"/>
+<text x="3094.0" y="986.2" font-size="8.5" text-anchor="middle" fill="#0a6e6e">3.90-5.40</text>
+<rect x="2816.7999999999997" y="911.2" width="70.40000000000009" height="66.0" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<line x1="2816.7999999999997" y1="942.2" x2="2887.2" y2="942.2" stroke="#333" stroke-width="0.7"/>
+<line x1="2816.7999999999997" y1="946.2" x2="2887.2" y2="946.2" stroke="#333" stroke-width="0.7"/>
+<circle cx="2852.0" cy="944.2" r="7.5" fill="#ffffff" stroke="#c62828" stroke-width="1"/>
+<text x="2852.0" y="946.7" font-size="7.5" text-anchor="middle" fill="#c62828">W7</text>
+<line x1="2852.0" y1="977.2" x2="2852.0" y2="992.2" stroke="#0a6e6e" stroke-width="0.4"/>
+<text x="2852.0" y="994.2" font-size="8.5" text-anchor="middle" fill="#0a6e6e">3.90-5.40</text>
+<line x1="2579.2" y1="1040.8" x2="2579.2" y2="1048.8" stroke="#444" stroke-width="0.5"/>
+<line x1="2816.7999999999997" y1="1040.8" x2="2816.7999999999997" y2="1048.8" stroke="#444" stroke-width="0.5"/>
+<line x1="2887.2" y1="1040.8" x2="2887.2" y2="1048.8" stroke="#444" stroke-width="0.5"/>
+<line x1="3058.7999999999997" y1="1040.8" x2="3058.7999999999997" y2="1048.8" stroke="#444" stroke-width="0.5"/>
+<line x1="3129.2" y1="1040.8" x2="3129.2" y2="1048.8" stroke="#444" stroke-width="0.5"/>
+<line x1="3212.7999999999997" y1="1040.8" x2="3212.7999999999997" y2="1048.8" stroke="#444" stroke-width="0.5"/>
+<text x="2698.0" y="1056.8" font-size="7" text-anchor="middle" fill="#333">5.40</text>
+<text x="2852.0" y="1056.8" font-size="7" text-anchor="middle" fill="#333">1.60</text>
+<text x="2973.0" y="1056.8" font-size="7" text-anchor="middle" fill="#333">3.90</text>
+<text x="3094.0" y="1056.8" font-size="7" text-anchor="middle" fill="#333">1.60</text>
+<text x="3171.0" y="1056.8" font-size="7" text-anchor="middle" fill="#333">1.90</text>
+<line x1="2579.2" y1="1044.8" x2="3212.7999999999997" y2="1044.8" stroke="#444" stroke-width="0.6"/>
+<text x="356.29999999999995" y="1114.0" font-size="9" text-anchor="start" fill="#111">Y990  [UF]  UF hall/master partition - view from hall (-Y)</text>
+<rect x="356.29999999999995" y="1148.0" width="279.40000000000003" height="118.80000000000001" fill="none" stroke="#3a3a3a" stroke-width="2"/>
+<line x1="336.29999999999995" y1="1266.8" x2="655.7" y2="1266.8" stroke="#666" stroke-width="0.6" stroke-dasharray="3 2"/>
+<line x1="326.29999999999995" y1="1266.8" x2="326.29999999999995" y2="1148.0" stroke="#444" stroke-width="0.6"/>
+<line x1="352.29999999999995" y1="1266.8" x2="326.29999999999995" y2="1266.8" stroke="#444" stroke-width="0.6"/>
+<line x1="352.29999999999995" y1="1174.4" x2="326.29999999999995" y2="1174.4" stroke="#444" stroke-width="0.6"/>
+<line x1="352.29999999999995" y1="1148.0" x2="326.29999999999995" y2="1148.0" stroke="#444" stroke-width="0.6"/>
+<text x="322.29999999999995" y="1223.1" font-size="7" text-anchor="end" fill="#333">2.10</text>
+<text x="322.29999999999995" y="1163.7" font-size="7" text-anchor="end" fill="#333">0.60</text>
+<rect x="536.7" y="1174.4" width="35.19999999999993" height="92.39999999999986" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<circle cx="554.3" cy="1220.6" r="7.5" fill="#ffffff" stroke="#c62828" stroke-width="1"/>
+<text x="554.3" y="1223.1" font-size="7.5" text-anchor="middle" fill="#c62828">D8</text>
+<text x="554.3" y="1259.8" font-size="8.5" text-anchor="middle" fill="#0a6e6e">3.00-5.10</text>
+<line x1="356.29999999999995" y1="1290.8" x2="356.29999999999995" y2="1298.8" stroke="#444" stroke-width="0.5"/>
+<line x1="536.7" y1="1290.8" x2="536.7" y2="1298.8" stroke="#444" stroke-width="0.5"/>
+<line x1="571.9" y1="1290.8" x2="571.9" y2="1298.8" stroke="#444" stroke-width="0.5"/>
+<line x1="635.7" y1="1290.8" x2="635.7" y2="1298.8" stroke="#444" stroke-width="0.5"/>
+<text x="446.5" y="1306.8" font-size="7" text-anchor="middle" fill="#333">4.10</text>
+<text x="554.3" y="1306.8" font-size="7" text-anchor="middle" fill="#333">0.80</text>
+<text x="603.8" y="1306.8" font-size="7" text-anchor="middle" fill="#333">1.45</text>
+<line x1="356.29999999999995" y1="1294.8" x2="635.7" y2="1294.8" stroke="#444" stroke-width="0.6"/>
+<text x="1219.0" y="1114.0" font-size="9" text-anchor="start" fill="#111">Y480W  [UF]  UF closet/office partition W - view from bed3/closet (-Y)</text>
+<rect x="1219.0" y="1148.0" width="154.0" height="118.80000000000001" fill="none" stroke="#3a3a3a" stroke-width="2"/>
+<line x1="1199.0" y1="1266.8" x2="1393.0" y2="1266.8" stroke="#666" stroke-width="0.6" stroke-dasharray="3 2"/>
+<line x1="1189.0" y1="1266.8" x2="1189.0" y2="1148.0" stroke="#444" stroke-width="0.6"/>
+<line x1="1215.0" y1="1266.8" x2="1189.0" y2="1266.8" stroke="#444" stroke-width="0.6"/>
+<line x1="1215.0" y1="1174.4" x2="1189.0" y2="1174.4" stroke="#444" stroke-width="0.6"/>
+<line x1="1215.0" y1="1148.0" x2="1189.0" y2="1148.0" stroke="#444" stroke-width="0.6"/>
+<text x="1185.0" y="1223.1" font-size="7" text-anchor="end" fill="#333">2.10</text>
+<text x="1185.0" y="1163.7" font-size="7" text-anchor="end" fill="#333">0.60</text>
+<rect x="1289.4" y="1174.4" width="35.19999999999982" height="92.39999999999986" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<rect x="1291.4" y="1178.4" width="13.599999999999909" height="84.39999999999986" fill="none" stroke="#333" stroke-width="0.8"/>
+<rect x="1307.0" y="1182.4" width="15.599999999999909" height="84.39999999999986" fill="none" stroke="#333" stroke-width="0.8"/>
+<circle cx="1307.0" cy="1220.6" r="7.5" fill="#ffffff" stroke="#c62828" stroke-width="1"/>
+<text x="1307.0" y="1223.1" font-size="7.5" text-anchor="middle" fill="#c62828">D17</text>
+<text x="1307.0" y="1259.8" font-size="8.5" text-anchor="middle" fill="#0a6e6e">3.00-5.10</text>
+<line x1="1219.0" y1="1290.8" x2="1219.0" y2="1298.8" stroke="#444" stroke-width="0.5"/>
+<line x1="1289.4" y1="1290.8" x2="1289.4" y2="1298.8" stroke="#444" stroke-width="0.5"/>
+<line x1="1324.6" y1="1290.8" x2="1324.6" y2="1298.8" stroke="#444" stroke-width="0.5"/>
+<line x1="1373.0" y1="1290.8" x2="1373.0" y2="1298.8" stroke="#444" stroke-width="0.5"/>
+<text x="1254.2" y="1306.8" font-size="7" text-anchor="middle" fill="#333">1.60</text>
+<text x="1307.0" y="1306.8" font-size="7" text-anchor="middle" fill="#333">0.80</text>
+<text x="1348.8" y="1306.8" font-size="7" text-anchor="middle" fill="#333">1.10</text>
+<line x1="1219.0" y1="1294.8" x2="1373.0" y2="1294.8" stroke="#444" stroke-width="0.6"/>
+<text x="2035.5" y="1114.0" font-size="9" text-anchor="start" fill="#111">Y480E  [UF]  UF hall/east column partition - view from hall (-Y)</text>
+<rect x="2035.5" y="1148.0" width="121.0" height="118.80000000000001" fill="none" stroke="#3a3a3a" stroke-width="2"/>
+<line x1="2015.5" y1="1266.8" x2="2176.5" y2="1266.8" stroke="#666" stroke-width="0.6" stroke-dasharray="3 2"/>
+<line x1="2005.5" y1="1266.8" x2="2005.5" y2="1148.0" stroke="#444" stroke-width="0.6"/>
+<line x1="2031.5" y1="1266.8" x2="2005.5" y2="1266.8" stroke="#444" stroke-width="0.6"/>
+<line x1="2031.5" y1="1174.4" x2="2005.5" y2="1174.4" stroke="#444" stroke-width="0.6"/>
+<line x1="2031.5" y1="1148.0" x2="2005.5" y2="1148.0" stroke="#444" stroke-width="0.6"/>
+<text x="2001.5" y="1223.1" font-size="7" text-anchor="end" fill="#333">2.10</text>
+<text x="2001.5" y="1163.7" font-size="7" text-anchor="end" fill="#333">0.60</text>
+<rect x="2066.3" y="1174.4" width="35.19999999999982" height="92.39999999999986" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<rect x="2068.3" y="1178.4" width="13.599999999999909" height="84.39999999999986" fill="none" stroke="#333" stroke-width="0.8"/>
+<rect x="2083.9" y="1182.4" width="15.599999999999909" height="84.39999999999986" fill="none" stroke="#333" stroke-width="0.8"/>
+<circle cx="2083.9" cy="1220.6" r="7.5" fill="#ffffff" stroke="#c62828" stroke-width="1"/>
+<text x="2083.9" y="1223.1" font-size="7.5" text-anchor="middle" fill="#c62828">D14</text>
+<text x="2083.9" y="1259.8" font-size="8.5" text-anchor="middle" fill="#0a6e6e">3.00-5.10</text>
+<line x1="2035.5" y1="1290.8" x2="2035.5" y2="1298.8" stroke="#444" stroke-width="0.5"/>
+<line x1="2066.3" y1="1290.8" x2="2066.3" y2="1298.8" stroke="#444" stroke-width="0.5"/>
+<line x1="2101.5" y1="1290.8" x2="2101.5" y2="1298.8" stroke="#444" stroke-width="0.5"/>
+<line x1="2156.5" y1="1290.8" x2="2156.5" y2="1298.8" stroke="#444" stroke-width="0.5"/>
+<text x="2050.9" y="1306.8" font-size="7" text-anchor="middle" fill="#333">0.70</text>
+<text x="2083.9" y="1306.8" font-size="7" text-anchor="middle" fill="#333">0.80</text>
+<text x="2129.0" y="1306.8" font-size="7" text-anchor="middle" fill="#333">1.25</text>
+<line x1="2035.5" y1="1294.8" x2="2156.5" y2="1294.8" stroke="#444" stroke-width="0.6"/>
+<text x="2816.8" y="1114.0" font-size="9" text-anchor="start" fill="#111">Y830W  [UF]  UF hall/west column partition - view from hall (+Y)</text>
+<rect x="2816.8" y="1148.0" width="158.39999999999998" height="118.80000000000001" fill="none" stroke="#3a3a3a" stroke-width="2"/>
+<line x1="2796.8" y1="1266.8" x2="2995.2000000000003" y2="1266.8" stroke="#666" stroke-width="0.6" stroke-dasharray="3 2"/>
+<line x1="2786.8" y1="1266.8" x2="2786.8" y2="1148.0" stroke="#444" stroke-width="0.6"/>
+<line x1="2812.8" y1="1266.8" x2="2786.8" y2="1266.8" stroke="#444" stroke-width="0.6"/>
+<line x1="2812.8" y1="1174.4" x2="2786.8" y2="1174.4" stroke="#444" stroke-width="0.6"/>
+<line x1="2812.8" y1="1148.0" x2="2786.8" y2="1148.0" stroke="#444" stroke-width="0.6"/>
+<text x="2782.8" y="1223.1" font-size="7" text-anchor="end" fill="#333">2.10</text>
+<text x="2782.8" y="1163.7" font-size="7" text-anchor="end" fill="#333">0.60</text>
+<rect x="2887.2000000000003" y="1174.4" width="35.19999999999982" height="92.39999999999986" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<circle cx="2904.8" cy="1220.6" r="7.5" fill="#ffffff" stroke="#c62828" stroke-width="1"/>
+<text x="2904.8" y="1223.1" font-size="7.5" text-anchor="middle" fill="#c62828">D18</text>
+<text x="2904.8" y="1259.8" font-size="8.5" text-anchor="middle" fill="#0a6e6e">3.00-5.10</text>
+<line x1="2816.8" y1="1290.8" x2="2816.8" y2="1298.8" stroke="#444" stroke-width="0.5"/>
+<line x1="2887.2000000000003" y1="1290.8" x2="2887.2000000000003" y2="1298.8" stroke="#444" stroke-width="0.5"/>
+<line x1="2922.4" y1="1290.8" x2="2922.4" y2="1298.8" stroke="#444" stroke-width="0.5"/>
+<line x1="2975.2000000000003" y1="1290.8" x2="2975.2000000000003" y2="1298.8" stroke="#444" stroke-width="0.5"/>
+<text x="2852.0" y="1306.8" font-size="7" text-anchor="middle" fill="#333">1.60</text>
+<text x="2904.8" y="1306.8" font-size="7" text-anchor="middle" fill="#333">0.80</text>
+<text x="2948.8" y="1306.8" font-size="7" text-anchor="middle" fill="#333">1.20</text>
+<line x1="2816.8" y1="1294.8" x2="2975.2000000000003" y2="1294.8" stroke="#444" stroke-width="0.6"/>
+<text x="403.6" y="1364.0" font-size="9" text-anchor="start" fill="#111">X370E  [UF]  UF wic/mbath partition - view from wic (-X)</text>
+<rect x="403.6" y="1398.0" width="184.79999999999995" height="118.80000000000001" fill="none" stroke="#3a3a3a" stroke-width="2"/>
+<line x1="383.6" y1="1516.8" x2="608.4" y2="1516.8" stroke="#666" stroke-width="0.6" stroke-dasharray="3 2"/>
+<line x1="373.6" y1="1516.8" x2="373.6" y2="1398.0" stroke="#444" stroke-width="0.6"/>
+<line x1="399.6" y1="1516.8" x2="373.6" y2="1516.8" stroke="#444" stroke-width="0.6"/>
+<line x1="399.6" y1="1424.4" x2="373.6" y2="1424.4" stroke="#444" stroke-width="0.6"/>
+<line x1="399.6" y1="1398.0" x2="373.6" y2="1398.0" stroke="#444" stroke-width="0.6"/>
+<text x="369.6" y="1473.1" font-size="7" text-anchor="end" fill="#333">2.10</text>
+<text x="369.6" y="1413.7" font-size="7" text-anchor="end" fill="#333">0.60</text>
+<rect x="416.80000000000007" y="1424.4" width="35.19999999999993" height="92.39999999999986" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<rect x="418.80000000000007" y="1428.4" width="13.599999999999966" height="84.39999999999986" fill="none" stroke="#333" stroke-width="0.8"/>
+<rect x="434.40000000000003" y="1432.4" width="15.599999999999966" height="84.39999999999986" fill="none" stroke="#333" stroke-width="0.8"/>
+<circle cx="434.40000000000003" cy="1470.6" r="7.5" fill="#ffffff" stroke="#c62828" stroke-width="1"/>
+<text x="434.40000000000003" y="1473.1" font-size="7.5" text-anchor="middle" fill="#c62828">D9</text>
+<text x="434.40000000000003" y="1509.8" font-size="8.5" text-anchor="middle" fill="#0a6e6e">3.00-5.10</text>
+<rect x="522.4" y="1424.4" width="35.200000000000045" height="92.39999999999986" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<circle cx="540.0" cy="1470.6" r="7.5" fill="#ffffff" stroke="#c62828" stroke-width="1"/>
+<text x="540.0" y="1473.1" font-size="7.5" text-anchor="middle" fill="#c62828">D11</text>
+<text x="540.0" y="1509.8" font-size="8.5" text-anchor="middle" fill="#0a6e6e">3.00-5.10</text>
+<line x1="403.6" y1="1540.8" x2="403.6" y2="1548.8" stroke="#444" stroke-width="0.5"/>
+<line x1="416.80000000000007" y1="1540.8" x2="416.80000000000007" y2="1548.8" stroke="#444" stroke-width="0.5"/>
+<line x1="452.0" y1="1540.8" x2="452.0" y2="1548.8" stroke="#444" stroke-width="0.5"/>
+<line x1="522.4" y1="1540.8" x2="522.4" y2="1548.8" stroke="#444" stroke-width="0.5"/>
+<line x1="557.6" y1="1540.8" x2="557.6" y2="1548.8" stroke="#444" stroke-width="0.5"/>
+<line x1="588.4" y1="1540.8" x2="588.4" y2="1548.8" stroke="#444" stroke-width="0.5"/>
+<text x="410.20000000000005" y="1556.8" font-size="7" text-anchor="middle" fill="#333">0.30</text>
+<text x="434.40000000000003" y="1556.8" font-size="7" text-anchor="middle" fill="#333">0.80</text>
+<text x="487.2" y="1556.8" font-size="7" text-anchor="middle" fill="#333">1.60</text>
+<text x="540.0" y="1556.8" font-size="7" text-anchor="middle" fill="#333">0.80</text>
+<text x="573.0" y="1556.8" font-size="7" text-anchor="middle" fill="#333">0.70</text>
+<line x1="403.6" y1="1544.8" x2="588.4" y2="1544.8" stroke="#444" stroke-width="0.6"/>
+<text x="1117.8" y="1364.0" font-size="9" text-anchor="start" fill="#111">X370  [UF]  UF bed3/office partition - view from bed3 (-X)</text>
+<rect x="1117.8" y="1398.0" width="356.4000000000001" height="118.80000000000001" fill="none" stroke="#3a3a3a" stroke-width="2"/>
+<line x1="1097.8" y1="1516.8" x2="1494.2" y2="1516.8" stroke="#666" stroke-width="0.6" stroke-dasharray="3 2"/>
+<line x1="1087.8" y1="1516.8" x2="1087.8" y2="1398.0" stroke="#444" stroke-width="0.6"/>
+<line x1="1113.8" y1="1516.8" x2="1087.8" y2="1516.8" stroke="#444" stroke-width="0.6"/>
+<line x1="1113.8" y1="1424.4" x2="1087.8" y2="1424.4" stroke="#444" stroke-width="0.6"/>
+<line x1="1113.8" y1="1398.0" x2="1087.8" y2="1398.0" stroke="#444" stroke-width="0.6"/>
+<text x="1083.8" y="1473.1" font-size="7" text-anchor="end" fill="#333">2.10</text>
+<text x="1083.8" y="1413.7" font-size="7" text-anchor="end" fill="#333">0.60</text>
+<rect x="1267.3999999999999" y="1424.4" width="35.200000000000045" height="92.39999999999986" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<circle cx="1285.0" cy="1470.6" r="7.5" fill="#ffffff" stroke="#c62828" stroke-width="1"/>
+<text x="1285.0" y="1473.1" font-size="7.5" text-anchor="middle" fill="#c62828">D16</text>
+<text x="1285.0" y="1509.8" font-size="8.5" text-anchor="middle" fill="#0a6e6e">3.00-5.10</text>
+<line x1="1117.8" y1="1540.8" x2="1117.8" y2="1548.8" stroke="#444" stroke-width="0.5"/>
+<line x1="1267.3999999999999" y1="1540.8" x2="1267.3999999999999" y2="1548.8" stroke="#444" stroke-width="0.5"/>
+<line x1="1302.6" y1="1540.8" x2="1302.6" y2="1548.8" stroke="#444" stroke-width="0.5"/>
+<line x1="1474.2" y1="1540.8" x2="1474.2" y2="1548.8" stroke="#444" stroke-width="0.5"/>
+<text x="1192.6" y="1556.8" font-size="7" text-anchor="middle" fill="#333">3.40</text>
+<text x="1285.0" y="1556.8" font-size="7" text-anchor="middle" fill="#333">0.80</text>
+<text x="1388.4" y="1556.8" font-size="7" text-anchor="middle" fill="#333">3.90</text>
+<line x1="1117.8" y1="1544.8" x2="1474.2" y2="1544.8" stroke="#444" stroke-width="0.6"/>
+<text x="1917.8" y="1364.0" font-size="9" text-anchor="start" fill="#111">X490  [UF]  UF east column/hall_ns partition - view from hall_ns (+X)</text>
+<rect x="1917.8" y="1398.0" width="356.4000000000001" height="118.80000000000001" fill="none" stroke="#3a3a3a" stroke-width="2"/>
+<line x1="1897.8" y1="1516.8" x2="2294.2" y2="1516.8" stroke="#666" stroke-width="0.6" stroke-dasharray="3 2"/>
+<line x1="1887.8" y1="1516.8" x2="1887.8" y2="1398.0" stroke="#444" stroke-width="0.6"/>
+<line x1="1913.8" y1="1516.8" x2="1887.8" y2="1516.8" stroke="#444" stroke-width="0.6"/>
+<line x1="1913.8" y1="1424.4" x2="1887.8" y2="1424.4" stroke="#444" stroke-width="0.6"/>
+<line x1="1913.8" y1="1398.0" x2="1887.8" y2="1398.0" stroke="#444" stroke-width="0.6"/>
+<text x="1883.8" y="1473.1" font-size="7" text-anchor="end" fill="#333">2.10</text>
+<text x="1883.8" y="1413.7" font-size="7" text-anchor="end" fill="#333">0.60</text>
+<rect x="2168.6" y="1424.4" width="35.20000000000027" height="92.39999999999986" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<circle cx="2186.2" cy="1470.6" r="7.5" fill="#ffffff" stroke="#c62828" stroke-width="1"/>
+<text x="2186.2" y="1473.1" font-size="7.5" text-anchor="middle" fill="#c62828">D12</text>
+<text x="2186.2" y="1509.8" font-size="8.5" text-anchor="middle" fill="#0a6e6e">3.00-5.10</text>
+<rect x="2041.0" y="1424.4" width="35.19999999999982" height="92.39999999999986" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<circle cx="2058.6" cy="1470.6" r="7.5" fill="#ffffff" stroke="#c62828" stroke-width="1"/>
+<text x="2058.6" y="1473.1" font-size="7.5" text-anchor="middle" fill="#c62828">D13</text>
+<text x="2058.6" y="1509.8" font-size="8.5" text-anchor="middle" fill="#0a6e6e">3.00-5.10</text>
+<rect x="1935.3999999999999" y="1424.4" width="35.200000000000045" height="92.39999999999986" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<circle cx="1953.0" cy="1470.6" r="7.5" fill="#ffffff" stroke="#c62828" stroke-width="1"/>
+<text x="1953.0" y="1473.1" font-size="7.5" text-anchor="middle" fill="#c62828">D15</text>
+<text x="1953.0" y="1509.8" font-size="8.5" text-anchor="middle" fill="#0a6e6e">3.00-5.10</text>
+<line x1="1917.8" y1="1540.8" x2="1917.8" y2="1548.8" stroke="#444" stroke-width="0.5"/>
+<line x1="1935.3999999999999" y1="1540.8" x2="1935.3999999999999" y2="1548.8" stroke="#444" stroke-width="0.5"/>
+<line x1="1970.6" y1="1540.8" x2="1970.6" y2="1548.8" stroke="#444" stroke-width="0.5"/>
+<line x1="2041.0" y1="1540.8" x2="2041.0" y2="1548.8" stroke="#444" stroke-width="0.5"/>
+<line x1="2076.2" y1="1540.8" x2="2076.2" y2="1548.8" stroke="#444" stroke-width="0.5"/>
+<line x1="2168.6" y1="1540.8" x2="2168.6" y2="1548.8" stroke="#444" stroke-width="0.5"/>
+<line x1="2203.8" y1="1540.8" x2="2203.8" y2="1548.8" stroke="#444" stroke-width="0.5"/>
+<line x1="2274.2" y1="1540.8" x2="2274.2" y2="1548.8" stroke="#444" stroke-width="0.5"/>
+<text x="1926.6" y="1556.8" font-size="7" text-anchor="middle" fill="#333">0.40</text>
+<text x="1953.0" y="1556.8" font-size="7" text-anchor="middle" fill="#333">0.80</text>
+<text x="2005.8" y="1556.8" font-size="7" text-anchor="middle" fill="#333">1.60</text>
+<text x="2058.6" y="1556.8" font-size="7" text-anchor="middle" fill="#333">0.80</text>
+<text x="2122.3999999999996" y="1556.8" font-size="7" text-anchor="middle" fill="#333">2.10</text>
+<text x="2186.2" y="1556.8" font-size="7" text-anchor="middle" fill="#333">0.80</text>
+<text x="2239.0" y="1556.8" font-size="7" text-anchor="middle" fill="#333">1.60</text>
+<line x1="1917.8" y1="1544.8" x2="2274.2" y2="1544.8" stroke="#444" stroke-width="0.6"/>
+<text x="2843.2" y="1364.0" font-size="9" text-anchor="start" fill="#111">Y1190  [UF]  UF wic/mbath partition - view from wic (+Y)</text>
+<rect x="2843.2" y="1398.0" width="105.60000000000002" height="118.80000000000001" fill="none" stroke="#3a3a3a" stroke-width="2"/>
+<line x1="2823.2" y1="1516.8" x2="2968.7999999999997" y2="1516.8" stroke="#666" stroke-width="0.6" stroke-dasharray="3 2"/>
+<line x1="2813.2" y1="1516.8" x2="2813.2" y2="1398.0" stroke="#444" stroke-width="0.6"/>
+<line x1="2839.2" y1="1516.8" x2="2813.2" y2="1516.8" stroke="#444" stroke-width="0.6"/>
+<line x1="2839.2" y1="1424.4" x2="2813.2" y2="1424.4" stroke="#444" stroke-width="0.6"/>
+<line x1="2839.2" y1="1398.0" x2="2813.2" y2="1398.0" stroke="#444" stroke-width="0.6"/>
+<text x="2809.2" y="1473.1" font-size="7" text-anchor="end" fill="#333">2.10</text>
+<text x="2809.2" y="1413.7" font-size="7" text-anchor="end" fill="#333">0.60</text>
+<rect x="2856.3999999999996" y="1424.4" width="35.20000000000027" height="92.39999999999986" fill="#ffffff" stroke="#3a3a3a" stroke-width="1"/>
+<circle cx="2874.0" cy="1470.6" r="7.5" fill="#ffffff" stroke="#c62828" stroke-width="1"/>
+<text x="2874.0" y="1473.1" font-size="7.5" text-anchor="middle" fill="#c62828">D10</text>
+<text x="2874.0" y="1509.8" font-size="8.5" text-anchor="middle" fill="#0a6e6e">3.00-5.10</text>
+<line x1="2843.2" y1="1540.8" x2="2843.2" y2="1548.8" stroke="#444" stroke-width="0.5"/>
+<line x1="2856.3999999999996" y1="1540.8" x2="2856.3999999999996" y2="1548.8" stroke="#444" stroke-width="0.5"/>
+<line x1="2891.6" y1="1540.8" x2="2891.6" y2="1548.8" stroke="#444" stroke-width="0.5"/>
+<line x1="2948.7999999999997" y1="1540.8" x2="2948.7999999999997" y2="1548.8" stroke="#444" stroke-width="0.5"/>
+<text x="2849.7999999999997" y="1556.8" font-size="7" text-anchor="middle" fill="#333">0.30</text>
+<text x="2874.0" y="1556.8" font-size="7" text-anchor="middle" fill="#333">0.80</text>
+<text x="2920.2" y="1556.8" font-size="7" text-anchor="middle" fill="#333">1.30</text>
+<line x1="2843.2" y1="1544.8" x2="2948.7999999999997" y2="1544.8" stroke="#444" stroke-width="0.6"/>
+</svg>

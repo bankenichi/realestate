@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="928" viewBox="0 0 504 928" font-family="Arial, Helvetica, sans-serif">
+<rect width="504" height="928" fill="#ffffff"/>
+<rect x="64.0" y="104.0" width="368.0" height="736.0" fill="none" stroke="#777" stroke-width="2" stroke-dasharray="8,5"/>
+<rect x="64.0" y="104.0" width="314.0" height="576.0" fill="none" stroke="#1a1a1a" stroke-width="5"/>
+<rect x="64.0" y="840.0" width="368.0" height="160.0" fill="#e8f5e9" stroke="#666" stroke-width="1.5"/>
+<text x="248.0" y="756.0" font-size="12" text-anchor="middle" fill="#222">Backyard</text>
+<text x="248.0" y="771.0" font-size="10" text-anchor="middle" fill="#555">36.80 m2</text>
+<rect x="378.0" y="680.0" width="54.0" height="576.0" fill="#e8f5e9" stroke="#666" stroke-width="1.5"/>
+<text x="405.0" y="388.0" font-size="12" text-anchor="middle" fill="#222">Green Corridor</text>
+<text x="405.0" y="403.0" font-size="10" text-anchor="middle" fill="#555">19.44 m2</text>
+<rect x="120.0" y="672.0" width="164.0" height="192.0" fill="#fdf6e3" stroke="#666" stroke-width="1.5"/>
+<text x="202.0" y="572.0" font-size="12" text-anchor="middle" fill="#222">Great Room + Kitchen</text>
+<text x="202.0" y="587.0" font-size="10" text-anchor="middle" fill="#555">19.68 m2</text>
+<rect x="288.0" y="672.0" width="82.0" height="64.0" fill="#e0f2f1" stroke="#666" stroke-width="1.5"/>
+<text x="329.0" y="636.0" font-size="12" text-anchor="middle" fill="#222">Laundry / Clothesline</text>
+<text x="329.0" y="651.0" font-size="10" text-anchor="middle" fill="#555">3.28 m2</text>
+<rect x="72.0" y="672.0" width="48.0" height="192.0" fill="#efebe7" stroke="#666" stroke-width="1.5"/>
+<text x="96.0" y="572.0" font-size="12" text-anchor="middle" fill="#222">Stair (footprint)</text>
+<text x="96.0" y="587.0" font-size="10" text-anchor="middle" fill="#555">5.76 m2</text>
+<rect x="288.0" y="604.0" width="82.0" height="56.0" fill="#f5f0e6" stroke="#666" stroke-width="1.5"/>
+<text x="329.0" y="572.0" font-size="12" text-anchor="middle" fill="#222">Entry Hall</text>
+<text x="329.0" y="587.0" font-size="10" text-anchor="middle" fill="#555">2.87 m2</text>
+<rect x="288.0" y="544.0" width="82.0" height="64.0" fill="#e3f2fd" stroke="#666" stroke-width="1.5"/>
+<text x="329.0" y="508.0" font-size="12" text-anchor="middle" fill="#222">Bathroom GF (full 3-pc)</text>
+<text x="329.0" y="523.0" font-size="10" text-anchor="middle" fill="#555">3.28 m2</text>
+<rect x="72.0" y="476.0" width="298.0" height="364.0" fill="#eceff1" stroke="#666" stroke-width="1.5"/>
+<text x="221.0" y="290.0" font-size="12" text-anchor="middle" fill="#222">Garage Parking (2-car)</text>
+<text x="221.0" y="305.0" font-size="10" text-anchor="middle" fill="#555">67.80 m2</text>
+<line x1="72.0" y1="610.0" x2="112.0" y2="610.0" stroke="#8d6e63" stroke-width="1"/>
+<line x1="72.0" y1="600.0" x2="112.0" y2="600.0" stroke="#8d6e63" stroke-width="1"/>
+<line x1="72.0" y1="590.0" x2="112.0" y2="590.0" stroke="#8d6e63" stroke-width="1"/>
+<line x1="72.0" y1="580.0" x2="112.0" y2="580.0" stroke="#8d6e63" stroke-width="1"/>
+<line x1="72.0" y1="570.0" x2="112.0" y2="570.0" stroke="#8d6e63" stroke-width="1"/>
+<line x1="72.0" y1="560.0" x2="112.0" y2="560.0" stroke="#8d6e63" stroke-width="1"/>
+<line x1="72.0" y1="550.0" x2="112.0" y2="550.0" stroke="#8d6e63" stroke-width="1"/>
+<line x1="72.0" y1="540.0" x2="112.0" y2="540.0" stroke="#8d6e63" stroke-width="1"/>
+<line x1="72.0" y1="530.0" x2="112.0" y2="530.0" stroke="#8d6e63" stroke-width="1"/>
+<line x1="72.0" y1="520.0" x2="112.0" y2="520.0" stroke="#8d6e63" stroke-width="1"/>
+<line x1="72.0" y1="510.0" x2="112.0" y2="510.0" stroke="#8d6e63" stroke-width="1"/>
+<line x1="72.0" y1="500.0" x2="112.0" y2="500.0" stroke="#8d6e63" stroke-width="1"/>
+<line x1="72.0" y1="490.0" x2="112.0" y2="490.0" stroke="#8d6e63" stroke-width="1"/>
+<line x1="72.0" y1="480.0" x2="112.0" y2="480.0" stroke="#8d6e63" stroke-width="1"/>
+<line x1="92.0" y1="614.0" x2="92.0" y2="494.0" stroke="#33691e" stroke-width="2.5"/>
+<polygon points="92.0,486.0 87.2,498.0 96.8,498.0" fill="#33691e"/>
+<text x="116.8" y="560.0" font-size="10" fill="#33691e">UP</text>
+<line x1="92.0" y1="108.0" x2="340.0" y2="108.0" stroke="#37474f" stroke-width="6"/>
+<text x="216.0" y="86.0" font-size="9" text-anchor="middle" fill="#37474f">GARAGE DOOR (sectional)</text>
+<line x1="370.0" y1="560.0" x2="370.0" y2="596.0" stroke="#ffffff" stroke-width="8"/>
+<text x="420.0" y="580.0" font-size="9" text-anchor="middle" fill="#222">ENTRY</text>
+<line x1="144.0" y1="676.0" x2="216.0" y2="676.0" stroke="#ffffff" stroke-width="8"/>
+<text x="180.0" y="698.0" font-size="9" text-anchor="middle" fill="#222">SLIDER</text>
+<line x1="300.0" y1="676.0" x2="336.0" y2="676.0" stroke="#ffffff" stroke-width="8"/>
+<text x="318.0" y="698.0" font-size="9" text-anchor="middle" fill="#222">YARD DOOR</text>
+<line x1="448.0" y1="160.0" x2="448.0" y2="132.0" stroke="#111" stroke-width="2.5"/>
+<polygon points="448.0,122.0 441.2,138.0 454.8,138.0" fill="#111"/>
+<text x="448.0" y="178.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#111">N</text>
+<line x1="24.0" y1="900.0" x2="104.0" y2="900.0" stroke="#111" stroke-width="3"/>
+<line x1="24.0" y1="895.0" x2="24.0" y2="905.0" stroke="#111" stroke-width="2"/>
+<text x="24.0" y="915.0" font-size="9" text-anchor="middle" fill="#111">0</text>
+<line x1="64.0" y1="895.0" x2="64.0" y2="905.0" stroke="#111" stroke-width="2"/>
+<text x="64.0" y="915.0" font-size="9" text-anchor="middle" fill="#111">1</text>
+<line x1="104.0" y1="895.0" x2="104.0" y2="905.0" stroke="#111" stroke-width="2"/>
+<text x="104.0" y="915.0" font-size="9" text-anchor="middle" fill="#111">2</text>
+<text x="110.0" y="903.0" font-size="9" fill="#111">m</text>
+<text x="254.0" y="910.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#111">HERO B - GROUND FLOOR PLAN</text>
+<text x="254.0" y="920.8" font-size="9" text-anchor="middle" fill="#444">HERO B - net 128.7 m2 (GF 34.87 + UF 93.87) - plot 9.2 x 18.4 - north up (street side) - 2026-12-28 18:36</text>
+</svg>
